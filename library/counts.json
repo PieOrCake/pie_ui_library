@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-12-20T06:03:52Z",
+  "generated": "2026-12-20T06:04:06Z",
   "downloads": {
     "babys-first-bundle": 6,
     "boldly-gone": 87,
@@ -20,6 +20,8 @@
     "sportsball": 0,
     "sportsball-3440x1440": 0,
     "springtime": 0,
-    "springtime-2560x1440": 0
+    "springtime-2560x1440": 0,
+    "wintersday": 0,
+    "wintersday-2560x1440": 0
   }
 }
