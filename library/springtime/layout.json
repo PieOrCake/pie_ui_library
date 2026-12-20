@@ -1,0 +1,2424 @@
+{
+ "barCorners": 1.0,
+ "boonGrowReverse": 0,
+ "boonIconSize": 0.02199999988079071,
+ "boonMode": 0,
+ "boonWrapUp": 2,
+ "boon_frame": {
+  "pos": [
+   584.0,
+   128.0
+  ],
+  "size": [
+   0.0872092992067337,
+   0.02291666716337204
+  ]
+ },
+ "bottomLine": {
+  "bgColorOwn": [
+   0.1647000014781952,
+   0.12549999356269836,
+   0.20389999449253082,
+   0.8500000238418579
+  ],
+  "bgColorSet": true,
+  "enabled": true,
+  "fontColor": [
+   0.9646999835968018,
+   0.9333000183105469,
+   0.9528999924659729,
+   1.0
+  ],
+  "rect": {
+   "pos": [
+    0.5,
+    0.9930555820465088
+   ]
+  },
+  "screenAnchor": 2,
+  "widgets": [
+   {
+    "clockSeconds": false,
+    "clockShowAll": false,
+    "color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "currencyId": 1,
+    "currencyIds": [],
+    "enabled": true,
+    "order": 0,
+    "slot": 1,
+    "subFlags": 4294967293,
+    "toggleIds": [],
+    "useCustomColor": false
+   },
+   {
+    "clockSeconds": false,
+    "clockShowAll": false,
+    "color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "currencyId": 1,
+    "currencyIds": [],
+    "enabled": true,
+    "order": 10,
+    "slot": 0,
+    "subFlags": 4294967275,
+    "toggleIds": [],
+    "useCustomColor": false
+   },
+   {
+    "clockSeconds": false,
+    "clockShowAll": false,
+    "color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "currencyId": 1,
+    "currencyIds": [],
+    "enabled": true,
+    "order": 0,
+    "slot": 1,
+    "subFlags": 4294967295,
+    "toggleIds": [],
+    "useCustomColor": false
+   },
+   {
+    "clockSeconds": false,
+    "clockShowAll": false,
+    "color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "currencyId": 1,
+    "currencyIds": [],
+    "enabled": false,
+    "order": 0,
+    "slot": 1,
+    "subFlags": 4294967295,
+    "toggleIds": [],
+    "useCustomColor": false
+   },
+   {
+    "clockSeconds": false,
+    "clockShowAll": false,
+    "color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "currencyId": 1,
+    "currencyIds": [],
+    "enabled": false,
+    "order": 0,
+    "slot": 0,
+    "subFlags": 4294967295,
+    "toggleIds": [],
+    "useCustomColor": false
+   },
+   {
+    "clockSeconds": false,
+    "clockShowAll": false,
+    "color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "currencyId": 1,
+    "currencyIds": [],
+    "enabled": true,
+    "order": 0,
+    "slot": 1,
+    "subFlags": 4294967295,
+    "toggleIds": [],
+    "useCustomColor": false
+   },
+   {
+    "clockSeconds": false,
+    "clockShowAll": false,
+    "color": [
+     0.939068078994751,
+     0.7657862305641174,
+     0.0,
+     1.0
+    ],
+    "currencyId": 1,
+    "currencyIds": [
+     1
+    ],
+    "enabled": true,
+    "order": 30,
+    "slot": 0,
+    "subFlags": 4294967295,
+    "toggleIds": [],
+    "useCustomColor": true
+   },
+   {
+    "clockSeconds": false,
+    "clockShowAll": false,
+    "color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "currencyId": 1,
+    "currencyIds": [],
+    "enabled": true,
+    "order": 0,
+    "slot": 0,
+    "subFlags": 4294967295,
+    "toggleIds": [],
+    "useCustomColor": false
+   },
+   {
+    "clockSeconds": false,
+    "clockShowAll": false,
+    "color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "currencyId": 1,
+    "currencyIds": [],
+    "enabled": true,
+    "order": 0,
+    "slot": 0,
+    "subFlags": 4294967295,
+    "toggleIds": [],
+    "useCustomColor": false
+   },
+   {
+    "clockSeconds": true,
+    "clockShowAll": false,
+    "color": [
+     0.9703869819641113,
+     0.9820788502693176,
+     0.0,
+     1.0
+    ],
+    "currencyId": 1,
+    "currencyIds": [],
+    "enabled": true,
+    "order": 0,
+    "slot": 0,
+    "subFlags": 4294967295,
+    "toggleIds": [],
+    "useCustomColor": true
+   },
+   {
+    "clockSeconds": false,
+    "clockShowAll": false,
+    "color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "currencyId": 1,
+    "currencyIds": [],
+    "enabled": false,
+    "order": 0,
+    "slot": 0,
+    "subFlags": 4294967295,
+    "toggleIds": [],
+    "useCustomColor": false
+   },
+   {
+    "clockSeconds": false,
+    "clockShowAll": false,
+    "color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "currencyId": 1,
+    "currencyIds": [],
+    "enabled": false,
+    "order": 0,
+    "slot": 0,
+    "subFlags": 4294967295,
+    "toggleIds": [],
+    "useCustomColor": false
+   },
+   {
+    "clockSeconds": false,
+    "clockShowAll": false,
+    "color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "currencyId": 1,
+    "currencyIds": [],
+    "enabled": false,
+    "order": 0,
+    "slot": 0,
+    "subFlags": 4294967295,
+    "toggleIds": [],
+    "useCustomColor": false
+   },
+   {
+    "clockSeconds": false,
+    "clockShowAll": false,
+    "color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "currencyId": 1,
+    "currencyIds": [],
+    "enabled": false,
+    "order": 0,
+    "slot": 0,
+    "subFlags": 4294967295,
+    "toggleIds": [],
+    "useCustomColor": false
+   },
+   {
+    "clockSeconds": false,
+    "clockShowAll": false,
+    "color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "currencyId": 1,
+    "currencyIds": [],
+    "enabled": false,
+    "order": 0,
+    "slot": 0,
+    "subFlags": 4294967295,
+    "toggleIds": [],
+    "useCustomColor": false
+   },
+   {
+    "clockSeconds": false,
+    "clockShowAll": false,
+    "color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "currencyId": 1,
+    "currencyIds": [],
+    "enabled": false,
+    "order": 0,
+    "slot": 0,
+    "subFlags": 4294967295,
+    "toggleIds": [],
+    "useCustomColor": false
+   },
+   {
+    "clockSeconds": false,
+    "clockShowAll": false,
+    "color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "currencyId": 1,
+    "currencyIds": [],
+    "enabled": false,
+    "order": 0,
+    "slot": 0,
+    "subFlags": 4294967295,
+    "toggleIds": [],
+    "useCustomColor": false
+   }
+  ]
+ },
+ "castBarEnabled": true,
+ "castBarVariant": 2,
+ "castParts": {
+  "parts": [
+   {
+    "dim": false,
+    "empty": "cast-empty.png",
+    "id": "ccast",
+    "pic": "cast-full.png",
+    "pos": [
+     6.0,
+     352.0
+    ],
+    "shape": "custom",
+    "size": [
+     0.0872092992067337,
+     0.0555555559694767
+    ],
+    "value": "cast"
+   },
+   {
+    "id": "cicon",
+    "pos": [
+     171.5,
+     351.5
+    ],
+    "size": [
+     0.015988372266292572,
+     0.03402777761220932
+    ],
+    "value": "castIcon"
+   }
+  ]
+ },
+ "cast_bar_frame": {
+  "pos": [
+   0.0,
+   328.0
+  ],
+  "size": [
+   0.08720999956130981,
+   0.018060000613331795
+  ]
+ },
+ "chatColors": [
+  {
+   "name": [
+    1.0,
+    0.5411999821662903,
+    0.5764999985694885,
+    1.0
+   ],
+   "sender": [
+    1.0,
+    0.6559000015258789,
+    0.6823999881744385,
+    1.0
+   ],
+   "text": [
+    1.0,
+    0.5411999821662903,
+    0.5764999985694885,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.8234999775886536,
+    0.6510000228881836,
+    0.9490000009536743,
+    1.0
+   ],
+   "sender": [
+    0.8676000237464905,
+    0.7383000254631042,
+    0.9617000222206116,
+    1.0
+   ],
+   "text": [
+    0.9528999924659729,
+    0.9175999760627747,
+    0.9412000179290771,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.5839439630508423,
+    0.9856630563735962,
+    0.48753225803375244,
+    1.0
+   ],
+   "sender": [
+    0.5843137502670288,
+    0.9843137264251709,
+    0.48627451062202454,
+    1.0
+   ],
+   "text": [
+    0.5843137502670288,
+    0.9843137264251709,
+    0.48627451062202454,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.5608000159263611,
+    0.8274999856948853,
+    0.9412000179290771,
+    1.0
+   ],
+   "sender": [
+    0.6705999970436096,
+    0.8705999851226807,
+    0.9559000134468079,
+    1.0
+   ],
+   "text": [
+    0.9528999924659729,
+    0.9175999760627747,
+    0.9412000179290771,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.11346209049224854,
+    0.9892473220825195,
+    0.11346209049224854,
+    1.0
+   ],
+   "sender": [
+    0.11372549086809158,
+    0.9882352948188782,
+    0.11372549086809158,
+    1.0
+   ],
+   "text": [
+    0.11372549086809158,
+    0.9882352948188782,
+    0.11372549086809158,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.9490000009536743,
+    0.8510000109672546,
+    0.5411999821662903,
+    1.0
+   ],
+   "sender": [
+    0.9617000222206116,
+    0.8881999850273132,
+    0.6559000015258789,
+    1.0
+   ],
+   "text": [
+    0.9528999924659729,
+    0.9175999760627747,
+    0.9412000179290771,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.9607999920845032,
+    0.6039000153541565,
+    0.7764999866485596,
+    1.0
+   ],
+   "sender": [
+    0.9706000089645386,
+    0.7028999924659729,
+    0.8324000239372253,
+    1.0
+   ],
+   "text": [
+    0.9528999924659729,
+    0.9175999760627747,
+    0.9412000179290771,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.8234999775886536,
+    0.6510000228881836,
+    0.9490000009536743,
+    1.0
+   ],
+   "sender": [
+    0.8676000237464905,
+    0.7383000254631042,
+    0.9617000222206116,
+    1.0
+   ],
+   "text": [
+    0.9528999924659729,
+    0.9175999760627747,
+    0.9412000179290771,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.9529411792755127,
+    0.9176470637321472,
+    0.9411764740943909,
+    1.0
+   ],
+   "sender": [
+    0.7019608020782471,
+    0.6941176652908325,
+    0.6980392336845398,
+    1.0
+   ],
+   "text": [
+    0.9528999924659729,
+    0.9175999760627747,
+    0.9412000179290771,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.9641577005386353,
+    0.27300524711608887,
+    0.27300524711608887,
+    1.0
+   ],
+   "sender": [
+    0.9647058844566345,
+    0.27450981736183167,
+    0.27450981736183167,
+    1.0
+   ],
+   "text": [
+    0.9529411792755127,
+    0.9176470637321472,
+    0.9411764740943909,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.2983003854751587,
+    0.4599626064300537,
+    0.9247311949729919,
+    1.0
+   ],
+   "sender": [
+    0.2980392277240753,
+    0.4588235318660736,
+    0.9254902005195618,
+    1.0
+   ],
+   "text": [
+    0.2980392277240753,
+    0.4588235318660736,
+    0.9254902005195618,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.3526932895183563,
+    0.756331741809845,
+    0.9283154010772705,
+    1.0
+   ],
+   "sender": [
+    0.3529411852359772,
+    0.7568627595901489,
+    0.929411768913269,
+    1.0
+   ],
+   "text": [
+    0.3529411852359772,
+    0.7568627595901489,
+    0.929411768913269,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.49799999594688416,
+    0.7843000292778015,
+    0.9097999930381775,
+    1.0
+   ],
+   "sender": [
+    0.6234999895095825,
+    0.8381999731063843,
+    0.9323999881744385,
+    1.0
+   ],
+   "text": [
+    0.6235294342041016,
+    0.8392156958580017,
+    0.9333333373069763,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.9928315281867981,
+    0.49911314249038696,
+    0.09252192825078964,
+    1.0
+   ],
+   "sender": [
+    0.9921568632125854,
+    0.49803921580314636,
+    0.0941176488995552,
+    1.0
+   ],
+   "text": [
+    0.9921568632125854,
+    0.49803921580314636,
+    0.0941176488995552,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.9607999920845032,
+    0.6039000153541565,
+    0.7764999866485596,
+    1.0
+   ],
+   "sender": [
+    0.9706000089645386,
+    0.7028999924659729,
+    0.8324000239372253,
+    1.0
+   ],
+   "text": [
+    0.9607999920845032,
+    0.6039000153541565,
+    0.7764999866485596,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.9685999751091003,
+    0.6588000059127808,
+    0.8118000030517578,
+    1.0
+   ],
+   "sender": [
+    0.9764999747276306,
+    0.7440999746322632,
+    0.8589000105857849,
+    1.0
+   ],
+   "text": [
+    0.9685999751091003,
+    0.6588000059127808,
+    0.8118000030517578,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.8888888955116272,
+    0.8865931630134583,
+    0.6754281520843506,
+    1.0
+   ],
+   "sender": [
+    0.8901960849761963,
+    0.886274516582489,
+    0.6745098233222961,
+    1.0
+   ],
+   "text": [
+    0.8901960849761963,
+    0.886274516582489,
+    0.6745098233222961,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.7215999960899353,
+    0.7685999870300293,
+    0.9097999930381775,
+    1.0
+   ],
+   "sender": [
+    0.7911999821662903,
+    0.8263999819755554,
+    0.9323999881744385,
+    1.0
+   ],
+   "text": [
+    0.9528999924659729,
+    0.9175999760627747,
+    0.9412000179290771,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.9490000009536743,
+    0.7098000049591064,
+    0.5411999821662903,
+    1.0
+   ],
+   "sender": [
+    0.9617000222206116,
+    0.7822999954223633,
+    0.6559000015258789,
+    1.0
+   ],
+   "text": [
+    0.9528999924659729,
+    0.9175999760627747,
+    0.9412000179290771,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.847100019454956,
+    0.8980000019073486,
+    0.6039000153541565,
+    1.0
+   ],
+   "sender": [
+    0.8852999806404114,
+    0.9235000014305115,
+    0.7028999924659729,
+    1.0
+   ],
+   "text": [
+    0.9528999924659729,
+    0.9175999760627747,
+    0.9412000179290771,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.8039000034332275,
+    0.7490000128746033,
+    0.8392000198364258,
+    1.0
+   ],
+   "sender": [
+    0.8529000282287598,
+    0.8116999864578247,
+    0.8794000148773193,
+    1.0
+   ],
+   "text": [
+    0.9528999924659729,
+    0.9175999760627747,
+    0.9412000179290771,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.8039000034332275,
+    0.7490000128746033,
+    0.8392000198364258,
+    1.0
+   ],
+   "sender": [
+    0.8529000282287598,
+    0.8116999864578247,
+    0.8794000148773193,
+    1.0
+   ],
+   "text": [
+    0.9528999924659729,
+    0.9175999760627747,
+    0.9412000179290771,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.7215999960899353,
+    0.8784000277519226,
+    0.6039000153541565,
+    1.0
+   ],
+   "sender": [
+    0.7911999821662903,
+    0.9088000059127808,
+    0.7028999924659729,
+    1.0
+   ],
+   "text": [
+    0.9528999924659729,
+    0.9175999760627747,
+    0.9412000179290771,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    1.0,
+    0.6039000153541565,
+    0.6039000153541565,
+    1.0
+   ],
+   "sender": [
+    1.0,
+    0.7028999924659729,
+    0.7028999924659729,
+    1.0
+   ],
+   "text": [
+    1.0,
+    0.6039000153541565,
+    0.6039000153541565,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.6626999974250793,
+    0.7215999960899353,
+    0.9412000179290771,
+    1.0
+   ],
+   "sender": [
+    0.746999979019165,
+    0.7911999821662903,
+    0.9559000134468079,
+    1.0
+   ],
+   "text": [
+    0.9528999924659729,
+    0.9175999760627747,
+    0.9412000179290771,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.9490000009536743,
+    0.8510000109672546,
+    0.5411999821662903,
+    1.0
+   ],
+   "sender": [
+    0.9617000222206116,
+    0.8881999850273132,
+    0.6559000015258789,
+    1.0
+   ],
+   "text": [
+    0.9528999924659729,
+    0.9175999760627747,
+    0.9412000179290771,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.9713261723518372,
+    0.2854793667793274,
+    0.7440068125724792,
+    1.0
+   ],
+   "sender": [
+    0.9725490212440491,
+    0.2862745225429535,
+    0.7450980544090271,
+    1.0
+   ],
+   "text": [
+    0.9725490212440491,
+    0.2862745225429535,
+    0.7450980544090271,
+    1.0
+   ]
+  }
+ ],
+ "chatEnabled": true,
+ "chat_frame": {
+  "pos": [
+   0.11962209641933441,
+   0.8541666865348816
+  ],
+  "size": [
+   0.22063954174518585,
+   0.2638888955116272
+  ]
+ },
+ "classfxGrowReverse": 0,
+ "classfxIconSize": 0.02222222276031971,
+ "classfxWrapUp": 2,
+ "classfx_frame": {
+  "pos": [
+   584.0,
+   96.0
+  ],
+  "size": [
+   0.0872092992067337,
+   0.02291666716337204
+  ]
+ },
+ "colBarrier": [
+  0.8118000030517578,
+  0.9020000100135803,
+  0.9490000009536743,
+  1.0
+ ],
+ "colEnd": [
+  0.6195999979972839,
+  0.7020000219345093,
+  0.9175999760627747,
+  1.0
+ ],
+ "colHp": [
+  0.9136999845504761,
+  0.5842999815940857,
+  0.6823999881744385,
+  1.0
+ ],
+ "colHpLow": [
+  0.8784000277519226,
+  0.47839999198913574,
+  0.47839999198913574,
+  1.0
+ ],
+ "colHpMid": [
+  0.9490000009536743,
+  0.7529000043869019,
+  0.5411999821662903,
+  1.0
+ ],
+ "colPetHp": [
+  0.9646999835968018,
+  0.9373000264167786,
+  0.8510000109672546,
+  1.0
+ ],
+ "colStamina": [
+  0.9490000009536743,
+  0.8510000109672546,
+  0.5411999821662903,
+  1.0
+ ],
+ "condiGrowReverse": 0,
+ "condiIconSize": 0.02222222276031971,
+ "condiMode": 0,
+ "condiWrapUp": 2,
+ "condi_frame": {
+  "pos": [
+   584.0,
+   160.0
+  ],
+  "size": [
+   0.0872092992067337,
+   0.02291666716337204
+  ]
+ },
+ "contentGuide": {
+  "backgroundOpacity": 1.0,
+  "collapsedBonus": true,
+  "enabled": true,
+  "frame": {
+   "pos": [
+    0.854651153087616,
+    0.015277777798473835
+   ],
+   "size": [
+    0.13430233299732208,
+    0.5048611164093018
+   ]
+  }
+ },
+ "conversation": {
+  "enabled": true,
+  "frame": {
+   "pos": [
+    0.25581395626068115,
+    0.15555556118488312
+   ],
+   "size": [
+    0.3197700083255768,
+    0.26388999819755554
+   ]
+  },
+  "hideNative": true,
+  "textColour": [
+   0.9646999835968018,
+   0.9333000183105469,
+   0.9528999924659729,
+   1.0
+  ],
+  "textColourSet": true
+ },
+ "elementRules": {
+  "loot_cascade": [
+   {
+    "conds": [
+     {
+      "from": 0.0,
+      "hold": 10.199999809265137,
+      "not": false,
+      "o": 0,
+      "t": "loot",
+      "to": 50.0
+     }
+    ],
+    "fade": 0.5,
+    "match": "all",
+    "opacity": 1.0,
+    "tint": null
+   }
+  ],
+  "chat_icon": [
+   {
+    "match": "all",
+    "opacity": null,
+    "tint": null,
+    "fade": 0.4,
+    "mo": {
+     "bounce": 1,
+     "bounceAmt": 0.08,
+     "bounceHz": 1.0
+    },
+    "conds": [
+     {
+      "t": "unread_whispers",
+      "not": false,
+      "from": 0,
+      "to": 0,
+      "o": 0,
+      "hold": 1
+     }
+    ]
+   }
+  ]
+ },
+ "groupFinder": {
+  "enabled": true,
+  "frame": {
+   "pos": [
+    0.009302325546741486,
+    0.4888888895511627
+   ],
+   "size": [
+    0.16279000043869019,
+    0.36111000180244446
+   ]
+  },
+  "maxHeight": 0.19861111044883728
+ },
+ "group_requests_frame": {
+  "pos": [
+   0.17267441749572754,
+   0.4652777910232544
+  ],
+  "size": [
+   0.09418604522943497,
+   0.06388889253139496
+  ]
+ },
+ "hideNativeBoons": true,
+ "hideNativeCastBar": true,
+ "hideNativeChat": true,
+ "hideNativeContentGuide": true,
+ "hideNativeHealthGlobe": true,
+ "hideNativeHotbarCluster": true,
+ "hideNativeMap": true,
+ "hideNativeMenuBar": true,
+ "hideNativeMount": true,
+ "hideNativeProfBar": true,
+ "hideNativeTarget": true,
+ "hideNativeUtilityBar": true,
+ "hideNativeWeaponSkills": true,
+ "hideNativeXp": true,
+ "hotbarAutoCastColor": [
+  0.8784000277519226,
+  0.47839999198913574,
+  0.6039000153541565,
+  1.0
+ ],
+ "hotbarAutoCastColorSet": true,
+ "hotbarAutoCastStyle": 2,
+ "hotbarChargeLineColor": [
+  0.7882000207901001,
+  0.6274999976158142,
+  0.8626999855041504,
+  1.0
+ ],
+ "hotbarChargeLineColorSet": true,
+ "hotbarChargeLineWidth": 4.0,
+ "hotbarEnabled": true,
+ "hotbarShowProfession": true,
+ "imageLayers": [
+  {
+   "combatOpacity": 1.0,
+   "file": "garland.png",
+   "flipX": false,
+   "flipY": false,
+   "front": false,
+   "h": 1440.0,
+   "id": "garland",
+   "keepAspect": true,
+   "layer": -2,
+   "locked": true,
+   "name": "Garland",
+   "outOfCombatOpacity": 1.0,
+   "pos": [
+    0.0,
+    720.0
+   ],
+   "rotate": 0,
+   "showWhileDefeated": true,
+   "showWhileDowned": true,
+   "slice": 0.0,
+   "tint": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "w": 3440.0
+  },
+  {
+   "combatOpacity": 1.0,
+   "file": "hotbar-flowers.png",
+   "flipX": false,
+   "flipY": false,
+   "front": false,
+   "h": 234.0,
+   "id": "slotflowers",
+   "keepAspect": true,
+   "layer": -1,
+   "locked": true,
+   "name": "Hotbar flowers",
+   "outOfCombatOpacity": 1.0,
+   "pos": [
+    -0.5,
+    129.0
+   ],
+   "rotate": 0,
+   "showWhileDefeated": false,
+   "showWhileDowned": true,
+   "showWith": "skillbar",
+   "slice": 0.0,
+   "tint": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "w": 1167.0
+  },
+  {
+   "id": "butterfly",
+   "name": "Butterfly",
+   "file": "butterfly.png",
+   "layer": 1,
+   "locked": true,
+   "pos": [
+    1518.999976158142,
+    478.000036239624
+   ],
+   "w": 46.0,
+   "h": 46.0,
+   "keepAspect": true,
+   "combatOpacity": 1.0,
+   "outOfCombatOpacity": 1.0,
+   "rotate": 0,
+   "sheet": {
+    "cols": 2,
+    "rows": 1,
+    "cells": "every",
+    "min": 20,
+    "max": 60
+   }
+  }
+ ],
+ "instanceControlsEnabled": true,
+ "instanceControlsHideNative": true,
+ "instance_controls_frame": {
+  "pos": [
+   -885.0,
+   237.0
+  ],
+  "size": [
+   0.02500000037252903,
+   0.05972222238779068
+  ]
+ },
+ "interactPromptEnabled": true,
+ "interactPromptHideNative": true,
+ "interactPromptLook": 1,
+ "interact_prompt_frame": {
+  "pos": [
+   428.0,
+   622.0
+  ],
+  "size": [
+   0.06744185835123062,
+   0.08055555820465088
+  ]
+ },
+ "layoutFormat": 1,
+ "lootBgOpacity": 1.0,
+ "lootCombatOpacity": 0.0,
+ "lootEnabled": true,
+ "lootHideNativeCascade": true,
+ "lootOutOfCombatOpacity": 0.0,
+ "loot_frame": {
+  "pos": [
+   0.922383725643158,
+   0.5996527671813965
+  ],
+  "size": [
+   0.13313953578472137,
+   0.15486110746860504
+  ]
+ },
+ "mapMeta": {
+  "enabled": true,
+  "frame": {
+   "pos": [
+    0.7418604493141174,
+    0.7722222208976746
+   ],
+   "size": [
+    0.1395300030708313,
+    0.08749999850988388
+   ]
+  }
+ },
+ "mapRedirect": {
+  "enabled": true,
+  "frame": {
+   "pos": [
+    0.6372092962265015,
+    0.1111111119389534
+   ],
+   "size": [
+    0.1395300030708313,
+    0.11111000180244446
+   ]
+  }
+ },
+ "masteryEnabled": true,
+ "mastery_frame": {
+  "pos": [
+   -797.0,
+   69.0
+  ],
+  "size": [
+   0.02500000037252903,
+   0.05972222238779068
+  ]
+ },
+ "menuLauncher": true,
+ "menuLauncherX": 0.03720930218696594,
+ "menuLauncherY": 0.03888889029622078,
+ "minimapCorners": 1.0,
+ "minimapEnabled": true,
+ "minimapFogColor": [
+  0.1647000014781952,
+  0.12549999356269836,
+  0.20389999449253082,
+  1.0
+ ],
+ "minimapFogOpacity": 0.5,
+ "minimapHeartAreaColor": [
+  0.9412000179290771,
+  0.5411999821662903,
+  0.7059000134468079,
+  0.3499999940395355
+ ],
+ "minimapLockSquare": true,
+ "minimap_frame": {
+  "pos": [
+   0.9229651093482971,
+   0.8326388597488403
+  ],
+  "size": [
+   0.13430233299732208,
+   0.32083332538604736
+  ]
+ },
+ "mountEnabled": true,
+ "mount_frame": {
+  "pos": [
+   -861.0,
+   157.0
+  ],
+  "size": [
+   0.02500000037252903,
+   0.05972222238779068
+  ]
+ },
+ "notifBgOpacity": 1.0,
+ "notifEnabled": true,
+ "notifHideNative": true,
+ "notif_frame": {
+  "pos": [
+   0.7936046719551086,
+   0.10381944477558136
+  ],
+  "size": [
+   0.12209302186965942,
+   0.17430555820465088
+  ]
+ },
+ "noveltyEnabled": true,
+ "novelty_frame": {
+  "pos": [
+   -877.0,
+   69.0
+  ],
+  "size": [
+   0.02500000037252903,
+   0.05972222238779068
+  ]
+ },
+ "otherGrowReverse": 0,
+ "otherIconSize": 0.02222222276031971,
+ "otherWrapUp": 2,
+ "other_frame": {
+  "pos": [
+   584.0,
+   64.0
+  ],
+  "size": [
+   0.0872092992067337,
+   0.02291666716337204
+  ]
+ },
+ "panelCorners": {
+  "chat": 14.0,
+  "consumables": 14.0,
+  "conversation": 14.0,
+  "defeated": 14.0,
+  "effects": 14.0,
+  "groupfinder": 14.0,
+  "guide": 14.0,
+  "interact": 14.0,
+  "loot": 14.0,
+  "mapclosing": 14.0,
+  "mapmeta": 14.0,
+  "menubar": 14.0,
+  "notifications": 14.0,
+  "party": 14.0,
+  "squad": 14.0
+ },
+ "panelPadding": {
+  "chat": 26.0,
+  "consumables": 22.0,
+  "conversation": 26.0,
+  "defeated": 22.0,
+  "effects": 6.0,
+  "groupfinder": 26.0,
+  "guide": 26.0,
+  "interact": 10.0,
+  "loot": 14.0,
+  "mapclosing": 22.0,
+  "mapmeta": 18.0,
+  "menubar": 10.0,
+  "notifications": 12.0,
+  "party": 22.0,
+  "squad": 22.0
+ },
+ "party": {
+  "downedHealthColor": [
+   0.7254999876022339,
+   0.6588000059127808,
+   0.7608000040054321,
+   1.0
+  ],
+  "enabled": true,
+  "fontColor": [
+   0.9646999835968018,
+   0.9333000183105469,
+   0.9528999924659729,
+   1.0
+  ],
+  "hideNativeFrames": true,
+  "highHealthColor": [
+   0.5254999995231628,
+   0.7608000040054321,
+   0.6195999979972839,
+   1.0
+  ],
+  "lowHealthColor": [
+   0.8784000277519226,
+   0.47839999198913574,
+   0.47839999198913574,
+   1.0
+  ],
+  "midHealthColor": [
+   0.9136999845504761,
+   0.7254999876022339,
+   0.4156999886035919,
+   1.0
+  ],
+  "minimapRoleMask": 48,
+  "rect": {
+   "pos": [
+    0.06845930218696594,
+    0.2465277761220932
+   ],
+   "size": [
+    0.10436046868562698,
+    0.3152777850627899
+   ]
+  },
+  "scale": 1.477455735206604,
+  "selfColor": [
+   0.9607999920845032,
+   0.6039000153541565,
+   0.7764999866485596,
+   1.0
+  ]
+ },
+ "petIconSize": 48.0,
+ "pet_group": {
+  "pos": [
+   -685.0,
+   211.0
+  ]
+ },
+ "player_portrait_frame": {
+  "pos": [
+   0.2906999886035919,
+   0.8819400072097778
+  ],
+  "size": [
+   0.023259999230504036,
+   0.055560000240802765
+  ]
+ },
+ "player_vitals": {
+  "pos": [
+   3.5,
+   97.0
+  ],
+  "size": [
+   0.05784883722662926,
+   0.1319444477558136
+  ]
+ },
+ "profResEnabled": true,
+ "profResSecondSeparate": true,
+ "profResShapes": {
+  "2": {
+   "drawAs": "bar"
+  },
+  "5": {
+   "drawAs": "pipring",
+   "ring": {
+    "cw": true,
+    "face": true,
+    "over": false,
+    "pip": 0.5,
+    "r": 0.44,
+    "spread": 360,
+    "start": 0
+   }
+  },
+  "5:58": {
+   "drawAs": "pipring",
+   "ring": {
+    "cw": true,
+    "face": true,
+    "over": false,
+    "pip": 0.5,
+    "r": 0.44,
+    "spread": 360,
+    "start": 0
+   },
+   "secondDrawAs": "pips"
+  },
+  "all": {
+   "drawAs": "pips"
+  },
+  "6:80": {
+   "drawAs": "pips",
+   "secondDrawAs": "pips"
+  },
+  "6:67": {
+   "drawAs": "bar"
+  }
+ },
+ "prof_res2_frame": {
+  "pos": [
+   -320.5,
+   216.0
+  ],
+  "size": [
+   0.06366278976202011,
+   0.01805555634200573
+  ]
+ },
+ "prof_res_frame": {
+  "pos": [
+   2.5,
+   262.5
+  ],
+  "size": [
+   0.10377907007932663,
+   0.03541666641831398
+  ]
+ },
+ "professionIconSize": 56.0,
+ "profession_group": {
+  "pos": [
+   216.0,
+   320.0
+  ]
+ },
+ "ready_check_frame": {
+  "pos": [
+   0.5008720755577087,
+   0.4295139014720917
+  ],
+  "size": [
+   0.07616279274225235,
+   0.04791666567325592
+  ]
+ },
+ "rewardTrayEnabled": true,
+ "rewardTrayFlow": 1,
+ "rewardTrayHideNative": true,
+ "reward_tray_frame": {
+  "pos": [
+   0.8613371849060059,
+   0.9409722089767456
+  ],
+  "size": [
+   0.04593023285269737,
+   0.03750000149011612
+  ]
+ },
+ "sakIconSize": 56.0,
+ "sak_slot": {
+  "pos": [
+   507.0,
+   89.0
+  ]
+ },
+ "screen": [
+  3440,
+  1440
+ ],
+ "slotClusterMembers": {
+  "prof/0": {
+   "cluster": 2,
+   "dx": -5.0,
+   "dy": 6.0,
+   "size": 56.0
+  },
+  "prof/1": {
+   "cluster": 2,
+   "dx": 68.0,
+   "dy": -16.600000381469727,
+   "size": 56.0
+  },
+  "prof/2": {
+   "cluster": 2,
+   "dx": 136.0,
+   "dy": -22.200000762939453,
+   "size": 56.0
+  },
+  "prof/3": {
+   "cluster": 2,
+   "dx": 204.0,
+   "dy": -16.600000381469727,
+   "size": 56.0
+  },
+  "prof/4": {
+   "cluster": 2,
+   "dx": 273.0,
+   "dy": 1.0,
+   "size": 56.0
+  },
+  "skill/0": {
+   "cluster": 0,
+   "dx": 0.0,
+   "dy": 0.0,
+   "size": 56.0
+  },
+  "skill/1": {
+   "cluster": 0,
+   "dx": 80.0,
+   "dy": -3.4000000953674316,
+   "size": 56.0
+  },
+  "skill/2": {
+   "cluster": 0,
+   "dx": 160.0,
+   "dy": -7.199999809265137,
+   "size": 56.0
+  },
+  "skill/3": {
+   "cluster": 0,
+   "dx": 240.0,
+   "dy": -11.0,
+   "size": 56.0
+  },
+  "skill/4": {
+   "cluster": 0,
+   "dx": 320.0,
+   "dy": -14.199999809265137,
+   "size": 56.0
+  },
+  "skill/5": {
+   "cluster": 1,
+   "dx": 0.0,
+   "dy": 0.0,
+   "size": 56.0
+  },
+  "skill/6": {
+   "cluster": 1,
+   "dx": 80.0,
+   "dy": 3.200000047683716,
+   "size": 56.0
+  },
+  "skill/7": {
+   "cluster": 1,
+   "dx": 160.0,
+   "dy": 7.0,
+   "size": 56.0
+  },
+  "skill/8": {
+   "cluster": 1,
+   "dx": 240.0,
+   "dy": 10.800000190734863,
+   "size": 56.0
+  },
+  "skill/9": {
+   "cluster": 1,
+   "dx": 320.0,
+   "dy": 14.199999809265137,
+   "size": 56.0
+  }
+ },
+ "slotClusters": [
+  {
+   "circle": false,
+   "fromBar": 0,
+   "iconSize": 48.0,
+   "rect": {
+    "pos": [
+     -483.0,
+     91.4000015258789
+    ],
+    "size": [
+     0.10000000149011612,
+     0.10000000149011612
+    ],
+    "visible": true
+   }
+  },
+  {
+   "circle": false,
+   "fromBar": 1,
+   "iconSize": 48.0,
+   "rect": {
+    "pos": [
+     107.0,
+     105.5999984741211
+    ],
+    "size": [
+     0.10000000149011612,
+     0.10000000149011612
+    ],
+    "visible": true
+   }
+  },
+  {
+   "circle": false,
+   "fromBar": 2,
+   "iconSize": 48.0,
+   "rect": {
+    "pos": [
+     -164.0,
+     209.8000030517578
+    ],
+    "size": [
+     0.10000000149011612,
+     0.10000000149011612
+    ],
+    "visible": true
+   }
+  }
+ ],
+ "slotCorners": 1.0,
+ "specPlacements": {
+  "1:62": {
+   "profres": {
+    "prof_res_frame": {
+     "pos": [
+      -344.5,
+      185.5
+     ],
+     "size": [
+      0.09273255616426468,
+      0.03125
+     ],
+     "visible": true
+    }
+   }
+  },
+  "2:0": {
+   "profres": {
+    "prof_res_frame": {
+     "pos": [
+      -320.0,
+      187.0
+     ],
+     "size": [
+      0.07558000087738037,
+      0.03471999987959862
+     ],
+     "visible": true
+    }
+   }
+  },
+  "5:0": {
+   "profres": {
+    "prof_res_frame": {
+     "pos": [
+      -223.5,
+      167.5
+     ],
+     "size": [
+      0.03750000149011612,
+      0.09027999639511108
+     ],
+     "visible": true
+    }
+   },
+   "profres2": {
+    "prof_res2_frame": {
+     "pos": [
+      -226.5,
+      243.0
+     ],
+     "size": [
+      0.06366278976202011,
+      0.01805555634200573
+     ],
+     "visible": true
+    }
+   }
+  },
+  "7:0": {
+   "profres": {
+    "prof_res_frame": {
+     "pos": [
+      -320.0,
+      187.0
+     ],
+     "size": [
+      0.05814,
+      0.03472
+     ]
+    }
+   }
+  },
+  "7:73": {
+   "profres": {
+    "prof_res_frame": {
+     "pos": [
+      -276.0,
+      185.5
+     ],
+     "size": [
+      0.04883721098303795,
+      0.05347222089767456
+     ],
+     "visible": true
+    }
+   }
+  },
+  "8:0": {
+   "profres": {
+    "prof_res_frame": {
+     "pos": [
+      1.5,
+      263.0
+     ],
+     "size": [
+      0.10319767147302628,
+      0.02361111156642437
+     ],
+     "visible": true
+    }
+   }
+  },
+  "6:80": {
+   "profres2": {
+    "prof_res2_frame": {
+     "pos": [
+      2.5,
+      314.0
+     ],
+     "size": [
+      0.0436046511627907,
+      0.027777777777777776
+     ]
+    }
+   }
+  }
+ },
+ "specialtyIconSide": 0,
+ "specialty_frame": {
+  "pos": [
+   584.0,
+   159.0
+  ],
+  "size": [
+   0.0872092992067337,
+   0.02291666716337204
+  ]
+ },
+ "squad": {
+  "cellH": 30.0,
+  "downedHealthColor": [
+   0.7254999876022339,
+   0.6588000059127808,
+   0.7608000040054321,
+   1.0
+  ],
+  "enabled": true,
+  "fontColor": [
+   0.9646999835968018,
+   0.9333000183105469,
+   0.9528999924659729,
+   1.0
+  ],
+  "healthBarProfColor": true,
+  "hideNativeFrames": true,
+  "highHealthColor": [
+   0.5254999995231628,
+   0.7608000040054321,
+   0.6195999979972839,
+   1.0
+  ],
+  "layoutMode": 1,
+  "lowHealthColor": [
+   0.8784000277519226,
+   0.47839999198913574,
+   0.47839999198913574,
+   1.0
+  ],
+  "midHealthColor": [
+   0.9136999845504761,
+   0.7254999876022339,
+   0.4156999886035919,
+   1.0
+  ],
+  "minimapRoleMask": 48,
+  "rect": {
+   "pos": [
+    0.11409883946180344,
+    0.2697916626930237
+   ],
+   "size": [
+    0.20029069483280182,
+    0.3062500059604645
+   ]
+  },
+  "selfColor": [
+   0.9607999920845032,
+   0.6039000153541565,
+   0.7764999866485596,
+   1.0
+  ]
+ },
+ "squad_counters_frame": {
+  "pos": [
+   0.04752907156944275,
+   0.10555555671453476
+  ],
+  "size": [
+   0.06715116649866104,
+   0.02222222276031971
+  ]
+ },
+ "squad_toolbox_frame": {
+  "pos": [
+   0.02616279013454914,
+   0.05694444477558136
+  ],
+  "size": [
+   0.01976744271814823,
+   0.04722222313284874
+  ]
+ },
+ "targetEnabled": true,
+ "targetParts": {
+  "numbers": [
+   {
+    "em": -0.5,
+    "id": "n84be3c4e",
+    "kind": "targetPercent",
+    "off": [
+     -0.5093749761581421,
+     0.010416666977107525
+    ],
+    "part": "thealth"
+   }
+  ],
+  "parts": [
+   {
+    "dim": false,
+    "empty": "target-empty.png",
+    "id": "thealth",
+    "pic": "target-full-tint.png",
+    "pos": [
+     0.0,
+     1328.0
+    ],
+    "shape": "custom",
+    "size": [
+     0.1860465109348297,
+     0.06666667014360428
+    ],
+    "value": "targetHealth",
+    "tint": true
+   },
+   {
+    "dim": false,
+    "empty": "defiance-empty.png",
+    "id": "tdefy",
+    "pic": "defiance-full.png",
+    "pos": [
+     9.5,
+     1289.5
+    ],
+    "shape": "custom",
+    "size": [
+     0.12180232256650925,
+     0.02013888955116272
+    ],
+    "value": "defiance"
+   },
+   {
+    "id": "tname",
+    "pos": [
+     -0.5,
+     1386.0
+    ],
+    "size": [
+     0.16249999403953552,
+     0.0416666679084301
+    ],
+    "value": "targetName"
+   },
+   {
+    "id": "tbarrier",
+    "value": "barrier",
+    "ride": "thealth"
+   }
+  ]
+ },
+ "targetVariant": 2,
+ "target_frame": {
+  "pos": [
+   0.5,
+   0.11666999757289886
+  ],
+  "size": [
+   0.18604999780654907,
+   0.020829999819397926
+  ]
+ },
+ "target_portrait_frame": {
+  "pos": [
+   0.3895300030708313,
+   0.10971999913454056
+  ],
+  "size": [
+   0.02790999971330166,
+   0.0666700005531311
+  ]
+ },
+ "tboonEnabled": true,
+ "tboonGrowReverse": 1,
+ "tboonMode": 0,
+ "tboonWrapUp": 2,
+ "tboon_frame": {
+  "pos": [
+   -4.0,
+   1272.0
+  ],
+  "size": [
+   0.0872092992067337,
+   0.02291666716337204
+  ]
+ },
+ "tcondiEnabled": true,
+ "tcondiMode": 0,
+ "tcondiWrapUp": 2,
+ "tcondi_frame": {
+  "pos": [
+   0.0,
+   1272.0
+  ],
+  "size": [
+   0.0872092992067337,
+   0.02291666716337204
+  ]
+ },
+ "timFloatingIconTheme": "Sylvari Grove",
+ "timFloatingIconUseOtherTheme": true,
+ "timFloatingIconX": 11.0,
+ "timFloatingIconY": 652.0,
+ "timIconInChat": true,
+ "totherIconSize": 0.02222222276031971,
+ "totherWrapUp": 2,
+ "tother_frame": {
+  "pos": [
+   320.0,
+   1344.0
+  ],
+  "size": [
+   0.0872092992067337,
+   0.02291666716337204
+  ]
+ },
+ "utilityIconSize": 56.0,
+ "utility_group": {
+  "pos": [
+   107.0,
+   106.0
+  ]
+ },
+ "vitalsElements": {
+  "custom": true,
+  "from": {
+   "boxes": {
+    "enduranceFrame": {
+     "pos": [
+      -253.5,
+      370.0
+     ],
+     "size": [
+      0.07587209343910217,
+      0.009999999776482582
+     ]
+    },
+    "playerVitals": {
+     "pos": [
+      3.5,
+      97.0
+     ],
+     "size": [
+      0.05784883722662926,
+      0.1319444477558136
+     ]
+    },
+    "staminaFrame": {
+     "pos": [
+      -253.5,
+      355.0
+     ],
+     "size": [
+      0.07587209343910217,
+      0.006000000052154064
+     ]
+    }
+   },
+   "disp": [
+    3440.0,
+    1440.0
+   ],
+   "legacy": {
+    "barrier": 0,
+    "detachEnd": false,
+    "detachSta": false,
+    "mode": 0
+   }
+  },
+  "parts": [
+   {
+    "frames": {
+     "cols": 7,
+     "count": 21,
+     "pic": "health-cells.png",
+     "rows": 3,
+     "speed": 8.0
+    },
+    "id": "vhealth",
+    "pos": [
+     3.5,
+     97.0
+    ],
+    "shape": "frames",
+    "size": [
+     0.05784883722662926,
+     0.1319444477558136
+    ]
+   },
+   {
+    "frames": {
+     "cols": 7,
+     "count": 21,
+     "pic": "barrier-cells.png",
+     "rows": 3,
+     "speed": 8.0
+    },
+    "id": "vbarrier",
+    "pos": [
+     -75.5,
+     51.0
+    ],
+    "shape": "frames",
+    "size": [
+     0.02122092992067337,
+     0.05138888955116272
+    ],
+    "value": "barrier"
+   },
+   {
+    "frames": {
+     "cols": 7,
+     "count": 21,
+     "pic": "endurance-cells.png",
+     "rows": 3,
+     "speed": 8.0
+    },
+    "id": "vendur",
+    "pos": [
+     209.5,
+     148.0
+    ],
+    "shape": "frames",
+    "size": [
+     0.02877906896173954,
+     0.07222222536802292
+    ],
+    "value": "endurance"
+   },
+   {
+    "frames": {
+     "cols": 7,
+     "count": 21,
+     "pic": "stamina-cells.png",
+     "rows": 3,
+     "speed": 8.0
+    },
+    "id": "vstamina",
+    "pos": [
+     266.0,
+     182.5
+    ],
+    "shape": "frames",
+    "size": [
+     0.024418605491518974,
+     0.05763888731598854
+    ],
+    "value": "stamina"
+   },
+   {
+    "frames": {
+     "cols": 7,
+     "count": 21,
+     "pic": "pet-cells.png",
+     "rows": 3,
+     "speed": 8.0
+    },
+    "id": "vpet",
+    "pos": [
+     -639.0,
+     56.0
+    ],
+    "shape": "frames",
+    "size": [
+     0.0325581394135952,
+     0.07777778059244156
+    ],
+    "value": "pet"
+   }
+  ]
+ },
+ "vitalsEnabled": true,
+ "vitalsMode": 0,
+ "vitalsParts": {
+  "from": [
+   0,
+   false,
+   false,
+   0
+  ],
+  "health": "hbar"
+ },
+ "vote_kick_frame": {
+  "pos": [
+   0.5029069781303406,
+   0.28854167461395264
+  ],
+  "size": [
+   0.09418604522943497,
+   0.09930555522441864
+  ]
+ },
+ "watchfxEnabled": true,
+ "watchfxMode": 2,
+ "watchfx_frame": {
+  "pos": [
+   456.0,
+   872.0
+  ],
+  "size": [
+   0.10232558101415634,
+   0.04583333432674408
+  ]
+ },
+ "weaponIconSize": 56.0,
+ "weaponSwapIconSize": 56.0,
+ "weapon_group": {
+  "pos": [
+   -483.0,
+   92.0
+  ]
+ },
+ "weapon_swap_slot": {
+  "pos": [
+   -563.0,
+   89.0
+  ]
+ },
+ "xpBarPlaced": true,
+ "xpParts": {
+  "parts": [
+   {
+    "dim": false,
+    "empty": "vine-bar-bg.png",
+    "id": "xvine",
+    "pic": "vine-bar-fill.png",
+    "pos": [
+     -1498.0,
+     425.5
+    ],
+    "shape": "custom",
+    "size": [
+     0.11046511679887772,
+     0.03125
+    ],
+    "value": "experience"
+   }
+  ]
+ },
+ "xpPartsEnabled": true,
+ "xp_bar_frame": {
+  "pos": [
+   0.0,
+   1378.0
+  ],
+  "size": [
+   0.1104699969291687,
+   0.008329999633133411
+  ]
+ },
+ "hotbarShowPetHealth": false,
+ "clock": {
+  "enabled": true,
+  "style": 1,
+  "showSecondHand": false,
+  "numerals": false,
+  "frame": {
+   "pos": [
+    0.8627377015455178,
+    0.6887622744422008
+   ],
+   "size": [
+    0.0436046511627907,
+    0.10416666666666667
+   ]
+  }
+ },
+ "colTargetHostile": [
+  0.86,
+  0.24,
+  0.32,
+  1
+ ],
+ "colTargetNeutral": [
+  0.98,
+  0.74,
+  0.22,
+  1
+ ],
+ "colTargetFriendly": [
+  0.42,
+  0.76,
+  0.36,
+  1
+ ],
+ "colTargetHp": [
+  0.72,
+  0.6,
+  0.92,
+  1
+ ],
+ "chatMapLinkColorSet": true,
+ "chatMapLinkColor": [
+  0.96,
+  0.6,
+  0.78,
+  1
+ ],
+ "menuLauncherDimUntilHovered": true,
+ "defeatedEnabled": true,
+ "defeated_frame": {
+  "pos": [
+   0.5,
+   0.5
+  ],
+  "size": [
+   0.2,
+   0.145
+  ]
+ },
+ "rally": {
+  "enabled": true,
+  "hideNative": true,
+  "frame": {
+   "pos": [
+    0.5,
+    0.3
+   ],
+   "size": [
+    0.1117,
+    0.1333
+   ]
+  },
+  "showFor": "game"
+ },
+ "elementFonts": {
+  "target": {
+   "set": true,
+   "face": 3,
+   "google": "Caveat",
+   "px": 24
+  },
+  "conversation": {
+   "set": true,
+   "face": 3,
+   "google": "Lora",
+   "px": 18
+  },
+  "contentguide": {
+   "set": true,
+   "face": 3,
+   "google": "Lora",
+   "px": 16
+  },
+  "bl": {
+   "set": true,
+   "face": 3,
+   "google": "Lora",
+   "px": 16
+  }
+ },
+ "menuLauncherPanel": false,
+ "menuLauncherDiscs": false,
+ "menuLauncherIconSize": 38,
+ "menuLauncherGap": 2
+}

@@ -1,0 +1,52 @@
+{
+ "author": "PieOrCake.7635",
+ "base": {
+  "accent": "#E0283AFF",
+  "alerts": "#FFB52EFF",
+  "background": "#0D2E1FEB",
+  "borders": "#D9A53AFF",
+  "controls": "#1A4C34FF",
+  "text": "#FDF4E3FF"
+ },
+ "name": "Wintersday",
+ "overrides": {
+  "bubbleOther": "#1A4C34E6",
+  "bubbleSelf": "#7A1522E6",
+  "button": "#1F5A3DFF",
+  "buttonActive": "#B81F30FF",
+  "buttonHovered": "#2A7550FF",
+  "chatBg": "#0D2E1F00",
+  "checkMark": "#FFD34AFF",
+  "frameBg": "#071A11E6",
+  "frameBgHovered": "#0F3323F0",
+  "header": "#7A1522CC",
+  "headerHovered": "#A01C2DCC",
+  "popupBg": "#0D2E1FF5",
+  "scrollbarGrab": "#B98A34FF",
+  "senderOther": "#A8E0FFFF",
+  "senderSelf": "#FFD977FF",
+  "separator": "#B98A34FF",
+  "sliderGrab": "#E0283AFF",
+  "tab": "#1A4C34FF",
+  "tabActive": "#A01C2DFF",
+  "text": "#FDF4E3FF",
+  "textDisabled": "#A9BFB0FF",
+  "textSelected": "#E0283A66",
+  "timestamp": "#A9BFB0FF",
+  "titleBg": "#143F2BFF",
+  "titleBgActive": "#7A1522FF",
+  "unread": "#FF4A5AFF"
+ },
+ "pieUiTheme": 1,
+ "sizes": {
+  "bubble": 12.0,
+  "frame": 8.0,
+  "frameBorder": 0.0,
+  "grab": 8.0,
+  "popup": 10.0,
+  "scrollbar": 8.0,
+  "tab": 8.0,
+  "window": 12.0,
+  "windowBorder": 1.0
+ }
+}

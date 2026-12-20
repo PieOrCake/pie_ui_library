@@ -1,0 +1,1380 @@
+[
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "extend": 0.18000000715255737,
+  "file": "slot-frame.png",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "part": "hotbar.slot.frame",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "round-mask.png",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "part": "hotbar.slot.mask",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "extend": 0.18000000715255737,
+  "file": "slot-frame.png",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "part": "rewards.chest.frame",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "round-mask.png",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "part": "rewards.chest.mask",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "extend": 0.18000000715255737,
+  "file": "slot-frame.png",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "part": "instance.button.frame",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "round-mask.png",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "part": "instance.button.mask",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "extend": 0.10530000180006027,
+  "file": "minimap-wreath.png",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "part": "minimap.map.frame",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "round-mask.png",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "part": "minimap.map.mask",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "portrait-wreath.png",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "part": "player.portrait.frame",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "round-mask.png",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "part": "player.portrait.mask",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "portrait-wreath.png",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "part": "target.portrait.frame",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "round-mask.png",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "part": "target.portrait.mask",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "portrait-wreath.png",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "part": "party.portrait.frame",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "round-mask.png",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "part": "party.portrait.mask",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "portrait-wreath.png",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "part": "conversation.portrait.frame",
+  "slice": 8.0,
+  "extend": 0.1
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "round-mask.png",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "part": "conversation.portrait.mask",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-bg.png",
+  "fit": "border",
+  "opacity": 1.0,
+  "part": "chat.panel.background",
+  "slice": 124.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-mask.png",
+  "fit": "border",
+  "opacity": 1.0,
+  "part": "chat.panel.mask",
+  "slice": 124.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-frame.png",
+  "fit": "border_repeat",
+  "opacity": 1.0,
+  "part": "chat.panel.frame",
+  "slice": 124.0
+ },
+ {
+  "colour": "custom",
+  "file": "",
+  "part": "chat.panel.colour",
+  "tint": [
+   0.15700000524520874,
+   0.11800000071525574,
+   0.21199999749660492,
+   0.0
+  ]
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-bg.png",
+  "fit": "border",
+  "opacity": 1.0,
+  "part": "guide.panel.background",
+  "slice": 124.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-mask.png",
+  "fit": "border",
+  "opacity": 1.0,
+  "part": "guide.panel.mask",
+  "slice": 124.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-frame.png",
+  "fit": "border_repeat",
+  "opacity": 1.0,
+  "part": "guide.panel.frame",
+  "slice": 124.0
+ },
+ {
+  "colour": "custom",
+  "file": "",
+  "part": "guide.panel.colour",
+  "tint": [
+   0.15700000524520874,
+   0.11800000071525574,
+   0.21199999749660492,
+   0.0
+  ]
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-bg.png",
+  "fit": "border",
+  "opacity": 1.0,
+  "part": "party.panel.background",
+  "slice": 124.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-mask.png",
+  "fit": "border",
+  "opacity": 1.0,
+  "part": "party.panel.mask",
+  "slice": 124.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-frame.png",
+  "fit": "border_repeat",
+  "opacity": 1.0,
+  "part": "party.panel.frame",
+  "slice": 124.0
+ },
+ {
+  "colour": "custom",
+  "file": "",
+  "part": "party.panel.colour",
+  "tint": [
+   0.15700000524520874,
+   0.11800000071525574,
+   0.21199999749660492,
+   0.0
+  ]
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-bg.png",
+  "fit": "border",
+  "opacity": 1.0,
+  "part": "squad.panel.background",
+  "slice": 124.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-mask.png",
+  "fit": "border",
+  "opacity": 1.0,
+  "part": "squad.panel.mask",
+  "slice": 124.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-frame.png",
+  "fit": "border_repeat",
+  "opacity": 1.0,
+  "part": "squad.panel.frame",
+  "slice": 124.0
+ },
+ {
+  "colour": "custom",
+  "file": "",
+  "part": "squad.panel.colour",
+  "tint": [
+   0.15700000524520874,
+   0.11800000071525574,
+   0.21199999749660492,
+   0.0
+  ]
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-bg.png",
+  "fit": "border",
+  "opacity": 1.0,
+  "part": "groupfinder.panel.background",
+  "slice": 124.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-mask.png",
+  "fit": "border",
+  "opacity": 1.0,
+  "part": "groupfinder.panel.mask",
+  "slice": 124.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-frame.png",
+  "fit": "border_repeat",
+  "opacity": 1.0,
+  "part": "groupfinder.panel.frame",
+  "slice": 124.0
+ },
+ {
+  "colour": "custom",
+  "file": "",
+  "part": "groupfinder.panel.colour",
+  "tint": [
+   0.15700000524520874,
+   0.11800000071525574,
+   0.21199999749660492,
+   0.0
+  ]
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-bg.png",
+  "fit": "border",
+  "opacity": 1.0,
+  "part": "consumables.panel.background",
+  "slice": 124.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-mask.png",
+  "fit": "border",
+  "opacity": 1.0,
+  "part": "consumables.panel.mask",
+  "slice": 124.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-frame.png",
+  "fit": "border_repeat",
+  "opacity": 1.0,
+  "part": "consumables.panel.frame",
+  "slice": 124.0
+ },
+ {
+  "colour": "custom",
+  "file": "",
+  "part": "consumables.panel.colour",
+  "tint": [
+   0.15700000524520874,
+   0.11800000071525574,
+   0.21199999749660492,
+   0.0
+  ]
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-bg.png",
+  "fit": "border",
+  "opacity": 1.0,
+  "part": "mapclosing.panel.background",
+  "slice": 124.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-mask.png",
+  "fit": "border",
+  "opacity": 1.0,
+  "part": "mapclosing.panel.mask",
+  "slice": 124.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-frame.png",
+  "fit": "border_repeat",
+  "opacity": 1.0,
+  "part": "mapclosing.panel.frame",
+  "slice": 124.0
+ },
+ {
+  "colour": "custom",
+  "file": "",
+  "part": "mapclosing.panel.colour",
+  "tint": [
+   0.15700000524520874,
+   0.11800000071525574,
+   0.21199999749660492,
+   0.0
+  ]
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-bg.png",
+  "fit": "border",
+  "opacity": 1.0,
+  "part": "defeated.panel.background",
+  "slice": 124.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-mask.png",
+  "fit": "border",
+  "opacity": 1.0,
+  "part": "defeated.panel.mask",
+  "slice": 124.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-frame.png",
+  "fit": "border_repeat",
+  "opacity": 1.0,
+  "part": "defeated.panel.frame",
+  "slice": 124.0
+ },
+ {
+  "colour": "custom",
+  "file": "",
+  "part": "defeated.panel.colour",
+  "tint": [
+   0.15700000524520874,
+   0.11800000071525574,
+   0.21199999749660492,
+   0.0
+  ]
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-bg.png",
+  "fit": "border",
+  "opacity": 1.0,
+  "part": "conversation.panel.background",
+  "slice": 124.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-mask.png",
+  "fit": "border",
+  "opacity": 1.0,
+  "part": "conversation.panel.mask",
+  "slice": 124.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-frame.png",
+  "fit": "border_repeat",
+  "opacity": 1.0,
+  "part": "conversation.panel.frame",
+  "slice": 124.0
+ },
+ {
+  "colour": "custom",
+  "file": "",
+  "part": "conversation.panel.colour",
+  "tint": [
+   0.15700000524520874,
+   0.11800000071525574,
+   0.21199999749660492,
+   0.0
+  ]
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-bg-plain.png",
+  "fit": "border",
+  "opacity": 1.0,
+  "part": "loot.panel.background",
+  "slice": 40.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-mask-plain.png",
+  "fit": "border",
+  "opacity": 1.0,
+  "part": "loot.panel.mask",
+  "slice": 40.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-frame-slim.png",
+  "fit": "border_repeat",
+  "opacity": 1.0,
+  "part": "loot.panel.frame",
+  "slice": 30.0
+ },
+ {
+  "colour": "custom",
+  "file": "",
+  "part": "loot.panel.colour",
+  "tint": [
+   0.15700000524520874,
+   0.11800000071525574,
+   0.21199999749660492,
+   0.0
+  ]
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-bg-plain.png",
+  "fit": "border",
+  "opacity": 1.0,
+  "part": "notifications.panel.background",
+  "slice": 40.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-mask-plain.png",
+  "fit": "border",
+  "opacity": 1.0,
+  "part": "notifications.panel.mask",
+  "slice": 40.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-frame-slim.png",
+  "fit": "border_repeat",
+  "opacity": 1.0,
+  "part": "notifications.panel.frame",
+  "slice": 30.0
+ },
+ {
+  "colour": "custom",
+  "file": "",
+  "part": "notifications.panel.colour",
+  "tint": [
+   0.15700000524520874,
+   0.11800000071525574,
+   0.21199999749660492,
+   0.0
+  ]
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-bg-plain.png",
+  "fit": "border",
+  "opacity": 1.0,
+  "part": "mapmeta.panel.background",
+  "slice": 40.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-mask-plain.png",
+  "fit": "border",
+  "opacity": 1.0,
+  "part": "mapmeta.panel.mask",
+  "slice": 40.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-frame-slim.png",
+  "fit": "border_repeat",
+  "opacity": 1.0,
+  "part": "mapmeta.panel.frame",
+  "slice": 30.0
+ },
+ {
+  "colour": "custom",
+  "file": "",
+  "part": "mapmeta.panel.colour",
+  "tint": [
+   0.15700000524520874,
+   0.11800000071525574,
+   0.21199999749660492,
+   0.0
+  ]
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-bg-plain.png",
+  "fit": "border",
+  "opacity": 1.0,
+  "part": "interact.panel.background",
+  "slice": 40.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-mask-plain.png",
+  "fit": "border",
+  "opacity": 1.0,
+  "part": "interact.panel.mask",
+  "slice": 40.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-frame-slim.png",
+  "fit": "border_repeat",
+  "opacity": 1.0,
+  "part": "interact.panel.frame",
+  "slice": 30.0
+ },
+ {
+  "colour": "custom",
+  "file": "",
+  "part": "interact.panel.colour",
+  "tint": [
+   0.15700000524520874,
+   0.11800000071525574,
+   0.21199999749660492,
+   0.0
+  ]
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "strip-bg.png",
+  "fit": "border",
+  "opacity": 1.0,
+  "part": "effects.panel.background",
+  "slice": 22.0
+ },
+ {
+  "colour": "custom",
+  "file": "",
+  "part": "effects.panel.colour",
+  "tint": [
+   0.15700000524520874,
+   0.11800000071525574,
+   0.21199999749660492,
+   0.0
+  ]
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "panel-frame.png",
+  "fit": "border_repeat",
+  "opacity": 1.0,
+  "part": "worldmap.map.frame",
+  "slice": 124.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "strip-bg.png",
+  "fit": "border",
+  "opacity": 1.0,
+  "part": "worldmap.title.background",
+  "slice": 22.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "guide-divider.png",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "part": "guide.section.divider",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "strip-bg.png",
+  "fit": "border",
+  "opacity": 0.550000011920929,
+  "part": "guide.event.background",
+  "slice": 22.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "strip-bg.png",
+  "fit": "border",
+  "opacity": 0.550000011920929,
+  "part": "guide.heart.background",
+  "slice": 22.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "strip-bg.png",
+  "fit": "border",
+  "opacity": 0.550000011920929,
+  "part": "guide.story.background",
+  "slice": 22.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "strip-bg.png",
+  "fit": "border",
+  "opacity": 0.550000011920929,
+  "part": "guide.bonus.background",
+  "slice": 22.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "strip-bg.png",
+  "fit": "border",
+  "opacity": 0.550000011920929,
+  "part": "guide.achievements.background",
+  "slice": 22.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "strip-bg.png",
+  "fit": "border",
+  "opacity": 0.6000000238418579,
+  "part": "party.row.background",
+  "slice": 22.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "strip-bg.png",
+  "fit": "border",
+  "opacity": 0.6000000238418579,
+  "part": "squad.row.background",
+  "slice": 22.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "vine-bar-bg.png",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "part": "profres.bar.background",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "vine-bar-fill.png",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "part": "profres.bar.fill",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "vine-divider.png",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "part": "profres.bar.divider",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "vine-bar-bg.png",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "part": "profres.second.background",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "vine-bar-fill-lav.png",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "part": "profres.second.fill",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "vine-divider.png",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "part": "profres.second.divider",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "petal-lav.png",
+  "fit": "fit",
+  "opacity": 1.0,
+  "part": "profres.second.pip.lit",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "petal-lav.png",
+  "fit": "fit",
+  "opacity": 0.30000001192092896,
+  "part": "profres.second.pip.unlit",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "badge.png",
+  "fit": "fit",
+  "opacity": 1.0,
+  "part": "profres.badge",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "arrow-gain.png",
+  "fit": "fit",
+  "opacity": 1.0,
+  "part": "profres.arrow.gain",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "arrow-drain.png",
+  "fit": "fit",
+  "opacity": 1.0,
+  "part": "profres.arrow.drain",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "attune-fire.png",
+  "fit": "fit",
+  "opacity": 1.0,
+  "part": "profres.attune.fire",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "attune-water.png",
+  "fit": "fit",
+  "opacity": 1.0,
+  "part": "profres.attune.water",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "attune-air.png",
+  "fit": "fit",
+  "opacity": 1.0,
+  "part": "profres.attune.air",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "attune-earth.png",
+  "fit": "fit",
+  "opacity": 1.0,
+  "part": "profres.attune.earth",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "pip-mesmer.png",
+  "fit": "fit",
+  "opacity": 1.0,
+  "part": "profres.pip.lit.for_7",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "pip-mesmer-bud.png",
+  "fit": "fit",
+  "opacity": 0.699999988079071,
+  "part": "profres.pip.unlit.for_7",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "pip-troubadour.png",
+  "fit": "fit",
+  "opacity": 1.0,
+  "part": "profres.pip.lit.for_7_73",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "pip-troubadour-bud.png",
+  "fit": "fit",
+  "opacity": 0.699999988079071,
+  "part": "profres.pip.unlit.for_7_73",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "pip-virtuoso.png",
+  "fit": "fit",
+  "opacity": 1.0,
+  "part": "profres.pip.lit.for_7_66",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "pip-virtuoso-bud.png",
+  "fit": "fit",
+  "opacity": 0.699999988079071,
+  "part": "profres.pip.unlit.for_7_66",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "pip-firebrand.png",
+  "fit": "fit",
+  "opacity": 1.0,
+  "part": "profres.pip.lit.for_1_62",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "pip-firebrand-bud.png",
+  "fit": "fit",
+  "opacity": 0.699999988079071,
+  "part": "profres.pip.unlit.for_1_62",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "poppy-bar-bg.png",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "part": "profres.bar.background.for_2",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "poppy-bar-fill.png",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "part": "profres.bar.fill.for_2",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "petal.png",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "part": "profres.pip.lit.for_5",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "petal-spent.png",
+  "fit": "stretch",
+  "opacity": 0.44999998807907104,
+  "part": "profres.pip.unlit.for_5",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "ring-centre.png",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "part": "profres.ring.centre.for_5",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "vine-bar-fill.png",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "part": "guide.bar.fill",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "fit": "fit",
+  "opacity": 1.0,
+  "slice": 8.0,
+  "part": "profres.pip.lit.for_6_80",
+  "file": "pip-evoker.png"
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "fit": "fit",
+  "opacity": 0.7,
+  "slice": 8.0,
+  "part": "profres.pip.unlit.for_6_80",
+  "file": "pip-evoker-bud.png"
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "fit": "fit",
+  "opacity": 1.0,
+  "slice": 8.0,
+  "part": "profres.pip.lit.for_4_78",
+  "file": "pip-galeshot.png"
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "fit": "fit",
+  "opacity": 0.7,
+  "slice": 8.0,
+  "part": "profres.pip.unlit.for_4_78",
+  "file": "pip-galeshot-bud.png"
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "fit": "fit",
+  "opacity": 1.0,
+  "slice": 8.0,
+  "part": "profres.second.pip.lit.for_6_80",
+  "file": "pip-evoker-bell.png"
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "fit": "fit",
+  "opacity": 0.3,
+  "slice": 8.0,
+  "part": "profres.second.pip.unlit.for_6_80",
+  "file": "pip-evoker-bell.png"
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "fit": "fit",
+  "opacity": 1.0,
+  "slice": 8.0,
+  "part": "profres.marker.lit.for_8_60",
+  "file": "pip-scourge.png"
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "fit": "fit",
+  "opacity": 1.0,
+  "slice": 8.0,
+  "part": "profres.marker.lit.for_2_68",
+  "file": "pip-bladesworn.png"
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "fit": "fit",
+  "opacity": 1.0,
+  "slice": 8.0,
+  "part": "profres.marker.lit.for_9_79",
+  "file": "pip-conduit.png"
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "slice": 8.0,
+  "part": "profres.bar.background.for_6_67",
+  "file": "hydrangea-bar-bg.png"
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "slice": 8.0,
+  "part": "profres.bar.fill.for_6_67",
+  "file": "hydrangea-bar-fill.png"
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "slice": 8.0,
+  "part": "profres.bar.background.for_2_61",
+  "file": "poppy2-bar-bg.png"
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "slice": 8.0,
+  "part": "profres.bar.fill.for_2_61",
+  "file": "poppy2-bar-fill.png"
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "fit": "fit",
+  "opacity": 0.7,
+  "slice": 8.0,
+  "part": "profres.marker.unlit.for_8_60",
+  "file": "pip-scourge-bud.png"
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "fit": "fit",
+  "opacity": 0.7,
+  "slice": 8.0,
+  "part": "profres.marker.unlit.for_2_68",
+  "file": "pip-bladesworn-bud.png"
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "fit": "fit",
+  "opacity": 0.7,
+  "slice": 8.0,
+  "part": "profres.marker.unlit.for_9_79",
+  "file": "pip-conduit-bud.png"
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "slice": 8.0,
+  "part": "profres.bar.background.for_3_57",
+  "file": "vine-bar-bg.png"
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "slice": 8.0,
+  "part": "profres.bar.fill.for_3_57",
+  "file": "vine-bar-fill-heat.png"
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "slice": 8.0,
+  "part": "profres.bar.background.for_4_5",
+  "file": "vine-bar-bg.png"
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "slice": 8.0,
+  "part": "profres.bar.fill.for_4_5",
+  "file": "vine-bar-fill-astral.png"
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "slice": 8.0,
+  "part": "profres.bar.background.for_9",
+  "file": "vine-bar-bg.png"
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "slice": 8.0,
+  "part": "profres.bar.fill.for_9",
+  "file": "vine-bar-fill-mists.png"
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "slice": 8.0,
+  "part": "profres.bar.background.for_2_68",
+  "file": "vine-bar-bg.png"
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "fit": "stretch",
+  "opacity": 1.0,
+  "slice": 8.0,
+  "part": "profres.bar.fill.for_2_68",
+  "file": "vine-bar-fill-gold.png"
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "fit": "fit",
+  "opacity": 1.0,
+  "slice": 8.0,
+  "part": "profres.pip.lit",
+  "file": "blossom.png"
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "fit": "fit",
+  "opacity": 1.0,
+  "slice": 8.0,
+  "part": "profres.pip.unlit",
+  "file": "bud.png"
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "fit": "fit",
+  "opacity": 1.0,
+  "slice": 8.0,
+  "part": "profres.marker.lit",
+  "file": "blossom.png"
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "fit": "fit",
+  "opacity": 1.0,
+  "slice": 8.0,
+  "part": "profres.marker.unlit",
+  "file": "bud.png"
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "arrow-gain-unlit.png",
+  "fit": "fit",
+  "opacity": 1.0,
+  "part": "profres.arrow.gain.unlit",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "file": "arrow-drain-unlit.png",
+  "fit": "fit",
+  "opacity": 1.0,
+  "part": "profres.arrow.drain.unlit",
+  "slice": 8.0
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "opacity": 1.0,
+  "slice": 8.0,
+  "part": "defeated.message",
+  "file": "defeated-message.png",
+  "fit": "fit",
+  "sheet": {
+   "cols": 4,
+   "rows": 4,
+   "cells": "play",
+   "fps": 8
+  }
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "opacity": 1.0,
+  "slice": 8.0,
+  "part": "rally.picture",
+  "file": "rally-banner.png",
+  "fit": "fit",
+  "sheet": {
+   "cols": 5,
+   "rows": 4,
+   "cells": "play",
+   "fps": 8
+  }
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "opacity": 1.0,
+  "slice": 8.0,
+  "part": "clock.analog.face",
+  "file": "clock-face.png",
+  "fit": "fit"
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "opacity": 1.0,
+  "slice": 8.0,
+  "part": "clock.analog.hour",
+  "file": "clock-hour.png",
+  "fit": "fit"
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "opacity": 1.0,
+  "slice": 8.0,
+  "part": "clock.analog.minute",
+  "file": "clock-minute.png",
+  "fit": "fit"
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "opacity": 1.0,
+  "slice": 8.0,
+  "part": "clock.analog.cap",
+  "file": "clock-cap.png",
+  "fit": "fit"
+ },
+ {
+  "colour": "picture",
+  "empties": "reveal",
+  "opacity": 1.0,
+  "slice": 8.0,
+  "part": "clock.analog.frame",
+  "file": "minimap-wreath.png",
+  "fit": "fit"
+ },
+ {
+  "part": "menubar.icon.sheet",
+  "file": "menubar-icons.png",
+  "sheet": {
+   "cols": 11,
+   "rows": 1
+  },
+  "colour": "picture"
+ },
+ {
+  "part": "menubar.icon.hover",
+  "file": "menubar-hover.png",
+  "colour": "picture"
+ },
+ {
+  "part": "messenger.icon.picture",
+  "file": "messenger-icon.png",
+  "colour": "picture"
+ }
+]

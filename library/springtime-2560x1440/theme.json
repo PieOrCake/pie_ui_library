@@ -1,0 +1,52 @@
+{
+ "author": "PieOrCake.7635",
+ "base": {
+  "accent": "#E58AAEFF",
+  "alerts": "#FF7A93FF",
+  "background": "#2A2034EB",
+  "borders": "#9C7DB0FF",
+  "controls": "#3B2D48FF",
+  "text": "#F6EEF3FF"
+ },
+ "name": "Springtime",
+ "overrides": {
+  "bubbleOther": "#3B2D48E6",
+  "bubbleSelf": "#5A3E62E6",
+  "button": "#4A3858FF",
+  "buttonActive": "#8A5A86FF",
+  "buttonHovered": "#6A4A72FF",
+  "chatBg": "#2A203400",
+  "checkMark": "#F59AC6FF",
+  "frameBg": "#1E1726E6",
+  "frameBgHovered": "#2E2238F0",
+  "header": "#5A3E62CC",
+  "headerHovered": "#6A4A72CC",
+  "popupBg": "#2A2034F5",
+  "scrollbarGrab": "#6E5878FF",
+  "senderOther": "#A9C4F5FF",
+  "senderSelf": "#F59AC6FF",
+  "separator": "#6E5878FF",
+  "sliderGrab": "#E58AAEFF",
+  "tab": "#3B2D48FF",
+  "tabActive": "#6A4A72FF",
+  "text": "#F6EEF3FF",
+  "textDisabled": "#B9A8C2FF",
+  "textSelected": "#E58AAE66",
+  "timestamp": "#B9A8C2FF",
+  "titleBg": "#3B2D48FF",
+  "titleBgActive": "#5A3E62FF",
+  "unread": "#FF7A93FF"
+ },
+ "pieUiTheme": 1,
+ "sizes": {
+  "bubble": 12.0,
+  "frame": 8.0,
+  "frameBorder": 0.0,
+  "grab": 8.0,
+  "popup": 10.0,
+  "scrollbar": 8.0,
+  "tab": 8.0,
+  "window": 12.0,
+  "windowBorder": 1.0
+ }
+}

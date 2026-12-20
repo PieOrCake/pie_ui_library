@@ -1,0 +1,3985 @@
+{
+ "barCorners": 1.0,
+ "boonGrowReverse": 0,
+ "boonIconSize": 0.022,
+ "boonMode": 0,
+ "boonWrapUp": 2,
+ "boon_frame": {
+  "pos": [
+   190.0,
+   268.0
+  ],
+  "size": [
+   0.117187496875,
+   0.022916667
+  ]
+ },
+ "bottomLine": {
+  "bgColorOwn": [
+   0.0471,
+   0.1647,
+   0.1098,
+   0.94
+  ],
+  "bgColorSet": true,
+  "enabled": true,
+  "fontColor": [
+   0.9922,
+   0.9569,
+   0.8902,
+   1.0
+  ],
+  "rect": {
+   "pos": [
+    0.5,
+    0.99375
+   ]
+  },
+  "screenAnchor": 2,
+  "widgets": [
+   {
+    "clockSeconds": false,
+    "clockShowAll": false,
+    "color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "currencyId": 1,
+    "currencyIds": [],
+    "enabled": true,
+    "order": 0,
+    "slot": 1,
+    "subFlags": 4294967293,
+    "toggleIds": [],
+    "useCustomColor": false
+   },
+   {
+    "clockSeconds": false,
+    "clockShowAll": false,
+    "color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "currencyId": 1,
+    "currencyIds": [],
+    "enabled": true,
+    "order": 10,
+    "slot": 0,
+    "subFlags": 4294967275,
+    "toggleIds": [],
+    "useCustomColor": false
+   },
+   {
+    "clockSeconds": false,
+    "clockShowAll": false,
+    "color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "currencyId": 1,
+    "currencyIds": [],
+    "enabled": true,
+    "order": 0,
+    "slot": 1,
+    "subFlags": 4294967295,
+    "toggleIds": [],
+    "useCustomColor": false
+   },
+   {
+    "clockSeconds": false,
+    "clockShowAll": false,
+    "color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "currencyId": 1,
+    "currencyIds": [],
+    "enabled": false,
+    "order": 0,
+    "slot": 1,
+    "subFlags": 4294967295,
+    "toggleIds": [],
+    "useCustomColor": false
+   },
+   {
+    "clockSeconds": false,
+    "clockShowAll": false,
+    "color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "currencyId": 1,
+    "currencyIds": [],
+    "enabled": false,
+    "order": 0,
+    "slot": 0,
+    "subFlags": 4294967295,
+    "toggleIds": [],
+    "useCustomColor": false
+   },
+   {
+    "clockSeconds": false,
+    "clockShowAll": false,
+    "color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "currencyId": 1,
+    "currencyIds": [],
+    "enabled": true,
+    "order": 0,
+    "slot": 1,
+    "subFlags": 4294967295,
+    "toggleIds": [],
+    "useCustomColor": false
+   },
+   {
+    "clockSeconds": false,
+    "clockShowAll": false,
+    "color": [
+     0.9390681,
+     0.76578623,
+     0.0,
+     1.0
+    ],
+    "currencyId": 1,
+    "currencyIds": [
+     1
+    ],
+    "enabled": true,
+    "order": 30,
+    "slot": 0,
+    "subFlags": 4294967295,
+    "toggleIds": [],
+    "useCustomColor": true
+   },
+   {
+    "clockSeconds": false,
+    "clockShowAll": false,
+    "color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "currencyId": 1,
+    "currencyIds": [],
+    "enabled": true,
+    "order": 0,
+    "slot": 0,
+    "subFlags": 4294967295,
+    "toggleIds": [],
+    "useCustomColor": false
+   },
+   {
+    "clockSeconds": false,
+    "clockShowAll": false,
+    "color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "currencyId": 1,
+    "currencyIds": [],
+    "enabled": true,
+    "order": 0,
+    "slot": 0,
+    "subFlags": 4294967295,
+    "toggleIds": [],
+    "useCustomColor": false
+   },
+   {
+    "clockSeconds": true,
+    "clockShowAll": false,
+    "color": [
+     0.970387,
+     0.98207885,
+     0.0,
+     1.0
+    ],
+    "currencyId": 1,
+    "currencyIds": [],
+    "enabled": true,
+    "order": 0,
+    "slot": 0,
+    "subFlags": 4294967295,
+    "toggleIds": [],
+    "useCustomColor": true
+   },
+   {
+    "clockSeconds": false,
+    "clockShowAll": false,
+    "color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "currencyId": 1,
+    "currencyIds": [],
+    "enabled": false,
+    "order": 0,
+    "slot": 0,
+    "subFlags": 4294967295,
+    "toggleIds": [],
+    "useCustomColor": false
+   },
+   {
+    "clockSeconds": false,
+    "clockShowAll": false,
+    "color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "currencyId": 1,
+    "currencyIds": [],
+    "enabled": false,
+    "order": 0,
+    "slot": 0,
+    "subFlags": 4294967295,
+    "toggleIds": [],
+    "useCustomColor": false
+   },
+   {
+    "clockSeconds": false,
+    "clockShowAll": false,
+    "color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "currencyId": 1,
+    "currencyIds": [],
+    "enabled": false,
+    "order": 0,
+    "slot": 0,
+    "subFlags": 4294967295,
+    "toggleIds": [],
+    "useCustomColor": false
+   },
+   {
+    "clockSeconds": false,
+    "clockShowAll": false,
+    "color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "currencyId": 1,
+    "currencyIds": [],
+    "enabled": false,
+    "order": 0,
+    "slot": 0,
+    "subFlags": 4294967295,
+    "toggleIds": [],
+    "useCustomColor": false
+   },
+   {
+    "clockSeconds": false,
+    "clockShowAll": false,
+    "color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "currencyId": 1,
+    "currencyIds": [],
+    "enabled": false,
+    "order": 0,
+    "slot": 0,
+    "subFlags": 4294967295,
+    "toggleIds": [],
+    "useCustomColor": false
+   },
+   {
+    "clockSeconds": false,
+    "clockShowAll": false,
+    "color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "currencyId": 1,
+    "currencyIds": [],
+    "enabled": false,
+    "order": 0,
+    "slot": 0,
+    "subFlags": 4294967295,
+    "toggleIds": [],
+    "useCustomColor": false
+   },
+   {
+    "clockSeconds": false,
+    "clockShowAll": false,
+    "color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "currencyId": 1,
+    "currencyIds": [],
+    "enabled": false,
+    "order": 0,
+    "slot": 0,
+    "subFlags": 4294967295,
+    "toggleIds": [],
+    "useCustomColor": false
+   }
+  ]
+ },
+ "castBarEnabled": true,
+ "castBarVariant": 2,
+ "castParts": {
+  "parts": [
+   {
+    "frames": {
+     "cols": 5,
+     "count": 25,
+     "move": "snap",
+     "pic": "steam.png",
+     "rows": 5,
+     "tint": true
+    },
+    "id": "ccast",
+    "pos": [
+     364.0,
+     184.0
+    ],
+    "shape": "frames",
+    "size": [
+     0.121875002125,
+     0.05277778
+    ],
+    "value": "cast"
+   },
+   {
+    "id": "cicon",
+    "pos": [
+     250.0,
+     119.0
+    ],
+    "size": [
+     0.012500000562499999,
+     0.022222223
+    ],
+    "value": "castIcon"
+   }
+  ]
+ },
+ "cast_bar_frame": {
+  "pos": [
+   -12.0,
+   184.0
+  ],
+  "size": [
+   0.11718843749999999,
+   0.01806
+  ]
+ },
+ "chatColors": [
+  {
+   "name": [
+    1.0,
+    0.5412,
+    0.5765,
+    1.0
+   ],
+   "sender": [
+    1.0,
+    0.6559,
+    0.6824,
+    1.0
+   ],
+   "text": [
+    1.0,
+    0.5412,
+    0.5765,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.8235,
+    0.651,
+    0.949,
+    1.0
+   ],
+   "sender": [
+    0.8676,
+    0.7383,
+    0.9617,
+    1.0
+   ],
+   "text": [
+    0.9529,
+    0.9176,
+    0.9412,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.58394396,
+    0.98566306,
+    0.48753226,
+    1.0
+   ],
+   "sender": [
+    0.58431375,
+    0.9843137,
+    0.4862745,
+    1.0
+   ],
+   "text": [
+    0.58431375,
+    0.9843137,
+    0.4862745,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.5608,
+    0.8275,
+    0.9412,
+    1.0
+   ],
+   "sender": [
+    0.6706,
+    0.8706,
+    0.9559,
+    1.0
+   ],
+   "text": [
+    0.9529,
+    0.9176,
+    0.9412,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.11346209,
+    0.9892473,
+    0.11346209,
+    1.0
+   ],
+   "sender": [
+    0.11372549,
+    0.9882353,
+    0.11372549,
+    1.0
+   ],
+   "text": [
+    0.11372549,
+    0.9882353,
+    0.11372549,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.949,
+    0.851,
+    0.5412,
+    1.0
+   ],
+   "sender": [
+    0.9617,
+    0.8882,
+    0.6559,
+    1.0
+   ],
+   "text": [
+    0.9529,
+    0.9176,
+    0.9412,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.9608,
+    0.6039,
+    0.7765,
+    1.0
+   ],
+   "sender": [
+    0.9706,
+    0.7029,
+    0.8324,
+    1.0
+   ],
+   "text": [
+    0.9529,
+    0.9176,
+    0.9412,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.8235,
+    0.651,
+    0.949,
+    1.0
+   ],
+   "sender": [
+    0.8676,
+    0.7383,
+    0.9617,
+    1.0
+   ],
+   "text": [
+    0.9529,
+    0.9176,
+    0.9412,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.9529412,
+    0.91764706,
+    0.9411765,
+    1.0
+   ],
+   "sender": [
+    0.7019608,
+    0.69411767,
+    0.69803923,
+    1.0
+   ],
+   "text": [
+    0.9529,
+    0.9176,
+    0.9412,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.9641577,
+    0.27300525,
+    0.27300525,
+    1.0
+   ],
+   "sender": [
+    0.9647059,
+    0.27450982,
+    0.27450982,
+    1.0
+   ],
+   "text": [
+    0.9529412,
+    0.91764706,
+    0.9411765,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.2983004,
+    0.4599626,
+    0.9247312,
+    1.0
+   ],
+   "sender": [
+    0.29803923,
+    0.45882353,
+    0.9254902,
+    1.0
+   ],
+   "text": [
+    0.29803923,
+    0.45882353,
+    0.9254902,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.3526933,
+    0.75633174,
+    0.9283154,
+    1.0
+   ],
+   "sender": [
+    0.3529412,
+    0.75686276,
+    0.92941177,
+    1.0
+   ],
+   "text": [
+    0.3529412,
+    0.75686276,
+    0.92941177,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.498,
+    0.7843,
+    0.9098,
+    1.0
+   ],
+   "sender": [
+    0.6235,
+    0.8382,
+    0.9324,
+    1.0
+   ],
+   "text": [
+    0.62352943,
+    0.8392157,
+    0.93333334,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.9928315,
+    0.49911314,
+    0.09252193,
+    1.0
+   ],
+   "sender": [
+    0.99215686,
+    0.49803922,
+    0.09411765,
+    1.0
+   ],
+   "text": [
+    0.99215686,
+    0.49803922,
+    0.09411765,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.9608,
+    0.6039,
+    0.7765,
+    1.0
+   ],
+   "sender": [
+    0.9706,
+    0.7029,
+    0.8324,
+    1.0
+   ],
+   "text": [
+    0.9608,
+    0.6039,
+    0.7765,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.9686,
+    0.6588,
+    0.8118,
+    1.0
+   ],
+   "sender": [
+    0.9765,
+    0.7441,
+    0.8589,
+    1.0
+   ],
+   "text": [
+    0.9686,
+    0.6588,
+    0.8118,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.8888889,
+    0.88659316,
+    0.67542815,
+    1.0
+   ],
+   "sender": [
+    0.8901961,
+    0.8862745,
+    0.6745098,
+    1.0
+   ],
+   "text": [
+    0.8901961,
+    0.8862745,
+    0.6745098,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.7216,
+    0.7686,
+    0.9098,
+    1.0
+   ],
+   "sender": [
+    0.7912,
+    0.8264,
+    0.9324,
+    1.0
+   ],
+   "text": [
+    0.9529,
+    0.9176,
+    0.9412,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.949,
+    0.7098,
+    0.5412,
+    1.0
+   ],
+   "sender": [
+    0.9617,
+    0.7823,
+    0.6559,
+    1.0
+   ],
+   "text": [
+    0.9529,
+    0.9176,
+    0.9412,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.8471,
+    0.898,
+    0.6039,
+    1.0
+   ],
+   "sender": [
+    0.8853,
+    0.9235,
+    0.7029,
+    1.0
+   ],
+   "text": [
+    0.9529,
+    0.9176,
+    0.9412,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.8039,
+    0.749,
+    0.8392,
+    1.0
+   ],
+   "sender": [
+    0.8529,
+    0.8117,
+    0.8794,
+    1.0
+   ],
+   "text": [
+    0.9529,
+    0.9176,
+    0.9412,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.8039,
+    0.749,
+    0.8392,
+    1.0
+   ],
+   "sender": [
+    0.8529,
+    0.8117,
+    0.8794,
+    1.0
+   ],
+   "text": [
+    0.9529,
+    0.9176,
+    0.9412,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.7216,
+    0.8784,
+    0.6039,
+    1.0
+   ],
+   "sender": [
+    0.7912,
+    0.9088,
+    0.7029,
+    1.0
+   ],
+   "text": [
+    0.9529,
+    0.9176,
+    0.9412,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    1.0,
+    0.6039,
+    0.6039,
+    1.0
+   ],
+   "sender": [
+    1.0,
+    0.7029,
+    0.7029,
+    1.0
+   ],
+   "text": [
+    1.0,
+    0.6039,
+    0.6039,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.6627,
+    0.7216,
+    0.9412,
+    1.0
+   ],
+   "sender": [
+    0.747,
+    0.7912,
+    0.9559,
+    1.0
+   ],
+   "text": [
+    0.9529,
+    0.9176,
+    0.9412,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.949,
+    0.851,
+    0.5412,
+    1.0
+   ],
+   "sender": [
+    0.9617,
+    0.8882,
+    0.6559,
+    1.0
+   ],
+   "text": [
+    0.9529,
+    0.9176,
+    0.9412,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.9713262,
+    0.28547937,
+    0.7440068,
+    1.0
+   ],
+   "sender": [
+    0.972549,
+    0.28627452,
+    0.74509805,
+    1.0
+   ],
+   "text": [
+    0.972549,
+    0.28627452,
+    0.74509805,
+    1.0
+   ]
+  },
+  {
+   "name": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "sender": [
+    0.847,
+    0.996,
+    0.447,
+    1.0
+   ],
+   "text": [
+    0.847,
+    0.996,
+    0.447,
+    1.0
+   ]
+  }
+ ],
+ "chatEnabled": true,
+ "chatMapLinkColor": [
+  1.0,
+  0.5608,
+  0.6118,
+  1.0
+ ],
+ "chatMapLinkColorSet": true,
+ "chat_frame": {
+  "pos": [
+   0.130859375,
+   0.8541667
+  ],
+  "size": [
+   0.23671875,
+   0.2638889
+  ]
+ },
+ "classfxGrowReverse": 0,
+ "classfxIconSize": 0.022222223,
+ "classfxWrapUp": 2,
+ "classfx_frame": {
+  "pos": [
+   560.0,
+   96.0
+  ],
+  "size": [
+   0.117187496875,
+   0.022916667
+  ]
+ },
+ "clock": {
+  "enabled": true,
+  "frame": {
+   "pos": [
+    0.78925780625,
+    0.96770835
+   ],
+   "size": [
+    0.04101562390625,
+    0.06875
+   ]
+  },
+  "numerals": false,
+  "showSecondHand": false,
+  "style": 1
+ },
+ "colBarrier": [
+  0.4353,
+  0.8157,
+  0.9608,
+  1.0
+ ],
+ "colCastFill": [
+  1.0,
+  0.95,
+  0.85,
+  1.0
+ ],
+ "colCastInterrupt": [
+  1.0,
+  0.22,
+  0.16,
+  1.0
+ ],
+ "colCatalyst": [
+  0.9647,
+  0.7529,
+  0.1882,
+  1.0
+ ],
+ "colDefiance": [
+  0.298,
+  0.7373,
+  0.9255,
+  1.0
+ ],
+ "colDefianceRegen": [
+  0.9647,
+  0.7255,
+  0.1333,
+  1.0
+ ],
+ "colDruid": [
+  0.4353,
+  0.8392,
+  0.9608,
+  1.0
+ ],
+ "colEnd": [
+  0.9647,
+  0.7255,
+  0.1333,
+  1.0
+ ],
+ "colEngineer": [
+  0.9608,
+  0.4,
+  0.1647,
+  1.0
+ ],
+ "colGuardian": [
+  0.3608,
+  0.7843,
+  0.9608,
+  1.0
+ ],
+ "colHp": [
+  0.8784,
+  0.1569,
+  0.2275,
+  1.0
+ ],
+ "colHpLow": [
+  0.8784,
+  0.1569,
+  0.2275,
+  1.0
+ ],
+ "colHpMid": [
+  0.8784,
+  0.1569,
+  0.2275,
+  1.0
+ ],
+ "colLifeForce": [
+  0.1843,
+  0.7686,
+  0.4235,
+  1.0
+ ],
+ "colMalice": [
+  0.8784,
+  0.1569,
+  0.2275,
+  1.0
+ ],
+ "colMesmer": [
+  0.7098,
+  0.3961,
+  0.9412,
+  1.0
+ ],
+ "colPetHp": [
+  0.6902,
+  0.298,
+  0.9412,
+  1.0
+ ],
+ "colRanger": [
+  0.3098,
+  0.7686,
+  0.3608,
+  1.0
+ ],
+ "colRevenant": [
+  0.8471,
+  0.1882,
+  0.2902,
+  1.0
+ ],
+ "colShadowForce": [
+  0.6471,
+  0.3451,
+  0.9176,
+  1.0
+ ],
+ "colStamina": [
+  0.9608,
+  0.5412,
+  0.1216,
+  1.0
+ ],
+ "colTargetFriendly": [
+  0.2471,
+  0.8627,
+  0.4471,
+  1.0
+ ],
+ "colTargetHostile": [
+  1.0,
+  0.2,
+  0.2745,
+  1.0
+ ],
+ "colTargetHp": [
+  0.4353,
+  0.7765,
+  1.0,
+  1.0
+ ],
+ "colTargetNeutral": [
+  1.0,
+  0.7882,
+  0.2353,
+  1.0
+ ],
+ "colThief": [
+  0.9412,
+  0.2902,
+  0.2902,
+  1.0
+ ],
+ "colTrack": [
+  0.0431,
+  0.1216,
+  0.0863,
+  0.85
+ ],
+ "colVitalsText": [
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "colWarrior": [
+  0.9647,
+  0.6902,
+  0.1333,
+  1.0
+ ],
+ "condiGrowReverse": 0,
+ "condiIconSize": 0.022222223,
+ "condiMode": 0,
+ "condiWrapUp": 2,
+ "condi_frame": {
+  "pos": [
+   190.0,
+   308.0
+  ],
+  "size": [
+   0.117187496875,
+   0.022916667
+  ]
+ },
+ "contentGuide": {
+  "backgroundOpacity": 1.0,
+  "enabled": true,
+  "frame": {
+   "pos": [
+    0.8050780974999998,
+    0.0020833334
+   ],
+   "size": [
+    0.19453126093749998,
+    0.66597223
+   ]
+  }
+ },
+ "conversation": {
+  "enabled": true,
+  "frame": {
+   "pos": [
+    0.21875,
+    0.15555556
+   ],
+   "size": [
+    0.4296909375,
+    0.26389
+   ]
+  },
+  "hideNative": true,
+  "textColour": [
+   0.9922,
+   0.9569,
+   0.8902,
+   1.0
+  ],
+  "textColourSet": true
+ },
+ "defeatedEnabled": true,
+ "defeated_frame": {
+  "pos": [
+   0.5,
+   0.4611111
+  ],
+  "size": [
+   0.26875,
+   0.14444445
+  ]
+ },
+ "elementFonts": {
+  "bl": {
+   "face": 3,
+   "google": "Lora",
+   "px": 16.0,
+   "set": true
+  },
+  "contentguide": {
+   "face": 3,
+   "google": "Lora",
+   "px": 17.0,
+   "set": true
+  },
+  "conversation": {
+   "face": 3,
+   "google": "Lora",
+   "px": 18.0,
+   "set": true
+  },
+  "target": {
+   "face": 3,
+   "google": "Berkshire Swash",
+   "px": 24.0,
+   "set": true
+  }
+ },
+ "elementLayers": {
+  "loot": 1,
+  "profres": 1,
+  "profres2": 1
+ },
+ "elementRules": {
+  "chat_icon": [
+   {
+    "conds": [
+     {
+      "from": 0.0,
+      "hold": 1.0,
+      "not": false,
+      "o": 0,
+      "t": "unread_whispers",
+      "to": 0.0
+     }
+    ],
+    "fade": 0.4,
+    "match": "all",
+    "mo": {
+     "bounce": 1,
+     "bounceAmt": 0.08,
+     "bounceHz": 1.0
+    },
+    "opacity": null,
+    "tint": null
+   }
+  ],
+  "loot_cascade": [
+   {
+    "conds": [
+     {
+      "from": 0.0,
+      "hold": 10.2,
+      "not": false,
+      "o": 0,
+      "t": "loot",
+      "to": 50.0
+     }
+    ],
+    "fade": 0.5,
+    "match": "all",
+    "opacity": 1.0,
+    "tint": null
+   }
+  ]
+ },
+ "groupFinder": {
+  "enabled": true,
+  "frame": {
+   "pos": [
+    0.012500000562499999,
+    0.4888889
+   ],
+   "size": [
+    0.21874906249999998,
+    0.36111
+   ]
+  },
+  "maxHeight": 0.19861111
+ },
+ "group_requests_frame": {
+  "pos": [
+   0.17265625,
+   0.4652778
+  ],
+  "size": [
+   0.12656249796875,
+   0.06388889
+  ]
+ },
+ "hideNativeBoons": true,
+ "hideNativeCastBar": true,
+ "hideNativeChat": true,
+ "hideNativeContentGuide": true,
+ "hideNativeDefeated": true,
+ "hideNativeHealthGlobe": true,
+ "hideNativeHotbarCluster": true,
+ "hideNativeMap": true,
+ "hideNativeMenuBar": true,
+ "hideNativeMount": true,
+ "hideNativeProfBar": true,
+ "hideNativeTarget": true,
+ "hideNativeUtilityBar": true,
+ "hideNativeWeaponSkills": true,
+ "hideNativeXp": true,
+ "hotbarAutoCastColor": [
+  1.0,
+  0.8275,
+  0.2902,
+  1.0
+ ],
+ "hotbarAutoCastColorSet": true,
+ "hotbarAutoCastStyle": 2,
+ "hotbarChargeLineColor": [
+  1.0,
+  0.8275,
+  0.2902,
+  1.0
+ ],
+ "hotbarChargeLineColorSet": true,
+ "hotbarChargeLineWidth": 4.0,
+ "hotbarEnabled": true,
+ "hotbarPetFreeSlots": true,
+ "hotbarProfessionFreeSlots": true,
+ "hotbarShowPetHealth": false,
+ "hotbarShowProfession": true,
+ "imageLayers": [
+  {
+   "combatOpacity": 1.0,
+   "file": "train-back.png",
+   "flipX": false,
+   "flipY": false,
+   "front": false,
+   "h": 185.0,
+   "id": "trainback",
+   "keepAspect": true,
+   "layer": -5,
+   "locked": true,
+   "name": "Track and snow",
+   "outOfCombatOpacity": 1.0,
+   "pos": [
+    -17.0,
+    92.5
+   ],
+   "rotate": 0,
+   "showWhileDefeated": false,
+   "showWhileDowned": true,
+   "slice": 0.0,
+   "tint": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "w": 1270.0
+  },
+  {
+   "combatOpacity": 1.0,
+   "file": "wheel-small.png",
+   "flipX": false,
+   "flipY": false,
+   "front": false,
+   "h": 27.1,
+   "id": "wheel1",
+   "keepAspect": true,
+   "layer": -4,
+   "locked": true,
+   "name": "Wheel 1",
+   "outOfCombatOpacity": 1.0,
+   "pos": [
+    -511.6,
+    38.1
+   ],
+   "rotate": 0,
+   "rules": [
+    {
+     "conds": [
+      {
+       "from": 0.0,
+       "hold": 5.0,
+       "not": false,
+       "o": 0,
+       "t": "combat",
+       "to": 0.0
+      }
+     ],
+     "fade": 1.5,
+     "match": "all",
+     "mo": {
+      "rpm": 61.0,
+      "spin": 1
+     },
+     "opacity": null,
+     "tint": null
+    }
+   ],
+   "showWhileDefeated": false,
+   "showWhileDowned": true,
+   "slice": 0.0,
+   "tint": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "w": 27.1
+  },
+  {
+   "combatOpacity": 1.0,
+   "file": "wheel-small.png",
+   "flipX": false,
+   "flipY": false,
+   "front": false,
+   "h": 27.1,
+   "id": "wheel2",
+   "keepAspect": true,
+   "layer": -4,
+   "locked": true,
+   "name": "Wheel 2",
+   "outOfCombatOpacity": 1.0,
+   "pos": [
+    -470.4,
+    38.1
+   ],
+   "rotate": 0,
+   "rules": [
+    {
+     "conds": [
+      {
+       "from": 0.0,
+       "hold": 5.0,
+       "not": false,
+       "o": 0,
+       "t": "combat",
+       "to": 0.0
+      }
+     ],
+     "fade": 1.5,
+     "match": "all",
+     "mo": {
+      "rpm": 61.0,
+      "spin": 1
+     },
+     "opacity": null,
+     "tint": null
+    }
+   ],
+   "showWhileDefeated": false,
+   "showWhileDowned": true,
+   "slice": 0.0,
+   "tint": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "w": 27.1
+  },
+  {
+   "combatOpacity": 1.0,
+   "file": "wheel-small.png",
+   "flipX": false,
+   "flipY": false,
+   "front": false,
+   "h": 27.1,
+   "id": "wheel3",
+   "keepAspect": true,
+   "layer": -4,
+   "locked": true,
+   "name": "Wheel 3",
+   "outOfCombatOpacity": 1.0,
+   "pos": [
+    -247.6,
+    38.1
+   ],
+   "rotate": 0,
+   "rules": [
+    {
+     "conds": [
+      {
+       "from": 0.0,
+       "hold": 5.0,
+       "not": false,
+       "o": 0,
+       "t": "combat",
+       "to": 0.0
+      }
+     ],
+     "fade": 1.5,
+     "match": "all",
+     "mo": {
+      "rpm": 61.0,
+      "spin": 1
+     },
+     "opacity": null,
+     "tint": null
+    }
+   ],
+   "showWhileDefeated": false,
+   "showWhileDowned": true,
+   "slice": 0.0,
+   "tint": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "w": 27.1
+  },
+  {
+   "combatOpacity": 1.0,
+   "file": "wheel-small.png",
+   "flipX": false,
+   "flipY": false,
+   "front": false,
+   "h": 27.1,
+   "id": "wheel4",
+   "keepAspect": true,
+   "layer": -4,
+   "locked": true,
+   "name": "Wheel 4",
+   "outOfCombatOpacity": 1.0,
+   "pos": [
+    -206.5,
+    38.1
+   ],
+   "rotate": 0,
+   "rules": [
+    {
+     "conds": [
+      {
+       "from": 0.0,
+       "hold": 5.0,
+       "not": false,
+       "o": 0,
+       "t": "combat",
+       "to": 0.0
+      }
+     ],
+     "fade": 1.5,
+     "match": "all",
+     "mo": {
+      "rpm": 61.0,
+      "spin": 1
+     },
+     "opacity": null,
+     "tint": null
+    }
+   ],
+   "showWhileDefeated": false,
+   "showWhileDowned": true,
+   "slice": 0.0,
+   "tint": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "w": 27.1
+  },
+  {
+   "combatOpacity": 1.0,
+   "file": "wheel-small.png",
+   "flipX": false,
+   "flipY": false,
+   "front": false,
+   "h": 27.1,
+   "id": "wheel5",
+   "keepAspect": true,
+   "layer": -4,
+   "locked": true,
+   "name": "Wheel 5",
+   "outOfCombatOpacity": 1.0,
+   "pos": [
+    -135.6,
+    38.1
+   ],
+   "rotate": 0,
+   "rules": [
+    {
+     "conds": [
+      {
+       "from": 0.0,
+       "hold": 5.0,
+       "not": false,
+       "o": 0,
+       "t": "combat",
+       "to": 0.0
+      }
+     ],
+     "fade": 1.5,
+     "match": "all",
+     "mo": {
+      "rpm": 61.0,
+      "spin": 1
+     },
+     "opacity": null,
+     "tint": null
+    }
+   ],
+   "showWhileDefeated": false,
+   "showWhileDowned": true,
+   "slice": 0.0,
+   "tint": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "w": 27.1
+  },
+  {
+   "combatOpacity": 1.0,
+   "file": "wheel-small.png",
+   "flipX": false,
+   "flipY": false,
+   "front": false,
+   "h": 27.1,
+   "id": "wheel6",
+   "keepAspect": true,
+   "layer": -4,
+   "locked": true,
+   "name": "Wheel 6",
+   "outOfCombatOpacity": 1.0,
+   "pos": [
+    -94.4,
+    38.1
+   ],
+   "rotate": 0,
+   "rules": [
+    {
+     "conds": [
+      {
+       "from": 0.0,
+       "hold": 5.0,
+       "not": false,
+       "o": 0,
+       "t": "combat",
+       "to": 0.0
+      }
+     ],
+     "fade": 1.5,
+     "match": "all",
+     "mo": {
+      "rpm": 61.0,
+      "spin": 1
+     },
+     "opacity": null,
+     "tint": null
+    }
+   ],
+   "showWhileDefeated": false,
+   "showWhileDowned": true,
+   "slice": 0.0,
+   "tint": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "w": 27.1
+  },
+  {
+   "combatOpacity": 1.0,
+   "file": "wheel-small.png",
+   "flipX": false,
+   "flipY": false,
+   "front": false,
+   "h": 27.1,
+   "id": "wheel7",
+   "keepAspect": true,
+   "layer": -4,
+   "locked": true,
+   "name": "Wheel 7",
+   "outOfCombatOpacity": 1.0,
+   "pos": [
+    128.4,
+    38.1
+   ],
+   "rotate": 0,
+   "rules": [
+    {
+     "conds": [
+      {
+       "from": 0.0,
+       "hold": 5.0,
+       "not": false,
+       "o": 0,
+       "t": "combat",
+       "to": 0.0
+      }
+     ],
+     "fade": 1.5,
+     "match": "all",
+     "mo": {
+      "rpm": 61.0,
+      "spin": 1
+     },
+     "opacity": null,
+     "tint": null
+    }
+   ],
+   "showWhileDefeated": false,
+   "showWhileDowned": true,
+   "slice": 0.0,
+   "tint": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "w": 27.1
+  },
+  {
+   "combatOpacity": 1.0,
+   "file": "wheel-small.png",
+   "flipX": false,
+   "flipY": false,
+   "front": false,
+   "h": 27.1,
+   "id": "wheel8",
+   "keepAspect": true,
+   "layer": -4,
+   "locked": true,
+   "name": "Wheel 8",
+   "outOfCombatOpacity": 1.0,
+   "pos": [
+    169.5,
+    38.1
+   ],
+   "rotate": 0,
+   "rules": [
+    {
+     "conds": [
+      {
+       "from": 0.0,
+       "hold": 5.0,
+       "not": false,
+       "o": 0,
+       "t": "combat",
+       "to": 0.0
+      }
+     ],
+     "fade": 1.5,
+     "match": "all",
+     "mo": {
+      "rpm": 61.0,
+      "spin": 1
+     },
+     "opacity": null,
+     "tint": null
+    }
+   ],
+   "showWhileDefeated": false,
+   "showWhileDowned": true,
+   "slice": 0.0,
+   "tint": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "w": 27.1
+  },
+  {
+   "combatOpacity": 1.0,
+   "file": "wheel-big.png",
+   "flipX": false,
+   "flipY": false,
+   "front": false,
+   "h": 43.5,
+   "id": "wheel9",
+   "keepAspect": true,
+   "layer": -4,
+   "locked": true,
+   "name": "Wheel 9",
+   "outOfCombatOpacity": 1.0,
+   "pos": [
+    254.6,
+    46.5
+   ],
+   "rotate": 0,
+   "rules": [
+    {
+     "conds": [
+      {
+       "from": 0.0,
+       "hold": 5.0,
+       "not": false,
+       "o": 0,
+       "t": "combat",
+       "to": 0.0
+      }
+     ],
+     "fade": 1.5,
+     "match": "all",
+     "mo": {
+      "rpm": 38.0,
+      "spin": 1
+     },
+     "opacity": null,
+     "tint": null
+    }
+   ],
+   "showWhileDefeated": false,
+   "showWhileDowned": true,
+   "slice": 0.0,
+   "tint": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "w": 43.5
+  },
+  {
+   "combatOpacity": 1.0,
+   "file": "wheel-big.png",
+   "flipX": false,
+   "flipY": false,
+   "front": false,
+   "h": 43.5,
+   "id": "wheel10",
+   "keepAspect": true,
+   "layer": -4,
+   "locked": true,
+   "name": "Wheel 10",
+   "outOfCombatOpacity": 1.0,
+   "pos": [
+    303.2,
+    46.5
+   ],
+   "rotate": 0,
+   "rules": [
+    {
+     "conds": [
+      {
+       "from": 0.0,
+       "hold": 5.0,
+       "not": false,
+       "o": 0,
+       "t": "combat",
+       "to": 0.0
+      }
+     ],
+     "fade": 1.5,
+     "match": "all",
+     "mo": {
+      "rpm": 38.0,
+      "spin": 1
+     },
+     "opacity": null,
+     "tint": null
+    }
+   ],
+   "showWhileDefeated": false,
+   "showWhileDowned": true,
+   "slice": 0.0,
+   "tint": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "w": 43.5
+  },
+  {
+   "combatOpacity": 1.0,
+   "file": "wheel-big.png",
+   "flipX": false,
+   "flipY": false,
+   "front": false,
+   "h": 43.5,
+   "id": "wheel11",
+   "keepAspect": true,
+   "layer": -4,
+   "locked": true,
+   "name": "Wheel 11",
+   "outOfCombatOpacity": 1.0,
+   "pos": [
+    351.8,
+    46.5
+   ],
+   "rotate": 0,
+   "rules": [
+    {
+     "conds": [
+      {
+       "from": 0.0,
+       "hold": 5.0,
+       "not": false,
+       "o": 0,
+       "t": "combat",
+       "to": 0.0
+      }
+     ],
+     "fade": 1.5,
+     "match": "all",
+     "mo": {
+      "rpm": 38.0,
+      "spin": 1
+     },
+     "opacity": null,
+     "tint": null
+    }
+   ],
+   "showWhileDefeated": false,
+   "showWhileDowned": true,
+   "slice": 0.0,
+   "tint": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "w": 43.5
+  },
+  {
+   "combatOpacity": 1.0,
+   "file": "wheel-big.png",
+   "flipX": false,
+   "flipY": false,
+   "front": false,
+   "h": 43.5,
+   "id": "wheel12",
+   "keepAspect": true,
+   "layer": -4,
+   "locked": true,
+   "name": "Wheel 12",
+   "outOfCombatOpacity": 1.0,
+   "pos": [
+    400.2,
+    46.5
+   ],
+   "rotate": 0,
+   "rules": [
+    {
+     "conds": [
+      {
+       "from": 0.0,
+       "hold": 5.0,
+       "not": false,
+       "o": 0,
+       "t": "combat",
+       "to": 0.0
+      }
+     ],
+     "fade": 1.5,
+     "match": "all",
+     "mo": {
+      "rpm": 38.0,
+      "spin": 1
+     },
+     "opacity": null,
+     "tint": null
+    }
+   ],
+   "showWhileDefeated": false,
+   "showWhileDowned": true,
+   "slice": 0.0,
+   "tint": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "w": 43.5
+  },
+  {
+   "combatOpacity": 1.0,
+   "file": "wheel-big.png",
+   "flipX": false,
+   "flipY": false,
+   "front": false,
+   "h": 43.5,
+   "id": "wheel13",
+   "keepAspect": true,
+   "layer": -4,
+   "locked": true,
+   "name": "Wheel 13",
+   "outOfCombatOpacity": 1.0,
+   "pos": [
+    448.8,
+    46.5
+   ],
+   "rotate": 0,
+   "rules": [
+    {
+     "conds": [
+      {
+       "from": 0.0,
+       "hold": 5.0,
+       "not": false,
+       "o": 0,
+       "t": "combat",
+       "to": 0.0
+      }
+     ],
+     "fade": 1.5,
+     "match": "all",
+     "mo": {
+      "rpm": 38.0,
+      "spin": 1
+     },
+     "opacity": null,
+     "tint": null
+    }
+   ],
+   "showWhileDefeated": false,
+   "showWhileDowned": true,
+   "slice": 0.0,
+   "tint": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "w": 43.5
+  },
+  {
+   "combatOpacity": 1.0,
+   "file": "wheel-big.png",
+   "flipX": false,
+   "flipY": false,
+   "front": false,
+   "h": 43.5,
+   "id": "wheel14",
+   "keepAspect": true,
+   "layer": -4,
+   "locked": true,
+   "name": "Wheel 14",
+   "outOfCombatOpacity": 1.0,
+   "pos": [
+    497.3,
+    46.5
+   ],
+   "rotate": 0,
+   "rules": [
+    {
+     "conds": [
+      {
+       "from": 0.0,
+       "hold": 5.0,
+       "not": false,
+       "o": 0,
+       "t": "combat",
+       "to": 0.0
+      }
+     ],
+     "fade": 1.5,
+     "match": "all",
+     "mo": {
+      "rpm": 38.0,
+      "spin": 1
+     },
+     "opacity": null,
+     "tint": null
+    }
+   ],
+   "showWhileDefeated": false,
+   "showWhileDowned": true,
+   "slice": 0.0,
+   "tint": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "w": 43.5
+  },
+  {
+   "combatOpacity": 1.0,
+   "file": "train.png",
+   "flipX": false,
+   "flipY": false,
+   "front": false,
+   "h": 185.0,
+   "id": "train",
+   "keepAspect": true,
+   "layer": -3,
+   "locked": true,
+   "name": "Toy train",
+   "outOfCombatOpacity": 1.0,
+   "pos": [
+    -17.0,
+    92.5
+   ],
+   "rotate": 0,
+   "showWhileDefeated": false,
+   "showWhileDowned": true,
+   "slice": 0.0,
+   "tint": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "w": 1270.0
+  },
+  {
+   "combatOpacity": 1.0,
+   "file": "target-panel.png",
+   "flipX": false,
+   "flipY": false,
+   "front": false,
+   "h": 156.0,
+   "id": "tpanel",
+   "keepAspect": true,
+   "layer": -2,
+   "locked": true,
+   "name": "Target panel",
+   "outOfCombatOpacity": 1.0,
+   "pos": [
+    0.0,
+    1341.0
+   ],
+   "rotate": 0,
+   "showWhileDefeated": false,
+   "showWhileDowned": true,
+   "showWith": "target_frame",
+   "slice": 0.0,
+   "tint": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "w": 700.0
+  },
+  {
+   "combatOpacity": 1.0,
+   "file": "gift-0.png",
+   "flipX": false,
+   "flipY": false,
+   "front": false,
+   "h": 83.8,
+   "id": "gift0",
+   "keepAspect": true,
+   "layer": -1,
+   "locked": true,
+   "name": "Gift 1",
+   "outOfCombatOpacity": 1.0,
+   "pos": [
+    -505.0,
+    101.9
+   ],
+   "rotate": 0,
+   "showWhileDefeated": false,
+   "showWhileDowned": true,
+   "showWith": "skillbar",
+   "slice": 0.0,
+   "tint": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "w": 70.2
+  },
+  {
+   "combatOpacity": 1.0,
+   "file": "gift-1.png",
+   "flipX": false,
+   "flipY": false,
+   "front": false,
+   "h": 89.5,
+   "id": "gift1",
+   "keepAspect": true,
+   "layer": -1,
+   "locked": true,
+   "name": "Gift 2",
+   "outOfCombatOpacity": 1.0,
+   "pos": [
+    -432.0,
+    104.8
+   ],
+   "rotate": 0,
+   "showWhileDefeated": false,
+   "showWhileDowned": true,
+   "showWith": "skillbar",
+   "slice": 0.0,
+   "tint": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "w": 75.4
+  },
+  {
+   "combatOpacity": 1.0,
+   "file": "gift-2.png",
+   "flipX": false,
+   "flipY": false,
+   "front": false,
+   "h": 84.9,
+   "id": "gift2",
+   "keepAspect": true,
+   "layer": -1,
+   "locked": true,
+   "name": "Gift 3",
+   "outOfCombatOpacity": 1.0,
+   "pos": [
+    -359.0,
+    102.5
+   ],
+   "rotate": 0,
+   "showWhileDefeated": false,
+   "showWhileDowned": true,
+   "showWith": "skillbar",
+   "slice": 0.0,
+   "tint": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "w": 71.5
+  },
+  {
+   "combatOpacity": 1.0,
+   "file": "gift-3.png",
+   "flipX": false,
+   "flipY": false,
+   "front": false,
+   "h": 89.5,
+   "id": "gift3",
+   "keepAspect": true,
+   "layer": -1,
+   "locked": true,
+   "name": "Gift 4",
+   "outOfCombatOpacity": 1.0,
+   "pos": [
+    -286.0,
+    104.8
+   ],
+   "rotate": 0,
+   "showWhileDefeated": false,
+   "showWhileDowned": true,
+   "showWith": "skillbar",
+   "slice": 0.0,
+   "tint": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "w": 75.4
+  },
+  {
+   "combatOpacity": 1.0,
+   "file": "gift-4.png",
+   "flipX": false,
+   "flipY": false,
+   "front": false,
+   "h": 83.8,
+   "id": "gift4",
+   "keepAspect": true,
+   "layer": -1,
+   "locked": true,
+   "name": "Gift 5",
+   "outOfCombatOpacity": 1.0,
+   "pos": [
+    -213.0,
+    101.9
+   ],
+   "rotate": 0,
+   "showWhileDefeated": false,
+   "showWhileDowned": true,
+   "showWith": "skillbar",
+   "slice": 0.0,
+   "tint": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "w": 70.2
+  },
+  {
+   "combatOpacity": 1.0,
+   "file": "gift-5.png",
+   "flipX": false,
+   "flipY": false,
+   "front": false,
+   "h": 84.2,
+   "id": "gift5",
+   "keepAspect": true,
+   "layer": -1,
+   "locked": true,
+   "name": "Gift 6",
+   "outOfCombatOpacity": 1.0,
+   "pos": [
+    -129.0,
+    102.1
+   ],
+   "rotate": 0,
+   "showWhileDefeated": false,
+   "showWhileDowned": true,
+   "showWith": "skillbar",
+   "slice": 0.0,
+   "tint": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "w": 70.2
+  },
+  {
+   "combatOpacity": 1.0,
+   "file": "gift-6.png",
+   "flipX": false,
+   "flipY": false,
+   "front": false,
+   "h": 90.0,
+   "id": "gift6",
+   "keepAspect": true,
+   "layer": -1,
+   "locked": true,
+   "name": "Gift 7",
+   "outOfCombatOpacity": 1.0,
+   "pos": [
+    -56.0,
+    105.0
+   ],
+   "rotate": 0,
+   "showWhileDefeated": false,
+   "showWhileDowned": true,
+   "showWith": "skillbar",
+   "slice": 0.0,
+   "tint": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "w": 75.4
+  },
+  {
+   "combatOpacity": 1.0,
+   "file": "gift-7.png",
+   "flipX": false,
+   "flipY": false,
+   "front": false,
+   "h": 85.8,
+   "id": "gift7",
+   "keepAspect": true,
+   "layer": -1,
+   "locked": true,
+   "name": "Gift 8",
+   "outOfCombatOpacity": 1.0,
+   "pos": [
+    17.0,
+    102.9
+   ],
+   "rotate": 0,
+   "showWhileDefeated": false,
+   "showWhileDowned": true,
+   "showWith": "skillbar",
+   "slice": 0.0,
+   "tint": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "w": 71.5
+  },
+  {
+   "combatOpacity": 1.0,
+   "file": "gift-8.png",
+   "flipX": false,
+   "flipY": false,
+   "front": false,
+   "h": 90.0,
+   "id": "gift8",
+   "keepAspect": true,
+   "layer": -1,
+   "locked": true,
+   "name": "Gift 9",
+   "outOfCombatOpacity": 1.0,
+   "pos": [
+    90.0,
+    105.0
+   ],
+   "rotate": 0,
+   "showWhileDefeated": false,
+   "showWhileDowned": true,
+   "showWith": "skillbar",
+   "slice": 0.0,
+   "tint": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "w": 75.4
+  },
+  {
+   "combatOpacity": 1.0,
+   "file": "gift-9.png",
+   "flipX": false,
+   "flipY": false,
+   "front": false,
+   "h": 84.2,
+   "id": "gift9",
+   "keepAspect": true,
+   "layer": -1,
+   "locked": true,
+   "name": "Gift 10",
+   "outOfCombatOpacity": 1.0,
+   "pos": [
+    163.0,
+    102.1
+   ],
+   "rotate": 0,
+   "showWhileDefeated": false,
+   "showWhileDowned": true,
+   "showWith": "skillbar",
+   "slice": 0.0,
+   "tint": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "w": 70.2
+  },
+  {
+   "combatOpacity": 0.0,
+   "file": "tick.png",
+   "flipX": false,
+   "flipY": false,
+   "front": true,
+   "h": 11.0,
+   "id": "tick0",
+   "keepAspect": false,
+   "layer": 1,
+   "locked": true,
+   "name": "Dodge mark 1",
+   "outOfCombatOpacity": 0.0,
+   "pos": [
+    400.0,
+    70.5
+   ],
+   "rotate": 0,
+   "rules": [
+    {
+     "conds": [
+      {
+       "from": 0.0,
+       "hold": 5.0,
+       "not": false,
+       "o": 2,
+       "t": "dodges",
+       "to": 0.0
+      },
+      {
+       "from": 0.0,
+       "hold": 5.0,
+       "not": true,
+       "o": 3,
+       "t": "dodges",
+       "to": 0.0
+      }
+     ],
+     "fade": 0.2,
+     "match": "all",
+     "opacity": 1.0,
+     "tint": null
+    }
+   ],
+   "showWhileDefeated": false,
+   "showWhileDowned": true,
+   "slice": 0.0,
+   "tint": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "w": 4.0
+  },
+  {
+   "combatOpacity": 0.0,
+   "file": "tick.png",
+   "flipX": false,
+   "flipY": false,
+   "front": true,
+   "h": 11.0,
+   "id": "tick1",
+   "keepAspect": false,
+   "layer": 1,
+   "locked": true,
+   "name": "Dodge mark 2",
+   "outOfCombatOpacity": 0.0,
+   "pos": [
+    361.33,
+    70.5
+   ],
+   "rotate": 0,
+   "rules": [
+    {
+     "conds": [
+      {
+       "from": 0.0,
+       "hold": 5.0,
+       "not": false,
+       "o": 3,
+       "t": "dodges",
+       "to": 0.0
+      },
+      {
+       "from": 0.0,
+       "hold": 5.0,
+       "not": true,
+       "o": 4,
+       "t": "dodges",
+       "to": 0.0
+      }
+     ],
+     "fade": 0.2,
+     "match": "all",
+     "opacity": 1.0,
+     "tint": null
+    }
+   ],
+   "showWhileDefeated": false,
+   "showWhileDowned": true,
+   "slice": 0.0,
+   "tint": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "w": 4.0
+  },
+  {
+   "combatOpacity": 0.0,
+   "file": "tick.png",
+   "flipX": false,
+   "flipY": false,
+   "front": true,
+   "h": 11.0,
+   "id": "tick2",
+   "keepAspect": false,
+   "layer": 1,
+   "locked": true,
+   "name": "Dodge mark 3",
+   "outOfCombatOpacity": 0.0,
+   "pos": [
+    438.67,
+    70.5
+   ],
+   "rotate": 0,
+   "rules": [
+    {
+     "conds": [
+      {
+       "from": 0.0,
+       "hold": 5.0,
+       "not": false,
+       "o": 3,
+       "t": "dodges",
+       "to": 0.0
+      },
+      {
+       "from": 0.0,
+       "hold": 5.0,
+       "not": true,
+       "o": 4,
+       "t": "dodges",
+       "to": 0.0
+      }
+     ],
+     "fade": 0.2,
+     "match": "all",
+     "opacity": 1.0,
+     "tint": null
+    }
+   ],
+   "showWhileDefeated": false,
+   "showWhileDowned": true,
+   "slice": 0.0,
+   "tint": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "w": 4.0
+  },
+  {
+   "combatOpacity": 1.0,
+   "file": "cactus.png",
+   "flipX": false,
+   "flipY": false,
+   "front": true,
+   "h": 80.0,
+   "id": "cactus",
+   "keepAspect": true,
+   "layer": 1,
+   "locked": true,
+   "name": "Cactus friend",
+   "outOfCombatOpacity": 1.0,
+   "pos": [
+    -588.0,
+    64.0
+   ],
+   "rotate": 0,
+   "showWhileDefeated": false,
+   "showWhileDowned": true,
+   "slice": 0.0,
+   "tint": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "w": 72.7
+  },
+  {
+   "combatOpacity": 1.0,
+   "file": "waver.png",
+   "flipX": false,
+   "flipY": false,
+   "front": true,
+   "h": 80.0,
+   "id": "waver",
+   "keepAspect": true,
+   "layer": 1,
+   "locked": true,
+   "name": "Waving friend",
+   "outOfCombatOpacity": 1.0,
+   "pos": [
+    138.0,
+    163.0
+   ],
+   "rotate": 0,
+   "showWhileDefeated": false,
+   "showWhileDowned": true,
+   "slice": 0.0,
+   "tint": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "w": 67.3
+  }
+ ],
+ "instanceControlsEnabled": true,
+ "instanceControlsHideNative": true,
+ "instance_controls_frame": {
+  "pos": [
+   742.0,
+   130.0
+  ],
+  "size": [
+   0.02343750071875,
+   0.041666668
+  ]
+ },
+ "interactPromptEnabled": true,
+ "interactPromptHideNative": true,
+ "interactPromptLook": 1,
+ "interact_prompt_frame": {
+  "pos": [
+   428.0,
+   622.0
+  ],
+  "size": [
+   0.09062499937500001,
+   0.08055556
+  ]
+ },
+ "layoutFormat": 1,
+ "lootBgOpacity": 1.0,
+ "lootCombatOpacity": 0.0,
+ "lootEnabled": true,
+ "lootHideNativeCascade": true,
+ "lootOutOfCombatOpacity": 0.0,
+ "loot_frame": {
+  "pos": [
+   0.7265625296875001,
+   0.06909722
+  ],
+  "size": [
+   0.1531249968125,
+   0.12708333
+  ]
+ },
+ "mapMeta": {
+  "enabled": true,
+  "frame": {
+   "pos": [
+    0.6562499912499999,
+    0.6888888888888889
+   ],
+   "size": [
+    0.18749343749999997,
+    0.07777778
+   ]
+  }
+ },
+ "mapRedirect": {
+  "enabled": true,
+  "frame": {
+   "pos": [
+    0.459375,
+    0.13055555555555556
+   ],
+   "size": [
+    0.18749343749999997,
+    0.11111
+   ]
+  }
+ },
+ "masteryBarPos": [
+  -58.0,
+  370.0
+ ],
+ "masteryEnabled": true,
+ "mastery_frame": {
+  "pos": [
+   66.0,
+   168.0
+  ],
+  "size": [
+   0.0171875004375,
+   0.030555556
+  ]
+ },
+ "menuLauncher": true,
+ "menuLauncherDimUntilHovered": true,
+ "menuLauncherDiscs": false,
+ "menuLauncherGap": 2.0,
+ "menuLauncherIconColour": 1,
+ "menuLauncherIconSize": 38.0,
+ "menuLauncherPanel": false,
+ "menuLauncherX": 0.049999999562499994,
+ "menuLauncherY": 0.03888889,
+ "minimapCorners": 0.0,
+ "minimapEnabled": true,
+ "minimapFogColor": [
+  0.051,
+  0.1804,
+  0.1216,
+  1.0
+ ],
+ "minimapFogOpacity": 0.5,
+ "minimapHeartAreaColor": [
+  1.0,
+  0.7882,
+  0.2353,
+  0.35
+ ],
+ "minimapLockSquare": false,
+ "minimap_frame": {
+  "pos": [
+   0.8968749812499999,
+   0.8375
+  ],
+  "size": [
+   0.17968749968749997,
+   0.25277779
+  ]
+ },
+ "mountBarPos": [
+  -58.0,
+  270.0
+ ],
+ "mountEnabled": true,
+ "mount_frame": {
+  "pos": [
+   -58.0,
+   168.0
+  ],
+  "size": [
+   0.0171875004375,
+   0.030555556
+  ]
+ },
+ "nameplateIconRange": 2833.0,
+ "notifBgOpacity": 1.0,
+ "notifEnabled": true,
+ "notifHideNative": true,
+ "notif_frame": {
+  "pos": [
+   0.7265625296875001,
+   0.21770833
+  ],
+  "size": [
+   0.1531249968125,
+   0.16875
+  ]
+ },
+ "noveltyBarPos": [
+  -58.0,
+  320.0
+ ],
+ "noveltyEnabled": true,
+ "novelty_frame": {
+  "pos": [
+   4.0,
+   168.0
+  ],
+  "size": [
+   0.0171875004375,
+   0.030555556
+  ]
+ },
+ "otherGrowReverse": 0,
+ "otherIconSize": 0.022222223,
+ "otherWrapUp": 2,
+ "other_frame": {
+  "pos": [
+   560.0,
+   56.0
+  ],
+  "size": [
+   0.117187496875,
+   0.022916667
+  ]
+ },
+ "panelCorners": {
+  "chat": 16.0,
+  "consumables": 16.0,
+  "conversation": 16.0,
+  "defeated": 16.0,
+  "effects": 16.0,
+  "groupfinder": 16.0,
+  "guide": 16.0,
+  "interact": 16.0,
+  "loot": 16.0,
+  "mapclosing": 16.0,
+  "mapmeta": 16.0,
+  "menubar": 16.0,
+  "notifications": 16.0,
+  "party": 16.0,
+  "squad": 16.0
+ },
+ "panelPadding": {
+  "chat": 26.0,
+  "consumables": 22.0,
+  "conversation": 26.0,
+  "defeated": 22.0,
+  "effects": 6.0,
+  "groupfinder": 26.0,
+  "guide": 26.0,
+  "interact": 10.0,
+  "loot": 14.0,
+  "mapclosing": 22.0,
+  "mapmeta": 18.0,
+  "menubar": 10.0,
+  "notifications": 12.0,
+  "party": 22.0,
+  "squad": 22.0
+ },
+ "party": {
+  "downedHealthColor": [
+   0.5412,
+   0.5804,
+   0.6275,
+   1.0
+  ],
+  "enabled": true,
+  "fontColor": [
+   0.9922,
+   0.9569,
+   0.8902,
+   1.0
+  ],
+  "hideNativeFrames": true,
+  "highHealthColor": [
+   0.2078,
+   0.7686,
+   0.4157,
+   1.0
+  ],
+  "lowHealthColor": [
+   0.8784,
+   0.1569,
+   0.2275,
+   1.0
+  ],
+  "midHealthColor": [
+   0.9647,
+   0.7255,
+   0.1333,
+   1.0
+  ],
+  "rect": {
+   "pos": [
+    0.091992184375,
+    0.24652778
+   ],
+   "size": [
+    0.14023438156249998,
+    0.31527779
+   ]
+  },
+  "scale": 1.4774557,
+  "selfColor": [
+   1.0,
+   0.851,
+   0.4667,
+   1.0
+  ]
+ },
+ "petIconSize": 34.0,
+ "pet_group": {
+  "pos": [
+   -490.0,
+   246.0
+  ]
+ },
+ "player_portrait_frame": {
+  "pos": [
+   0.3703124971875,
+   0.7916667
+  ],
+  "size": [
+   0.02812499925,
+   0.05
+  ]
+ },
+ "player_vitals": {
+  "pos": [
+   401.0,
+   102.5
+  ],
+  "size": [
+   0.086719,
+   0.038194444
+  ]
+ },
+ "profResEnabled": true,
+ "profResSecondSeparate": true,
+ "profResShapes": {
+  "2": {
+   "drawAs": "bar"
+  },
+  "2:68": {
+   "markers": {
+    "at": [
+     0.0,
+     -2.538
+    ],
+    "size": 1.6,
+    "step": 0.68
+   }
+  },
+  "2:74": {
+   "badge": {
+    "at": [
+     0.0,
+     -1.889
+    ],
+    "size": 1.75
+   }
+  },
+  "5:58": {
+   "drawAs": "pips",
+   "secondDrawAs": "pips"
+  },
+  "6:67": {
+   "drawAs": "bar"
+  },
+  "6:80": {
+   "drawAs": "pips",
+   "secondDrawAs": "pips"
+  },
+  "8:60": {
+   "markers": {
+    "at": [
+     0.0,
+     -2.2
+    ],
+    "size": 2.0,
+    "step": 1.35
+   }
+  },
+  "9:79": {
+   "arrows": {
+    "at": [
+     0.0,
+     -4.0
+    ],
+    "size": 1.1
+   },
+   "markers": {
+    "at": [
+     0.0,
+     -2.538
+    ],
+    "size": 1.75,
+    "step": 1.2
+   }
+  },
+  "all": {
+   "drawAs": "pips"
+  }
+ },
+ "prof_res2_frame": {
+  "pos": [
+   388.5,
+   176.0
+  ],
+  "size": [
+   0.05468750078125,
+   0.019444445
+  ]
+ },
+ "prof_res_frame": {
+  "pos": [
+   388.0,
+   145.0
+  ],
+  "size": [
+   0.07109374765625,
+   0.020833334
+  ]
+ },
+ "professionIconSize": 44.0,
+ "profession_group": {
+  "pos": [
+   -480.0,
+   328.0
+  ]
+ },
+ "rally": {
+  "enabled": true,
+  "entrance": "none",
+  "frame": {
+   "pos": [
+    0.5,
+    0.29965279
+   ],
+   "size": [
+    0.1500000040625,
+    0.13263889
+   ]
+  },
+  "hideNative": true,
+  "sheetTimes": 1,
+  "showFor": "sheet"
+ },
+ "ready_check_frame": {
+  "pos": [
+   0.501171884375,
+   0.4295139
+  ],
+  "size": [
+   0.10234374906249999,
+   0.047916666
+  ]
+ },
+ "rewardTrayEnabled": true,
+ "rewardTrayFlow": 1,
+ "rewardTrayHideNative": true,
+ "reward_tray_frame": {
+  "pos": [
+   0.5324218656249999,
+   0.82430553
+  ],
+  "size": [
+   0.061719,
+   0.0375
+  ]
+ },
+ "sakIconSize": 48.0,
+ "sak_slot": {
+  "pos": [
+   -146.0,
+   194.0
+  ]
+ },
+ "screen": [
+  2560,
+  1440
+ ],
+ "slotClusterMembers": {
+  "pet/stow": {
+   "cluster": 3,
+   "dx": 188.0,
+   "dy": -4.0,
+   "size": 44.0
+  },
+  "pet/toggle": {
+   "cluster": 3,
+   "dx": 126.0,
+   "dy": -4.0,
+   "size": 44.0
+  },
+  "pet/window": {
+   "cluster": 3,
+   "dx": 246.0,
+   "dy": -35.0,
+   "size": 64.0
+  },
+  "prof/0": {
+   "cluster": 2,
+   "dx": 0.0,
+   "dy": 0.0,
+   "size": 44.0
+  },
+  "prof/1": {
+   "cluster": 2,
+   "dx": 62.0,
+   "dy": -2.0,
+   "size": 44.0
+  },
+  "prof/2": {
+   "cluster": 2,
+   "dx": 124.0,
+   "dy": 0.0,
+   "size": 44.0
+  },
+  "prof/3": {
+   "cluster": 2,
+   "dx": 186.0,
+   "dy": -2.0,
+   "size": 44.0
+  },
+  "prof/4": {
+   "cluster": 2,
+   "dx": 248.0,
+   "dy": 0.0,
+   "size": 44.0
+  },
+  "prof/5": {
+   "cluster": 2,
+   "dx": 0.0,
+   "dy": -62.0,
+   "size": 44.0
+  },
+  "prof/6": {
+   "cluster": 2,
+   "dx": 62.0,
+   "dy": -62.0,
+   "size": 44.0
+  },
+  "skill/0": {
+   "cluster": 0,
+   "dx": 2.0,
+   "dy": -1.0,
+   "size": 54.0
+  },
+  "skill/1": {
+   "cluster": 0,
+   "dx": 73.0,
+   "dy": -5.5,
+   "size": 58.0
+  },
+  "skill/2": {
+   "cluster": 0,
+   "dx": 147.5,
+   "dy": -2.1,
+   "size": 55.0
+  },
+  "skill/3": {
+   "cluster": 0,
+   "dx": 219.0,
+   "dy": -5.5,
+   "size": 58.0
+  },
+  "skill/4": {
+   "cluster": 0,
+   "dx": 294.0,
+   "dy": -1.0,
+   "size": 54.0
+  },
+  "skill/5": {
+   "cluster": 1,
+   "dx": 2.0,
+   "dy": -1.0,
+   "size": 54.0
+  },
+  "skill/6": {
+   "cluster": 1,
+   "dx": 73.0,
+   "dy": -5.5,
+   "size": 58.0
+  },
+  "skill/7": {
+   "cluster": 1,
+   "dx": 147.5,
+   "dy": -2.1,
+   "size": 55.0
+  },
+  "skill/8": {
+   "cluster": 1,
+   "dx": 219.0,
+   "dy": -5.5,
+   "size": 58.0
+  },
+  "skill/9": {
+   "cluster": 1,
+   "dx": 294.0,
+   "dy": -1.0,
+   "size": 54.0
+  }
+ },
+ "slotClusters": [
+  {
+   "circle": false,
+   "fromBar": 0,
+   "iconSize": 48.0,
+   "rect": {
+    "pos": [
+     -534.0,
+     120.0
+    ],
+    "size": [
+     0.134375,
+     0.1
+    ],
+    "visible": true
+   }
+  },
+  {
+   "circle": false,
+   "fromBar": 1,
+   "iconSize": 48.0,
+   "rect": {
+    "pos": [
+     -158.0,
+     120.0
+    ],
+    "size": [
+     0.134375,
+     0.1
+    ],
+    "visible": true
+   }
+  },
+  {
+   "circle": false,
+   "fromBar": 2,
+   "iconSize": 48.0,
+   "rect": {
+    "pos": [
+     -488.0,
+     188.0
+    ],
+    "size": [
+     0.134375,
+     0.1
+    ],
+    "visible": true
+   }
+  },
+  {
+   "circle": false,
+   "fromBar": 3,
+   "iconSize": 34.0,
+   "name": "Pet group",
+   "rect": {
+    "pos": [
+     -490.0,
+     246.0
+    ],
+    "size": [
+     0.349375,
+     0.05
+    ],
+    "visible": true
+   }
+  }
+ ],
+ "slotCorners": 0.14,
+ "social_frame": {
+  "pos": [
+   0.254296875,
+   0.58923614
+  ],
+  "size": [
+   0.1191406240625,
+   0.13819444
+  ]
+ },
+ "specPlacements": {
+  "2:0": {
+   "profres": {
+    "prof_res_frame": {
+     "pos": [
+      388.5,
+      147.0
+     ],
+     "size": [
+      0.07109374765625,
+      0.025
+     ]
+    }
+   }
+  },
+  "2:68": {
+   "profres": {
+    "prof_res_frame": {
+     "pos": [
+      388.5,
+      143.0
+     ],
+     "size": [
+      0.07109374765625,
+      0.018055556
+     ]
+    }
+   }
+  },
+  "3:57": {
+   "profres": {
+    "prof_res_frame": {
+     "pos": [
+      388.5,
+      143.0
+     ],
+     "size": [
+      0.07109374765625,
+      0.018055556
+     ]
+    }
+   }
+  },
+  "4:5": {
+   "profres": {
+    "prof_res_frame": {
+     "pos": [
+      388.0,
+      143.0
+     ],
+     "size": [
+      0.07109374765625,
+      0.018055556
+     ],
+     "visible": true
+    }
+   }
+  },
+  "5:0": {
+   "profres": {
+    "prof_res_frame": {
+     "pos": [
+      388.5,
+      143.0
+     ],
+     "size": [
+      0.07109374765625,
+      0.013888889
+     ],
+     "visible": true
+    }
+   }
+  },
+  "5:71": {
+   "profres": {
+    "prof_res_frame": {
+     "pos": [
+      388.5,
+      143.0
+     ],
+     "size": [
+      0.07109374765625,
+      0.013888889
+     ],
+     "visible": true
+    }
+   },
+   "profres2": {
+    "prof_res2_frame": {
+     "pos": [
+      388.5,
+      175.0
+     ],
+     "size": [
+      0.0656250009375,
+      0.016666668
+     ]
+    }
+   }
+  },
+  "6:67": {
+   "profres": {
+    "prof_res_frame": {
+     "pos": [
+      388.5,
+      143.0
+     ],
+     "size": [
+      0.07109374765625,
+      0.018055556
+     ]
+    }
+   }
+  },
+  "8:0": {
+   "profres": {
+    "prof_res_frame": {
+     "pos": [
+      388.0,
+      143.0
+     ],
+     "size": [
+      0.07109374765625,
+      0.018055556
+     ],
+     "visible": true
+    }
+   }
+  },
+  "8:60": {
+   "profres": {
+    "prof_res_frame": {
+     "pos": [
+      388.0,
+      143.0
+     ],
+     "size": [
+      0.07109374765625,
+      0.020833334
+     ],
+     "visible": true
+    }
+   }
+  },
+  "9:0": {
+   "profres": {
+    "prof_res_frame": {
+     "pos": [
+      388.5,
+      143.0
+     ],
+     "size": [
+      0.07109374765625,
+      0.018055556
+     ]
+    }
+   }
+  }
+ },
+ "specialtyIconSide": 0,
+ "specialty_frame": {
+  "pos": [
+   560.0,
+   176.0
+  ],
+  "size": [
+   0.07265625,
+   0.05277778
+  ]
+ },
+ "squad": {
+  "cellH": 30.0,
+  "downedHealthColor": [
+   0.5412,
+   0.5804,
+   0.6275,
+   1.0
+  ],
+  "enabled": true,
+  "fontColor": [
+   0.9922,
+   0.9569,
+   0.8902,
+   1.0
+  ],
+  "healthBarProfColor": true,
+  "hideNativeFrames": true,
+  "highHealthColor": [
+   0.2078,
+   0.7686,
+   0.4157,
+   1.0
+  ],
+  "layoutMode": 1,
+  "lowHealthColor": [
+   0.8784,
+   0.1569,
+   0.2275,
+   1.0
+  ],
+  "midHealthColor": [
+   0.9647,
+   0.7255,
+   0.1333,
+   1.0
+  ],
+  "rect": {
+   "pos": [
+    0.15332031625,
+    0.26979166
+   ],
+   "size": [
+    0.269140628125,
+    0.30625
+   ]
+  },
+  "selfColor": [
+   1.0,
+   0.851,
+   0.4667,
+   1.0
+  ]
+ },
+ "squad_counters_frame": {
+  "pos": [
+   0.0587890625,
+   0.1
+  ],
+  "size": [
+   0.08632813031250001,
+   0.022222223
+  ]
+ },
+ "squad_toolbox_frame": {
+  "pos": [
+   0.0351562490625,
+   0.056944445
+  ],
+  "size": [
+   0.026562501531249998,
+   0.047222223
+  ]
+ },
+ "targetEnabled": true,
+ "targetParts": {
+  "numbers": [
+   {
+    "em": -0.5,
+    "id": "n84be3c4e",
+    "kind": "targetPercent",
+    "off": [
+     -0.54771924,
+     0.08588239
+    ],
+    "part": "thealth"
+   }
+  ],
+  "parts": [
+   {
+    "dim": false,
+    "empty": "target-lights-empty.png",
+    "id": "thealth",
+    "pic": "target-lights.png",
+    "pos": [
+     0.0,
+     1335.5
+    ],
+    "shape": "custom",
+    "size": [
+     0.2226562575,
+     0.059027776
+    ],
+    "tint": true,
+    "value": "targetHealth"
+   },
+   {
+    "dim": false,
+    "empty": "defiance-empty.png",
+    "id": "tdefy",
+    "pic": "defiance.png",
+    "pos": [
+     0.0,
+     1281.0
+    ],
+    "shape": "custom",
+    "size": [
+     0.1562500003125,
+     0.013888889
+    ],
+    "value": "defiance"
+   },
+   {
+    "id": "tname",
+    "pos": [
+     -0.5,
+     1386.0
+    ],
+    "size": [
+     0.218359375,
+     0.041666668
+    ],
+    "value": "targetName"
+   },
+   {
+    "id": "tbarrier",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "ride": "thealth",
+    "value": "barrier"
+   }
+  ]
+ },
+ "targetVariant": 2,
+ "target_frame": {
+  "pos": [
+   0.5,
+   0.11667
+  ],
+  "size": [
+   0.2500046875,
+   0.02083
+  ]
+ },
+ "target_portrait_frame": {
+  "pos": [
+   0.35155593749999997,
+   0.10972
+  ],
+  "size": [
+   0.037504062500000004,
+   0.06667
+  ]
+ },
+ "tboonEnabled": true,
+ "tboonGrowReverse": 1,
+ "tboonMode": 0,
+ "tboonWrapUp": 2,
+ "tboon_frame": {
+  "pos": [
+   -4.0,
+   1256.0
+  ],
+  "size": [
+   0.117187496875,
+   0.022916667
+  ]
+ },
+ "tcondiEnabled": true,
+ "tcondiMode": 0,
+ "tcondiWrapUp": 2,
+ "tcondi_frame": {
+  "pos": [
+   0.0,
+   1256.0
+  ],
+  "size": [
+   0.117187496875,
+   0.022916667
+  ]
+ },
+ "timFloatingIconX": 11.0,
+ "timFloatingIconY": 652.0,
+ "timIconInChat": true,
+ "totherIconSize": 0.022222223,
+ "totherWrapUp": 2,
+ "tother_frame": {
+  "pos": [
+   0.0,
+   1220.0
+  ],
+  "size": [
+   0.117187496875,
+   0.022916667
+  ]
+ },
+ "utilityIconSize": 56.0,
+ "utility_group": {
+  "pos": [
+   -158.0,
+   120.0
+  ]
+ },
+ "vitalsElements": {
+  "custom": true,
+  "from": {
+   "boxes": {
+    "enduranceFrame": {
+     "pos": [
+      -253.5,
+      370.0
+     ],
+     "size": [
+      0.07587209,
+      0.01
+     ]
+    },
+    "playerVitals": {
+     "pos": [
+      401.0,
+      102.5
+     ],
+     "size": [
+      0.086719,
+      0.038194444
+     ]
+    },
+    "staminaFrame": {
+     "pos": [
+      -253.5,
+      355.0
+     ],
+     "size": [
+      0.07587209,
+      0.006
+     ]
+    }
+   },
+   "disp": [
+    2560.0,
+    1440.0
+   ],
+   "legacy": {
+    "barrier": 0,
+    "detachEnd": false,
+    "detachSta": false,
+    "mode": 0
+   }
+  },
+  "numbers": [
+   {
+    "id": "nhp",
+    "kind": "hpCurrent",
+    "off": [
+     -0.04,
+     0.12
+    ],
+    "part": "vhealth",
+    "scale": 1.35
+   },
+   {
+    "id": "nbar",
+    "kind": "barrierValue",
+    "off": [
+     0.33,
+     0.12
+    ],
+    "part": "vbarrier",
+    "scale": 1.05
+   }
+  ],
+  "parts": [
+   {
+    "dim": false,
+    "empty": "health-empty.png",
+    "fx": {
+     "tex": [
+      {
+       "blend": 1,
+       "dir": 8.0,
+       "op": 0.55,
+       "pic": "sparkle.png",
+       "scl": 0.34,
+       "spd": 0.03
+      }
+     ]
+    },
+    "id": "vhealth",
+    "pic": "health.png",
+    "pos": [
+     401.0,
+     102.5
+    ],
+    "shape": "custom",
+    "size": [
+     0.086718745,
+     0.038194444
+    ],
+    "value": "health"
+   },
+   {
+    "dim": false,
+    "fx": {
+     "tex": [
+      {
+       "blend": 1,
+       "dir": 8.0,
+       "op": 0.45,
+       "pic": "sparkle.png",
+       "scl": 0.34,
+       "spd": 0.03
+      }
+     ]
+    },
+    "id": "vbarrier",
+    "pic": "frost.png",
+    "pos": [
+     401.0,
+     102.5
+    ],
+    "shape": "custom",
+    "size": [
+     0.086718745,
+     0.038194444
+    ],
+    "value": "barrier"
+   },
+   {
+    "dim": false,
+    "empty": "pipe-empty.png",
+    "fx": {
+     "tex": [
+      {
+       "blend": 1,
+       "dir": 8.0,
+       "op": 0.45,
+       "pic": "sparkle.png",
+       "scl": 0.34,
+       "spd": 0.03
+      }
+     ]
+    },
+    "id": "vendur",
+    "pic": "pipe-end.png",
+    "pos": [
+     400.0,
+     70.5
+    ],
+    "shape": "custom",
+    "size": [
+     0.09062499937500001,
+     0.009027778
+    ],
+    "value": "endurance"
+   },
+   {
+    "dim": false,
+    "empty": "pipe-empty.png",
+    "id": "vstamina",
+    "pic": "pipe-sta.png",
+    "pos": [
+     375.0,
+     46.5
+    ],
+    "shape": "custom",
+    "size": [
+     0.099999999125,
+     0.007638889
+    ],
+    "value": "stamina"
+   },
+   {
+    "dim": false,
+    "empty": "pet-heart-empty.png",
+    "id": "vpet",
+    "map": "pet-map.png",
+    "pic": "pet-heart.png",
+    "pos": [
+     -524.0,
+     229.0
+    ],
+    "shape": "custom",
+    "size": [
+     0.0187499995,
+     0.033333335
+    ],
+    "value": "pet"
+   }
+  ]
+ },
+ "vitalsEnabled": true,
+ "vitalsMode": 0,
+ "vitalsParts": {
+  "from": [
+   0,
+   false,
+   false,
+   0
+  ],
+  "health": "hbar"
+ },
+ "vitalsPetColorMode": 1,
+ "vote_kick_frame": {
+  "pos": [
+   0.50390628125,
+   0.28854167
+  ],
+  "size": [
+   0.126562,
+   0.099305555
+  ]
+ },
+ "watchfxEnabled": true,
+ "watchfxMode": 2,
+ "watchfx_frame": {
+  "pos": [
+   456.0,
+   872.0
+  ],
+  "size": [
+   0.137499998125,
+   0.045833334
+  ]
+ },
+ "weaponIconSize": 56.0,
+ "weaponSwapIconSize": 38.0,
+ "weapon_group": {
+  "pos": [
+   -534.0,
+   120.0
+  ]
+ },
+ "weapon_swap_slot": {
+  "pos": [
+   -543.0,
+   186.0
+  ]
+ },
+ "xpBarPlaced": true,
+ "xpParts": {
+  "parts": [
+   {
+    "dim": false,
+    "empty": "xp-empty.png",
+    "id": "xcane",
+    "pic": "xp.png",
+    "pos": [
+     -1058.0,
+     418.0
+    ],
+    "shape": "custom",
+    "size": [
+     0.148437505,
+     0.020833334
+    ],
+    "value": "experience"
+   }
+  ]
+ },
+ "xpPartsEnabled": true,
+ "xp_bar_frame": {
+  "pos": [
+   0.0,
+   1378.0
+  ],
+  "size": [
+   0.1484440625,
+   0.00833
+  ]
+ }
+}

@@ -1,9 +1,8 @@
 {
-  "author": "PieOrCake.7635",
-  "description": "Kind of like one of those grindy hack'n'slash games.",
-  "format": 1,
-  "name": "Devil's Orbs",
-  "requires": "1.0.0.2",
-  "theme": "Charr Steel",
-  "version": 4
+ "author": "PieOrCake.7635",
+ "description": "Grindy hack'n'slash",
+ "format": 1,
+ "name": "Devil's Orbs",
+ "requires": "1.2.2.6",
+ "version": 6
 }

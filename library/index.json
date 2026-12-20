@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-11-28T06:02:52Z",
+  "generated": "2026-12-20T06:02:20Z",
   "bundles": [
     {
       "slug": "boldly-gone",
@@ -142,34 +142,39 @@
       "name": "Copycat",
       "author": "PieOrCake.7635",
       "description": "A bit like the game's own native interface",
-      "version": 1,
-      "requires": "1.0.0.1",
+      "version": 3,
+      "requires": "1.2.2.6",
       "preview": "",
       "kind": "bundle",
-      "size": 22617,
-      "updated": "2026-11-28",
+      "size": 77019,
+      "updated": "2026-12-20",
       "zip": {
-        "tag": "copycat-v1",
-        "size": 22835,
-        "sha256": "c391a3ef6748b560a0432acef2d213d003c8122434b6265b455da2da4df547e0"
+        "tag": "copycat-v3",
+        "size": 77343,
+        "sha256": "f0545450274574fe6cfd7e4e4dc4bffef38f0120a22fc3e484233f641d1198bb"
       },
       "files": [
         {
           "name": "bundle.json",
-          "size": 172,
-          "sha256": "5ef514f17d5f376d92b542e49340a16377a85017cd9a164f5f70627ab2f461b5"
+          "size": 194,
+          "sha256": "81ac4c3906004de43700321477ec0966371b105482eaf1cf734f19fa56b7e969"
+        },
+        {
+          "name": "chest_sheet.png",
+          "size": 19038,
+          "sha256": "7d7ce5a2d4b5ed2c0852feb40fd7e6d84b96c6be963adef8d0ceaeeb9163ada7"
         },
         {
           "name": "layout.json",
-          "size": 22445,
-          "sha256": "07f004535e638a5eafa84a9823bb34873375ce181f414e6946c450abe3a44e2d"
+          "size": 57787,
+          "sha256": "6b03629fb9061b2450897b3628a89abf3052ed7f4346827e19d001cbe2c615de"
         }
       ],
       "screenshots": [
         {
           "name": "1.jpg",
-          "size": 65057,
-          "sha256": "a8b37375a5a042385e38cab6f88990223d3bfc2ddf8b3b93a10ba56873850b40"
+          "size": 55501,
+          "sha256": "b0f87e729a73bbb3458cafa6b8e480233b33750ab448ed791f7c7e26e14c5954"
         }
       ],
       "screen": [
@@ -183,27 +188,32 @@
       "name": "Copycat",
       "author": "PieOrCake.7635",
       "description": "A bit like the game's own native interface",
-      "version": 2,
-      "requires": "1.0.0.1",
+      "version": 4,
+      "requires": "1.2.2.6",
       "preview": "",
       "kind": "bundle",
-      "size": 22388,
-      "updated": "2026-11-28",
+      "size": 64196,
+      "updated": "2026-12-20",
       "zip": {
-        "tag": "copycat-2560x1412-v2",
-        "size": 22606,
-        "sha256": "4b88b0873879a99414dfe50e8e52a65bf74adbc632e46084a14708b96006b16c"
+        "tag": "copycat-2560x1412-v4",
+        "size": 64520,
+        "sha256": "ba709cee239f734acf9ac3d3df5e03c991900bfdb60b7aa8b7c225f40a8129ad"
       },
       "files": [
         {
           "name": "bundle.json",
-          "size": 172,
-          "sha256": "ab3328a6cbecc1292ae7020d2af40770576c87b74a1860bdf22df9e470b13f04"
+          "size": 194,
+          "sha256": "5c6ce2b2c221e1f3c8b39925c0aee431ce59def9cc666eb290c435949510ec7e"
+        },
+        {
+          "name": "chest_sheet.png",
+          "size": 19038,
+          "sha256": "7d7ce5a2d4b5ed2c0852feb40fd7e6d84b96c6be963adef8d0ceaeeb9163ada7"
         },
         {
           "name": "layout.json",
-          "size": 22216,
-          "sha256": "79a6c145eeffc4f954bcebd9e965eecd3a7e6a49609546678931a1003a6eb2cc"
+          "size": 44964,
+          "sha256": "09faf747d39aa110e54d1fb987d2ab82497bc76c869bff539d51d55ebfd9d793"
         }
       ],
       "screenshots": [
@@ -215,7 +225,7 @@
       ],
       "screen": [
         2560,
-        1412
+        1440
       ],
       "group": "copycat"
     },
@@ -223,116 +233,742 @@
       "slug": "devils-orbs",
       "name": "Devil's Orbs",
       "author": "PieOrCake.7635",
-      "description": "Kind of like one of those grindy hack'n'slash games.",
-      "version": 4,
-      "requires": "1.0.0.2",
+      "description": "Grindy hack'n'slash",
+      "version": 6,
+      "requires": "1.2.2.6",
       "preview": "",
       "kind": "bundle",
-      "size": 4084909,
-      "updated": "2026-11-09",
+      "size": 5205194,
+      "updated": "2026-12-20",
       "zip": {
-        "tag": "devils-orbs-v4",
-        "size": 4086635,
-        "sha256": "4b49f58dc100c604ad399715e89fb8e5dc650d5ee034018ee75f1b1b6684928e"
+        "tag": "devils-orbs-v6",
+        "size": 5212350,
+        "sha256": "42b4fcfd99e506de0543ab31f255643c42f87d92caade7e62b326fb11be1deb6"
       },
       "files": [
         {
-          "name": "bar_background.png",
-          "size": 205,
-          "sha256": "e6cbe7dbced6617019b3ecd9761ee33e7b7028348095be97d4b4a27faf706ec5"
+          "name": "arrows-sheet.png",
+          "size": 18017,
+          "sha256": "9f36df1706562324151cbdc4b24b446f8e9dbd181fbd3df761a37bb49a23d594"
+        },
+        {
+          "name": "attune-sheet.png",
+          "size": 82734,
+          "sha256": "2a80deeb3381ec471f5a179a57e7c3ac5ac8b2d09dad1867206460492890bf73"
+        },
+        {
+          "name": "badge-paragon.png",
+          "size": 63735,
+          "sha256": "f1627e056b6d2ee5c4227e9685c0920d1ef406e8de652c9c720c9715f33769c3"
+        },
+        {
+          "name": "badge.png",
+          "size": 20487,
+          "sha256": "bd737314eb503a6b774a15836c76524ba5fe6463d33e2d50fcececbbff3150ca"
+        },
+        {
+          "name": "bell-toll.wav",
+          "size": 202902,
+          "sha256": "1dba1c733295e28a4afec01031e44ef811a9d783fcd3c94efe94ee7d4a9b577a"
+        },
+        {
+          "name": "break-burst.png",
+          "size": 64863,
+          "sha256": "30b2ddc1472c24f56db11c4d1a3e3a580f10ca4e94a9ecd67a943aa9e45d979d"
         },
         {
           "name": "bundle.json",
-          "size": 213,
-          "sha256": "d0a5e621f41b0e96a83364eb063b93b4d2e8bd664368504335f6434897a4882a"
+          "size": 148,
+          "sha256": "a446deaa80df5463c35329b9ddfeb7ccad77fdeeb5474d14b6a963ddffc13aae"
         },
         {
-          "name": "devils_hotbar.png",
-          "size": 158625,
-          "sha256": "b7ac521e6465fa69aaf89d7c64763cdc94bdf8bd76e86a8c5f4bd95f78679ae0"
+          "name": "cast-empty.png",
+          "size": 1353,
+          "sha256": "36565beb1c2fab429fc0e80efc95e8b9efce2adfe8dd2bf11dc1b5a179351765"
         },
         {
-          "name": "divider_crosshair.png",
-          "size": 547,
-          "sha256": "9cacbb3b582bbb93baeb2b7e25c2d0af05e0dfca0ad0a6e006a0cd1a8a7f2951"
+          "name": "cast-frame.png",
+          "size": 13856,
+          "sha256": "93452ee5ac2f396ea5390edd1c1293478c6e7c76a242355f3fcc2af50150da55"
         },
         {
-          "name": "dragon_left.png",
-          "size": 939516,
-          "sha256": "d5671a1640bb741a70c505a4470790c66b8525e0807d0561b2dc34840fe94c6d"
+          "name": "cast-liquid.png",
+          "size": 6368,
+          "sha256": "5f1a864a4176b81bed46cf51bf09a9a8c65b50e3e6d08323ad25ab744ef91f08"
         },
         {
-          "name": "dragon_right.png",
-          "size": 1530223,
-          "sha256": "718b1db9d44477b9b23822688186075ecca580a91589f4fee98a348aa4551e62"
+          "name": "cast-map.png",
+          "size": 6693,
+          "sha256": "61482c543426a8911d864e36e78f8611ce8462ac4df035b0b76c9bdc93fd34e8"
         },
         {
-          "name": "fill_brushed_tile.png",
-          "size": 3437,
-          "sha256": "3d7f40ace7d6922cdfdf8e1669366ac7aa614e56436d5ad288dcb88d0d641daa"
+          "name": "class-glow.png",
+          "size": 9200,
+          "sha256": "5185d414d92316d7036961f0beabfb3bbb3025d0c2dad8d6eb963baa39005777"
         },
         {
-          "name": "fill_segments_tile.png",
-          "size": 180,
-          "sha256": "7f43438be1a14757e1c682b0682d0043861ae0861e532868fcc50ea5a8480026"
+          "name": "clock-cap.png",
+          "size": 2121,
+          "sha256": "7bcf5f1e7c5555c639a8399ab3317a7f77caf41b8abd06cf01765a1a2af93917"
         },
         {
-          "name": "gothic_circle.png",
-          "size": 992353,
-          "sha256": "31416aa4abc25bc35c88d7b353b6810919a1f0bfb6ceee160df41599c82a37f6"
+          "name": "clock-face.png",
+          "size": 22626,
+          "sha256": "baca81fdf322ace8f68a521f1feed3b2a3e44a233288f9eb044340e7eb03ac48"
         },
         {
-          "name": "headstones.png",
-          "size": 168957,
-          "sha256": "008b187568221837c28a1c20ddcaeaa5401da5e0013869937d16f6ccbac45df4"
+          "name": "clock-hour.png",
+          "size": 6484,
+          "sha256": "2c77c18b840d309ef307ed748ed2b8591a0c3e61cd41187f2c8bde1c72f1b3cf"
+        },
+        {
+          "name": "clock-minute.png",
+          "size": 8247,
+          "sha256": "78c4fbf2b4acd3de77bef5279d1cf8ccd3f8bb1760fdec819febb83567bc01c9"
+        },
+        {
+          "name": "conduit-gem.png",
+          "size": 32736,
+          "sha256": "41fb89b73c9787771bf355073984cc02973e5d161ae0c9d46475b1e420894a48"
+        },
+        {
+          "name": "crest-sheet.png",
+          "size": 47235,
+          "sha256": "ffefbaadd3aad8ea33f453c175e9dd9fcea77ec303d3651a842ebc7f718a98b7"
+        },
+        {
+          "name": "defeated-bg-sheet.png",
+          "size": 162394,
+          "sha256": "412c7b55350fa61daffdef3d4401778ef6152d9ceb68db748a0eefcb8135381e"
+        },
+        {
+          "name": "defeated-message.png",
+          "size": 296968,
+          "sha256": "09fff297759206fa41c96ff6a9657fbdecb7b3079daaefb472f4fe7907c78b4c"
+        },
+        {
+          "name": "defiance-empty.png",
+          "size": 684,
+          "sha256": "a1fb4fb10a525a998c437c48a5661a6a9e5df7643d1f8baa77fa25aa48820e4b"
+        },
+        {
+          "name": "defiance-frame.png",
+          "size": 208,
+          "sha256": "427642543e6be7854d48c626901fe7767755213d7c66cd1d77b6ca73618e9259"
+        },
+        {
+          "name": "defiance-liquid.png",
+          "size": 4051,
+          "sha256": "220fe869ca64a467d868269b416b7c64692a4f9c87f8e16b50fedb8badceca1c"
+        },
+        {
+          "name": "dragon-black.png",
+          "size": 217662,
+          "sha256": "525f57010efb1cceb9e7fa6c2440e3deb94d5908364da550c260ed8cdbdaf2c7"
+        },
+        {
+          "name": "dragon-gold.png",
+          "size": 231695,
+          "sha256": "9427632d0e93972a56128c20160ddd0906aef1812dffbce9bd4754d76073216d"
+        },
+        {
+          "name": "evoker-gems.png",
+          "size": 11641,
+          "sha256": "1f41867537bc47480f11bb559cc0569a01cd107c68870a4f39375789dd0e5883"
+        },
+        {
+          "name": "gem-twinkle.png",
+          "size": 4523,
+          "sha256": "407088fe6f74ba372473e481165f9a766bbfcc6944201bb3b4e57c987a1e1f97"
+        },
+        {
+          "name": "glow-orange.png",
+          "size": 4867,
+          "sha256": "cf2097b3534eccc8c7afc48615459a5dec497aacfb032f37c4c63cc1ec11320d"
+        },
+        {
+          "name": "guide-divider.png",
+          "size": 27153,
+          "sha256": "13db25403a6bb0a4650b284f02e5c1d7f266d59d7fa68293548d4bb35a2e332c"
+        },
+        {
+          "name": "hit-flash.png",
+          "size": 32576,
+          "sha256": "3e659008f79a8c4f3f1a942568dfb662169847a838ad99928c2633d4c99f0a35"
+        },
+        {
+          "name": "hoard.png",
+          "size": 145127,
+          "sha256": "53f474e0f174a27bc48265322d9a3392e9f16f89be01ccb6d2e4169bd47bb8cd"
+        },
+        {
+          "name": "hotbar-slab.png",
+          "size": 29180,
+          "sha256": "25cb822b905b061f61b725fbfabddb7f8edd17d3345d1799b5202634aae9cf8b"
         },
         {
           "name": "layout.json",
-          "size": 20834,
-          "sha256": "80b1a5e293cdcc936e28028c9ff5cc78a29bd0c2da9fb104aac594101225ba71"
+          "size": 59019,
+          "sha256": "7570661b5d3ef05ac73e2e188556ffe77b8a9623d5c8dbc75ddada135bc38edb"
         },
         {
-          "name": "orb_ball.png",
-          "size": 65789,
-          "sha256": "d7e9648305c408b1836075b7f52e10f8d0e8b5d10410795727233e0fa0eb37ad"
+          "name": "liq-tex-dark.png",
+          "size": 31046,
+          "sha256": "f307c8d4dae76636a25720c2d79b687225a3c17735f359e0fbca1bf5f3e00e3b"
         },
         {
-          "name": "orb_empty.png",
-          "size": 43726,
-          "sha256": "d2ec85c2bd78f71218be2227ee4d6ab55883d67caea5136865ef35b69bb42023"
+          "name": "liq-tex-glow-white.png",
+          "size": 73297,
+          "sha256": "56994f52e364151533e06f00def22814992400cba59ed1f8a462c2bbe3d53315"
         },
         {
-          "name": "orb_frame.png",
-          "size": 47536,
-          "sha256": "974dc88159395e364fe78ea2f6ce638dcb1fa005b9199aa11adc582cb9f0a6b7"
+          "name": "liq-tex-glow.png",
+          "size": 74744,
+          "sha256": "af796b90c4151ab4a501735090d5f2e4dc239805ad8acf5386b426d9f916826c"
         },
         {
-          "name": "orb_glass.png",
-          "size": 108715,
-          "sha256": "6cbca73ea15841b24f89e44c45030184cfa168cd467a9db0e090ffa0b191785e"
+          "name": "map-ring-small.png",
+          "size": 21889,
+          "sha256": "42ed1155031257bae6a1a167a04acbc25d2ea5049ee52ad977dcef024d662113"
+        },
+        {
+          "name": "map-ring.png",
+          "size": 1669221,
+          "sha256": "36b064e651a8b6c48b51a186d1a07a5092304e14653042e68d2d6375fd01dc04"
+        },
+        {
+          "name": "mapmeta-cradle.png",
+          "size": 83979,
+          "sha256": "71700bd460a809e9ed0f9a236fdaaaaf3ae65ebdd758ecde816c9f639f48ce2a"
+        },
+        {
+          "name": "mapmeta-panel.png",
+          "size": 50788,
+          "sha256": "af26172e7bdfae53e37ef033de9fe3133dfa1ba7365705ca8dfbec039c387b14"
+        },
+        {
+          "name": "menubar-icons.png",
+          "size": 197667,
+          "sha256": "9919b0dedbeb12e88544cefb99d281daca3dd73ba062f07dbe8eee575733a3e3"
+        },
+        {
+          "name": "orb-class-empty.png",
+          "size": 18550,
+          "sha256": "46fdc0114e10fca881e271bddbb7dccd4d49e10ef7efd1e4d9a97033fec61160"
+        },
+        {
+          "name": "orb-class-liquid.png",
+          "size": 61780,
+          "sha256": "f4e9e42408ec3069105f75e5778442334b13cfe772530dddbdbe69223755e8e5"
+        },
+        {
+          "name": "orb-fillmap.png",
+          "size": 981,
+          "sha256": "bdc301b49eed23c12c4ff26d17b422358514cfa11124aab46aa3522a4f2bfa76"
+        },
+        {
+          "name": "orb-frame.png",
+          "size": 131453,
+          "sha256": "fe0427ce50c5f80b3d1ddb6f6500d83f7f5e72fb3aa0bdfa7c889542851ff4d7"
+        },
+        {
+          "name": "orb-health-empty.png",
+          "size": 22513,
+          "sha256": "49264ab9eaee84c9600546bf39e75d0bd071621a34aae3e31a36e1349e3dd695"
+        },
+        {
+          "name": "orb-health-liquid.png",
+          "size": 52092,
+          "sha256": "4d0e927211325b3dccd110c258d073b291575d2df3fbf8820b8eae325f772c88"
+        },
+        {
+          "name": "panel-bg-small.png",
+          "size": 13004,
+          "sha256": "b8385546f277872234a98b85c44e1ecc639dd3bd5f95eaad1bb1d9ae75fa1346"
+        },
+        {
+          "name": "panel-bg.png",
+          "size": 74391,
+          "sha256": "05b18502112fd8ad5951d06eef12f3a821099200d2b34be09a123ade34a72826"
+        },
+        {
+          "name": "panel-vignette.png",
+          "size": 4304,
+          "sha256": "ba51e0aca925f66337beeb297122f796df02b2f1aa83d713035663789b5c79f6"
+        },
+        {
+          "name": "pips-sheet.png",
+          "size": 124589,
+          "sha256": "74a043813530a74139c20ec39d8d57a943d59c0efab5d80fe9da7caf4704168a"
+        },
+        {
+          "name": "rally-sheet.png",
+          "size": 409638,
+          "sha256": "69838cd295636dfb2567ce5dc77c2968ca87adaac22835fb0221a4b80b5b7df1"
+        },
+        {
+          "name": "rim-socket.png",
+          "size": 14161,
+          "sha256": "ab3053357404c97978fd19bda5f353f663fb72f008b263fad125ea1db2fc0380"
+        },
+        {
+          "name": "ring-strips.png",
+          "size": 67612,
+          "sha256": "19bf32b90fc36026902bfe125a4ab4f30e35991d2b4c4e60290aed7e09aea2e0"
+        },
+        {
+          "name": "round-mask.png",
+          "size": 1839,
+          "sha256": "b3ec6d2329a1c5692d3bfde91ba79cce86b9a0a88cd2785e5597eaf4ce245476"
+        },
+        {
+          "name": "scourge-shade.png",
+          "size": 36546,
+          "sha256": "7cd3d0c7ab9404d4cebbae2aa3131dd088cd03012c82a704dfa7294f8af18271"
         },
         {
           "name": "skins.json",
-          "size": 4053,
-          "sha256": "8a02de50b6ada18331b4fa6c3bd6c1205de47b1c85b80fac825be9bd0c388396"
+          "size": 37777,
+          "sha256": "c192f84dcab8e0bffbdf74308e525ba02fce92468921b39fa93ccd4f953a940a"
+        },
+        {
+          "name": "skull-eyes.png",
+          "size": 7677,
+          "sha256": "e226a6e95537b644f767b0695b960dac565c4461ddeae2d6ac429021ddf09403"
+        },
+        {
+          "name": "slot-frame.png",
+          "size": 11778,
+          "sha256": "c5850bd0a2ca9d2cfa8c6a51e8e85c0e1dbbaa824e77ea23b846932a5e3272d8"
+        },
+        {
+          "name": "target-empty.png",
+          "size": 2418,
+          "sha256": "ce3953f11a712cfcad2fa0b8e2ba0b1e010bdf6453762113752fa3b7326e4515"
+        },
+        {
+          "name": "target-frame.png",
+          "size": 38015,
+          "sha256": "58cae2cf03ff2465f33e5dd5ed06af3e2237956a7428e57689e9f967bcf14c60"
+        },
+        {
+          "name": "target-liquid.png",
+          "size": 11681,
+          "sha256": "4e5cef37ffa4d55a69bf6188dc4f378e20acded09fb515eac38028ec23e1a1e1"
+        },
+        {
+          "name": "target-map.png",
+          "size": 12558,
+          "sha256": "85f30f153e9a62b187efd398bfb350f35a9be9f6986a3fa81d2867ffd0b861c1"
+        },
+        {
+          "name": "theme.json",
+          "size": 1252,
+          "sha256": "5d3881c0d160fd969ca6226304ab993d1a27208e672206bcea6eb8d0ee8ac913"
+        },
+        {
+          "name": "tier-lines.png",
+          "size": 4489,
+          "sha256": "9eb37fe478ddf65efdcf983590c76dc2a621f08ddab93aceed04857cb400f285"
+        },
+        {
+          "name": "xp-empty.png",
+          "size": 482,
+          "sha256": "b0f5b0637514bdbbffcd128735c99a411d09ed89b7501c161f16b5d162a89f7a"
+        },
+        {
+          "name": "xp-liquid.png",
+          "size": 3430,
+          "sha256": "bbb86ab77e41d9f365dad2c7f5f40eedf7cef8662b94b2fb8eae9cf22192a952"
         }
       ],
       "screenshots": [
         {
           "name": "1.jpg",
-          "size": 45472,
-          "sha256": "82ea0c7d1bdbb10f26dea217c2934cf5498414a3b28ca910426a44c069441f3a"
+          "size": 68599,
+          "sha256": "cb63e001651cdd671d192d07aadd3c3a7344ba01ca5372706c3074d5af0ca0ff"
         },
         {
           "name": "2.jpg",
-          "size": 56133,
-          "sha256": "1447fd44701bfb0cb8dc7b0a15843d3ca077a00f3e0b3338aeb2ce0a2ff57042"
+          "size": 50262,
+          "sha256": "c91509820b626e5fcce589f567b52eab60c9f1884ec1c72324cb72f4140fafa6"
         }
       ],
       "screen": [
         2560,
-        1412
+        1440
       ]
+    },
+    {
+      "slug": "devils-orbs-3440x1440",
+      "name": "Devil's Orbs",
+      "author": "PieOrCake.7635",
+      "description": "Grindy hack'n'slash",
+      "version": 5,
+      "requires": "1.2.2.6",
+      "preview": "",
+      "kind": "bundle",
+      "size": 5205337,
+      "updated": "2026-12-20",
+      "zip": {
+        "tag": "devils-orbs-3440x1440-v5",
+        "size": 5212493,
+        "sha256": "2eaefad76bf849139d3ef97a4d6a0619cf4319307160f0bd2e8ddea84cd663ed"
+      },
+      "files": [
+        {
+          "name": "arrows-sheet.png",
+          "size": 18017,
+          "sha256": "9f36df1706562324151cbdc4b24b446f8e9dbd181fbd3df761a37bb49a23d594"
+        },
+        {
+          "name": "attune-sheet.png",
+          "size": 82734,
+          "sha256": "2a80deeb3381ec471f5a179a57e7c3ac5ac8b2d09dad1867206460492890bf73"
+        },
+        {
+          "name": "badge-paragon.png",
+          "size": 63735,
+          "sha256": "f1627e056b6d2ee5c4227e9685c0920d1ef406e8de652c9c720c9715f33769c3"
+        },
+        {
+          "name": "badge.png",
+          "size": 20487,
+          "sha256": "bd737314eb503a6b774a15836c76524ba5fe6463d33e2d50fcececbbff3150ca"
+        },
+        {
+          "name": "bell-toll.wav",
+          "size": 202902,
+          "sha256": "1dba1c733295e28a4afec01031e44ef811a9d783fcd3c94efe94ee7d4a9b577a"
+        },
+        {
+          "name": "break-burst.png",
+          "size": 64863,
+          "sha256": "30b2ddc1472c24f56db11c4d1a3e3a580f10ca4e94a9ecd67a943aa9e45d979d"
+        },
+        {
+          "name": "bundle.json",
+          "size": 148,
+          "sha256": "2298911df7ce0afe598b0eeb6ef6ea0565c3df268bbf518818109f7aafc3649a"
+        },
+        {
+          "name": "cast-empty.png",
+          "size": 1353,
+          "sha256": "36565beb1c2fab429fc0e80efc95e8b9efce2adfe8dd2bf11dc1b5a179351765"
+        },
+        {
+          "name": "cast-frame.png",
+          "size": 13856,
+          "sha256": "93452ee5ac2f396ea5390edd1c1293478c6e7c76a242355f3fcc2af50150da55"
+        },
+        {
+          "name": "cast-liquid.png",
+          "size": 6368,
+          "sha256": "5f1a864a4176b81bed46cf51bf09a9a8c65b50e3e6d08323ad25ab744ef91f08"
+        },
+        {
+          "name": "cast-map.png",
+          "size": 6693,
+          "sha256": "61482c543426a8911d864e36e78f8611ce8462ac4df035b0b76c9bdc93fd34e8"
+        },
+        {
+          "name": "class-glow.png",
+          "size": 9200,
+          "sha256": "5185d414d92316d7036961f0beabfb3bbb3025d0c2dad8d6eb963baa39005777"
+        },
+        {
+          "name": "clock-cap.png",
+          "size": 2121,
+          "sha256": "7bcf5f1e7c5555c639a8399ab3317a7f77caf41b8abd06cf01765a1a2af93917"
+        },
+        {
+          "name": "clock-face.png",
+          "size": 22626,
+          "sha256": "baca81fdf322ace8f68a521f1feed3b2a3e44a233288f9eb044340e7eb03ac48"
+        },
+        {
+          "name": "clock-hour.png",
+          "size": 6484,
+          "sha256": "2c77c18b840d309ef307ed748ed2b8591a0c3e61cd41187f2c8bde1c72f1b3cf"
+        },
+        {
+          "name": "clock-minute.png",
+          "size": 8247,
+          "sha256": "78c4fbf2b4acd3de77bef5279d1cf8ccd3f8bb1760fdec819febb83567bc01c9"
+        },
+        {
+          "name": "conduit-gem.png",
+          "size": 32736,
+          "sha256": "41fb89b73c9787771bf355073984cc02973e5d161ae0c9d46475b1e420894a48"
+        },
+        {
+          "name": "crest-sheet.png",
+          "size": 47235,
+          "sha256": "ffefbaadd3aad8ea33f453c175e9dd9fcea77ec303d3651a842ebc7f718a98b7"
+        },
+        {
+          "name": "defeated-bg-sheet.png",
+          "size": 162394,
+          "sha256": "412c7b55350fa61daffdef3d4401778ef6152d9ceb68db748a0eefcb8135381e"
+        },
+        {
+          "name": "defeated-message.png",
+          "size": 296968,
+          "sha256": "09fff297759206fa41c96ff6a9657fbdecb7b3079daaefb472f4fe7907c78b4c"
+        },
+        {
+          "name": "defiance-empty.png",
+          "size": 684,
+          "sha256": "a1fb4fb10a525a998c437c48a5661a6a9e5df7643d1f8baa77fa25aa48820e4b"
+        },
+        {
+          "name": "defiance-frame.png",
+          "size": 208,
+          "sha256": "427642543e6be7854d48c626901fe7767755213d7c66cd1d77b6ca73618e9259"
+        },
+        {
+          "name": "defiance-liquid.png",
+          "size": 4051,
+          "sha256": "220fe869ca64a467d868269b416b7c64692a4f9c87f8e16b50fedb8badceca1c"
+        },
+        {
+          "name": "dragon-black.png",
+          "size": 217662,
+          "sha256": "525f57010efb1cceb9e7fa6c2440e3deb94d5908364da550c260ed8cdbdaf2c7"
+        },
+        {
+          "name": "dragon-gold.png",
+          "size": 231695,
+          "sha256": "9427632d0e93972a56128c20160ddd0906aef1812dffbce9bd4754d76073216d"
+        },
+        {
+          "name": "evoker-gems.png",
+          "size": 11641,
+          "sha256": "1f41867537bc47480f11bb559cc0569a01cd107c68870a4f39375789dd0e5883"
+        },
+        {
+          "name": "gem-twinkle.png",
+          "size": 4523,
+          "sha256": "407088fe6f74ba372473e481165f9a766bbfcc6944201bb3b4e57c987a1e1f97"
+        },
+        {
+          "name": "glow-orange.png",
+          "size": 4867,
+          "sha256": "cf2097b3534eccc8c7afc48615459a5dec497aacfb032f37c4c63cc1ec11320d"
+        },
+        {
+          "name": "guide-divider.png",
+          "size": 27153,
+          "sha256": "13db25403a6bb0a4650b284f02e5c1d7f266d59d7fa68293548d4bb35a2e332c"
+        },
+        {
+          "name": "hit-flash.png",
+          "size": 32576,
+          "sha256": "3e659008f79a8c4f3f1a942568dfb662169847a838ad99928c2633d4c99f0a35"
+        },
+        {
+          "name": "hoard.png",
+          "size": 145127,
+          "sha256": "53f474e0f174a27bc48265322d9a3392e9f16f89be01ccb6d2e4169bd47bb8cd"
+        },
+        {
+          "name": "hotbar-slab.png",
+          "size": 29180,
+          "sha256": "25cb822b905b061f61b725fbfabddb7f8edd17d3345d1799b5202634aae9cf8b"
+        },
+        {
+          "name": "layout.json",
+          "size": 59162,
+          "sha256": "ea223a9515d3bf638c19a6bf223fce78e9b795e9518f1dce51f39f70d1c53c1d"
+        },
+        {
+          "name": "liq-tex-dark.png",
+          "size": 31046,
+          "sha256": "f307c8d4dae76636a25720c2d79b687225a3c17735f359e0fbca1bf5f3e00e3b"
+        },
+        {
+          "name": "liq-tex-glow-white.png",
+          "size": 73297,
+          "sha256": "56994f52e364151533e06f00def22814992400cba59ed1f8a462c2bbe3d53315"
+        },
+        {
+          "name": "liq-tex-glow.png",
+          "size": 74744,
+          "sha256": "af796b90c4151ab4a501735090d5f2e4dc239805ad8acf5386b426d9f916826c"
+        },
+        {
+          "name": "map-ring-small.png",
+          "size": 21889,
+          "sha256": "42ed1155031257bae6a1a167a04acbc25d2ea5049ee52ad977dcef024d662113"
+        },
+        {
+          "name": "map-ring.png",
+          "size": 1669221,
+          "sha256": "36b064e651a8b6c48b51a186d1a07a5092304e14653042e68d2d6375fd01dc04"
+        },
+        {
+          "name": "mapmeta-cradle.png",
+          "size": 83979,
+          "sha256": "71700bd460a809e9ed0f9a236fdaaaaf3ae65ebdd758ecde816c9f639f48ce2a"
+        },
+        {
+          "name": "mapmeta-panel.png",
+          "size": 50788,
+          "sha256": "af26172e7bdfae53e37ef033de9fe3133dfa1ba7365705ca8dfbec039c387b14"
+        },
+        {
+          "name": "menubar-icons.png",
+          "size": 197667,
+          "sha256": "9919b0dedbeb12e88544cefb99d281daca3dd73ba062f07dbe8eee575733a3e3"
+        },
+        {
+          "name": "orb-class-empty.png",
+          "size": 18550,
+          "sha256": "46fdc0114e10fca881e271bddbb7dccd4d49e10ef7efd1e4d9a97033fec61160"
+        },
+        {
+          "name": "orb-class-liquid.png",
+          "size": 61780,
+          "sha256": "f4e9e42408ec3069105f75e5778442334b13cfe772530dddbdbe69223755e8e5"
+        },
+        {
+          "name": "orb-fillmap.png",
+          "size": 981,
+          "sha256": "bdc301b49eed23c12c4ff26d17b422358514cfa11124aab46aa3522a4f2bfa76"
+        },
+        {
+          "name": "orb-frame.png",
+          "size": 131453,
+          "sha256": "fe0427ce50c5f80b3d1ddb6f6500d83f7f5e72fb3aa0bdfa7c889542851ff4d7"
+        },
+        {
+          "name": "orb-health-empty.png",
+          "size": 22513,
+          "sha256": "49264ab9eaee84c9600546bf39e75d0bd071621a34aae3e31a36e1349e3dd695"
+        },
+        {
+          "name": "orb-health-liquid.png",
+          "size": 52092,
+          "sha256": "4d0e927211325b3dccd110c258d073b291575d2df3fbf8820b8eae325f772c88"
+        },
+        {
+          "name": "panel-bg-small.png",
+          "size": 13004,
+          "sha256": "b8385546f277872234a98b85c44e1ecc639dd3bd5f95eaad1bb1d9ae75fa1346"
+        },
+        {
+          "name": "panel-bg.png",
+          "size": 74391,
+          "sha256": "05b18502112fd8ad5951d06eef12f3a821099200d2b34be09a123ade34a72826"
+        },
+        {
+          "name": "panel-vignette.png",
+          "size": 4304,
+          "sha256": "ba51e0aca925f66337beeb297122f796df02b2f1aa83d713035663789b5c79f6"
+        },
+        {
+          "name": "pips-sheet.png",
+          "size": 124589,
+          "sha256": "74a043813530a74139c20ec39d8d57a943d59c0efab5d80fe9da7caf4704168a"
+        },
+        {
+          "name": "rally-sheet.png",
+          "size": 409638,
+          "sha256": "69838cd295636dfb2567ce5dc77c2968ca87adaac22835fb0221a4b80b5b7df1"
+        },
+        {
+          "name": "rim-socket.png",
+          "size": 14161,
+          "sha256": "ab3053357404c97978fd19bda5f353f663fb72f008b263fad125ea1db2fc0380"
+        },
+        {
+          "name": "ring-strips.png",
+          "size": 67612,
+          "sha256": "19bf32b90fc36026902bfe125a4ab4f30e35991d2b4c4e60290aed7e09aea2e0"
+        },
+        {
+          "name": "round-mask.png",
+          "size": 1839,
+          "sha256": "b3ec6d2329a1c5692d3bfde91ba79cce86b9a0a88cd2785e5597eaf4ce245476"
+        },
+        {
+          "name": "scourge-shade.png",
+          "size": 36546,
+          "sha256": "7cd3d0c7ab9404d4cebbae2aa3131dd088cd03012c82a704dfa7294f8af18271"
+        },
+        {
+          "name": "skins.json",
+          "size": 37777,
+          "sha256": "c192f84dcab8e0bffbdf74308e525ba02fce92468921b39fa93ccd4f953a940a"
+        },
+        {
+          "name": "skull-eyes.png",
+          "size": 7677,
+          "sha256": "e226a6e95537b644f767b0695b960dac565c4461ddeae2d6ac429021ddf09403"
+        },
+        {
+          "name": "slot-frame.png",
+          "size": 11778,
+          "sha256": "c5850bd0a2ca9d2cfa8c6a51e8e85c0e1dbbaa824e77ea23b846932a5e3272d8"
+        },
+        {
+          "name": "target-empty.png",
+          "size": 2418,
+          "sha256": "ce3953f11a712cfcad2fa0b8e2ba0b1e010bdf6453762113752fa3b7326e4515"
+        },
+        {
+          "name": "target-frame.png",
+          "size": 38015,
+          "sha256": "58cae2cf03ff2465f33e5dd5ed06af3e2237956a7428e57689e9f967bcf14c60"
+        },
+        {
+          "name": "target-liquid.png",
+          "size": 11681,
+          "sha256": "4e5cef37ffa4d55a69bf6188dc4f378e20acded09fb515eac38028ec23e1a1e1"
+        },
+        {
+          "name": "target-map.png",
+          "size": 12558,
+          "sha256": "85f30f153e9a62b187efd398bfb350f35a9be9f6986a3fa81d2867ffd0b861c1"
+        },
+        {
+          "name": "theme.json",
+          "size": 1252,
+          "sha256": "5d3881c0d160fd969ca6226304ab993d1a27208e672206bcea6eb8d0ee8ac913"
+        },
+        {
+          "name": "tier-lines.png",
+          "size": 4489,
+          "sha256": "9eb37fe478ddf65efdcf983590c76dc2a621f08ddab93aceed04857cb400f285"
+        },
+        {
+          "name": "xp-empty.png",
+          "size": 482,
+          "sha256": "b0f5b0637514bdbbffcd128735c99a411d09ed89b7501c161f16b5d162a89f7a"
+        },
+        {
+          "name": "xp-liquid.png",
+          "size": 3430,
+          "sha256": "bbb86ab77e41d9f365dad2c7f5f40eedf7cef8662b94b2fb8eae9cf22192a952"
+        }
+      ],
+      "screenshots": [
+        {
+          "name": "1.jpg",
+          "size": 68599,
+          "sha256": "cb63e001651cdd671d192d07aadd3c3a7344ba01ca5372706c3074d5af0ca0ff"
+        },
+        {
+          "name": "2.jpg",
+          "size": 50262,
+          "sha256": "c91509820b626e5fcce589f567b52eab60c9f1884ec1c72324cb72f4140fafa6"
+        }
+      ],
+      "screen": [
+        3440,
+        1440
+      ],
+      "group": "devils-orbs"
     },
     {
       "slug": "floraui",
@@ -1755,6 +2391,2859 @@
         1920,
         1080
       ]
+    },
+    {
+      "slug": "sportsball",
+      "name": "Sportsball",
+      "author": "PieOrCake.7635",
+      "description": "Glossy sports balls on a night-stadium pitch: basketball health, a soccer-ball target that takes the target's colour, tennis-ball dodges, pool-ball class pips and a GOAL! rally.",
+      "version": 2,
+      "requires": "1.3.0.0",
+      "preview": "",
+      "kind": "bundle",
+      "size": 6747887,
+      "updated": "2026-12-20",
+      "zip": {
+        "tag": "sportsball-v2",
+        "size": 6754979,
+        "sha256": "573c85aebc539397e4089f5093f29fd0d74de92786b5a3d98cec00b6e2aff60b"
+      },
+      "files": [
+        {
+          "name": "adrenaline-bg.png",
+          "size": 6968,
+          "sha256": "a990c3740338ee90715ac92c6c02eee69f8bab37a568426f9ece0a4c5311300a"
+        },
+        {
+          "name": "adrenaline-fill.png",
+          "size": 7807,
+          "sha256": "629d0accc108342a3514e40436ba12efcc942dca0faabda9399bb5dd850c9f4e"
+        },
+        {
+          "name": "attunements.png",
+          "size": 41186,
+          "sha256": "4584ab048019679d7a7f3faa29da8f5ad1fd5e135032877b3c3bc54aa55f4e91"
+        },
+        {
+          "name": "badge-puck.png",
+          "size": 6361,
+          "sha256": "f984634aa1d532171963e8535f6d2a397dcc044d625b0cd16aece9fe92b53ad2"
+        },
+        {
+          "name": "bar-fill.png",
+          "size": 766,
+          "sha256": "22929e6f0e62a1555d2c889ba053d44853d2f0bc7b09ad4aa12fd0845c6c355c"
+        },
+        {
+          "name": "bar-track.png",
+          "size": 700,
+          "sha256": "4a7c824fc52ce0099ef23ad9c0002135a5cb0eb6b2c4f5c2b9962f0b0df597e6"
+        },
+        {
+          "name": "barrier-arc-bg.png",
+          "size": 941,
+          "sha256": "d60234248cd59fa7a13e63aaf73dadc65fa292b889558c17f26d10bb08619ed2"
+        },
+        {
+          "name": "barrier-arc-fill.png",
+          "size": 1007,
+          "sha256": "380025d0e475f9e18aed706fcc5b673f87856df7b7408453cb108d36551a31c9"
+        },
+        {
+          "name": "baseball-pip-dim.png",
+          "size": 6732,
+          "sha256": "283c54512bec2f9c1c771b255fd437872638e7c3440cfea5143549114c77404b"
+        },
+        {
+          "name": "baseball-pip.png",
+          "size": 9096,
+          "sha256": "5eda6d3c9c9150225f2b42c490cd2c840944867853858718183cf1d5a02ab569"
+        },
+        {
+          "name": "bundle.json",
+          "size": 304,
+          "sha256": "0baf90595156d769201e3091e67a0cf2cf74638252d6cf76e85c5981d02d3d88"
+        },
+        {
+          "name": "cast-putt.png",
+          "size": 325734,
+          "sha256": "f5f357d12d071dc51ed4d5370332fc50376e3f20975bbd948458e26ace41d4b9"
+        },
+        {
+          "name": "defiance-empty.png",
+          "size": 44995,
+          "sha256": "b9323996d6fd5a3f558fb0f8cbc5b7139988e8acafe5ccb9046a10da61dd4484"
+        },
+        {
+          "name": "defiance-full.png",
+          "size": 57703,
+          "sha256": "530ad1a99051969a10d9da3f7e64a196099d9949b94abf965ccc3dc532348bef"
+        },
+        {
+          "name": "endurance-1-1.png",
+          "size": 131299,
+          "sha256": "ed719abce00ce169f46ac878b2360aad3d82f74346ac8cd5e64d7ef62710b4db"
+        },
+        {
+          "name": "endurance-2-1.png",
+          "size": 188978,
+          "sha256": "5decabbb4c323709872635633834d8f8bf699cffc40d16b2c978f4ac39a9a5dd"
+        },
+        {
+          "name": "endurance-2-2.png",
+          "size": 171783,
+          "sha256": "2cf034934f180da419a1f9dc9ae1debc84f7fcf2f73760cd8124e62905459f2a"
+        },
+        {
+          "name": "endurance-3-1.png",
+          "size": 239721,
+          "sha256": "bdb1f4a6c0063da498a99de8a1c542c975c4b1516f9f14d59fc8d660df72fff9"
+        },
+        {
+          "name": "endurance-3-2.png",
+          "size": 224941,
+          "sha256": "90090f0c02cb3c5a79c11a07631e50c71afdd3d95f1f3259de3c63fd1e8be1b0"
+        },
+        {
+          "name": "endurance-3-3.png",
+          "size": 210223,
+          "sha256": "d6953ce12e8f067f034e3291ce616fec336d2dd4d49b6a740e91141f6299b7c3"
+        },
+        {
+          "name": "frame-pet.png",
+          "size": 5495,
+          "sha256": "c8f12c48caadb1479c208c88ee4aae76152e1a17e694b2fc69c96f436a0a597c"
+        },
+        {
+          "name": "frame-profession.png",
+          "size": 5611,
+          "sha256": "771422f0661aeea79b81c8a0c53879f4bf71999c855fda29c9e8d4899bc722e2"
+        },
+        {
+          "name": "frame-round.png",
+          "size": 13922,
+          "sha256": "db93ec99b15a4abacf61922365b58f7a2ebf2a9cf6b2d641bee90710fcd54e08"
+        },
+        {
+          "name": "frame-specialaction.png",
+          "size": 5418,
+          "sha256": "c0fc21cccfa08089e84d76359deef96f8c9b90af0f516382a3d21ea8c028a805"
+        },
+        {
+          "name": "frame-utility.png",
+          "size": 5575,
+          "sha256": "790cc75c5c1c756236ed941521f72427310294b389e401fc5cae64b2ebbaf9a7"
+        },
+        {
+          "name": "frame-weapon.png",
+          "size": 5542,
+          "sha256": "5d643efa2c64943895017d0af043259735f8815d871eab0a100a7427a3255361"
+        },
+        {
+          "name": "frame-weaponswap.png",
+          "size": 5477,
+          "sha256": "b945a750b74467699af34230f9a80cff08f2b111e6e0df6a04148eb9ffa6150f"
+        },
+        {
+          "name": "goal-sheet.png",
+          "size": 1359279,
+          "sha256": "857e89e6a152ee1f56afccf9e3684405d3fae1dc27c4650885aa33b0183fbf6a"
+        },
+        {
+          "name": "golf-pip-dim.png",
+          "size": 4642,
+          "sha256": "4ca709801cd67dac1aa57ea248f23f2efb25b33f332a9c78935136a8c5804213"
+        },
+        {
+          "name": "golf-pip.png",
+          "size": 7937,
+          "sha256": "a0fd8c0424294dc8dcc6c0cb4b1def5001b77090ffdb4003fd14f8fbe2117971"
+        },
+        {
+          "name": "guide-divider.png",
+          "size": 350,
+          "sha256": "86d666d935fca1828793838880a8d3855e46f15e5af409f422890e87c6e7ef22"
+        },
+        {
+          "name": "hp-deflate.png",
+          "size": 1519169,
+          "sha256": "aa3930c5a12d142c5a06428e36052f2f8a34f16b563453315b3128789900eef7"
+        },
+        {
+          "name": "layout.json",
+          "size": 37125,
+          "sha256": "1ae6792382fe995b86eb1e886d6cd599f310f395166a6a629a13d883b13a5dad"
+        },
+        {
+          "name": "mask-round.png",
+          "size": 5535,
+          "sha256": "58459dfd5dabbd0e972e0de974f991340f510a200ad49474175e41f7393a1152"
+        },
+        {
+          "name": "mask-slot.png",
+          "size": 1140,
+          "sha256": "59e3e9b40a166f0639f526772e5cb8c0a5d84e32f246154ca70b2ba2158c99fb"
+        },
+        {
+          "name": "menubar-hover.png",
+          "size": 12201,
+          "sha256": "2200a345fd6a2cd207351a7d0f22bef2c292f59920f514d3f33f3aa9e0751caf"
+        },
+        {
+          "name": "menubar-icons.png",
+          "size": 15514,
+          "sha256": "8d96bd497e779ba5c6529fdd45dde6a7e9b33885f2e91f22d13640aa657e3eb9"
+        },
+        {
+          "name": "messenger-icon.png",
+          "size": 69580,
+          "sha256": "966df30f9a59cd538b4929f876fd053e638e066b570620789c9d3e8598934010"
+        },
+        {
+          "name": "panel-bg-small.png",
+          "size": 549,
+          "sha256": "c81ad14a9e60bfc2b36385c60e7cd4a351ddfa168305b2647a0ddb51b1aa9c3d"
+        },
+        {
+          "name": "panel-bg.png",
+          "size": 3936,
+          "sha256": "a8cd2a3df1769c339bced9e9a3d26eaae8c46ca4abbea552a3f847e16cc66792"
+        },
+        {
+          "name": "panel-frame-small.png",
+          "size": 651,
+          "sha256": "1033c20652eecdd30d4676895b31787e60b5a513cfb285c2d4d0f4fe511c9d90"
+        },
+        {
+          "name": "panel-frame.png",
+          "size": 2000,
+          "sha256": "477ff3bfe7b6082036cf90212e1dfe2b98be7e650bef7713ceacc99251a741a1"
+        },
+        {
+          "name": "panel-mask-small.png",
+          "size": 440,
+          "sha256": "87e54758cac37c5fb2b1e387348d68ac20beeabd374e524ae6059363529fab99"
+        },
+        {
+          "name": "panel-mask.png",
+          "size": 1481,
+          "sha256": "1ae361c8c92ecbf47ef554ba9a07dd753a0237227b984d78aefcb5468240a6be"
+        },
+        {
+          "name": "pet-empty.png",
+          "size": 19306,
+          "sha256": "677f2383064c4e557f4c7cd4d63c4baca96b6dd80c9f63a64cb53d51e657d29a"
+        },
+        {
+          "name": "pet-full.png",
+          "size": 24943,
+          "sha256": "7699cd9f0f7f71ee031d66f7110146bb7ea6fe8aad233c33cc4d6490a3735525"
+        },
+        {
+          "name": "pool-lit.png",
+          "size": 55550,
+          "sha256": "11b5f56c76f46b1198837835450138e9f6bb83b0d558137a1c09769dbd72f47c"
+        },
+        {
+          "name": "pool-unlit.png",
+          "size": 43763,
+          "sha256": "93f86dbb13ddda17ba44b090c1080f2431de6e7b362b20c0187ee8535fdec654"
+        },
+        {
+          "name": "resource-fill.png",
+          "size": 2655,
+          "sha256": "ddb58f56c234bf799ee3e29f7fa5279d00a6f6ea170ab5ac6eab8ef5b4f4c5cb"
+        },
+        {
+          "name": "resource-track.png",
+          "size": 2875,
+          "sha256": "4d45ac48897fe515a0e208ee1f2a2eeb557cf3d7173af533cdd4cb4edb5e6720"
+        },
+        {
+          "name": "rev-arrows.png",
+          "size": 3656,
+          "sha256": "c29ff39bc29c001e69d47f879c0f126ffe030545eaed7fe21b3b541efa71f1b1"
+        },
+        {
+          "name": "scoreboard-seconds.png",
+          "size": 2694,
+          "sha256": "84435cd3c10f99f7b7c90d5c41bd1697b9212493622a6bc8796c71c8ab257541"
+        },
+        {
+          "name": "sent-off.png",
+          "size": 278798,
+          "sha256": "2e75609305ff9f65e00c993eb518f085f738eb23e9bf63e42c25c9cf7eb8c98f"
+        },
+        {
+          "name": "skins.json",
+          "size": 25524,
+          "sha256": "3480e3142c325e8e4668a30b7d7ed831b92a99c82e0cb82c307621bf194a525b"
+        },
+        {
+          "name": "small-map.png",
+          "size": 166,
+          "sha256": "05943e513e7cc1c1a81e4160d350d67aac1aa2409b6a1c1c98ea79c69b7a04b3"
+        },
+        {
+          "name": "stamina-empty.png",
+          "size": 17700,
+          "sha256": "673fe110dafb16ff1336f7931874cc45a8a92826ebc2b92105e5978508439008"
+        },
+        {
+          "name": "stamina-full.png",
+          "size": 25618,
+          "sha256": "2e55b193c31a3c1b53c8c116224798b0436fa3de24bf508d6318e18cb2cebd4d"
+        },
+        {
+          "name": "stitch-ring.png",
+          "size": 93031,
+          "sha256": "de301436b28e498c0a053c3f81c7648c2c73f9f896191a70845ee81f3d694657"
+        },
+        {
+          "name": "strip-bg.png",
+          "size": 525,
+          "sha256": "422a01112e7fecb3c1481b9998f51fe5be5d2c88e4c820b20c7bb0e2d6c56a54"
+        },
+        {
+          "name": "target-deflate.png",
+          "size": 1305978,
+          "sha256": "8f214578bff7fb82ef88ca0cafba92558fa71ef1066757705c41b03fea11eb7f"
+        },
+        {
+          "name": "tee-ball.png",
+          "size": 5455,
+          "sha256": "9b92824f8a8d87305b67ffaa2f135c0fef4493c3a8175ee729800cca11e80538"
+        },
+        {
+          "name": "theme.json",
+          "size": 1207,
+          "sha256": "2dc0aadcd06548f35e914070e07abbb71c476331ed588a3214894685611a9c30"
+        },
+        {
+          "name": "worldmap-frame.png",
+          "size": 1423,
+          "sha256": "ad3a4c0179c9b9dbb8418673eb8f646f41dc5c5cda1ec1315018fc3dc33d3d71"
+        },
+        {
+          "name": "worldmap-mask.png",
+          "size": 631,
+          "sha256": "b8d9d07dab8b6fdcd957e174ab2bcc458d47a29e581d9d3b46c561924f148299"
+        },
+        {
+          "name": "xp-empty.png",
+          "size": 30574,
+          "sha256": "64d7c742ec7ced0beef996605c9a9da3d00ce913fcdd9eaedbb90c1ebdb57760"
+        },
+        {
+          "name": "xp-full.png",
+          "size": 40001,
+          "sha256": "297d066093393fe5710b63c363a12ef95182306493696904479a5cf835ae18e3"
+        }
+      ],
+      "screenshots": [
+        {
+          "name": "1.jpg",
+          "size": 73669,
+          "sha256": "778e3b2df2477492c259b479e8a560172c1663b32b90b71c5e84c1ca1d3bbe4a"
+        }
+      ],
+      "screen": [
+        2560,
+        1440
+      ]
+    },
+    {
+      "slug": "sportsball-3440x1440",
+      "name": "Sportsball",
+      "author": "PieOrCake.7635",
+      "description": "Glossy sports balls on a night-stadium pitch: basketball health, a soccer-ball target that takes the target's colour, tennis-ball dodges, pool-ball class pips and a GOAL! rally.",
+      "version": 1,
+      "requires": "1.3.0.0",
+      "preview": "",
+      "kind": "bundle",
+      "size": 6748120,
+      "updated": "2026-12-20",
+      "zip": {
+        "tag": "sportsball-3440x1440-v1",
+        "size": 6755212,
+        "sha256": "a548744f8a07d5ef7e4835fde1966e116143107891296a8eb00f5fa5e21eaa4f"
+      },
+      "files": [
+        {
+          "name": "adrenaline-bg.png",
+          "size": 6968,
+          "sha256": "a990c3740338ee90715ac92c6c02eee69f8bab37a568426f9ece0a4c5311300a"
+        },
+        {
+          "name": "adrenaline-fill.png",
+          "size": 7807,
+          "sha256": "629d0accc108342a3514e40436ba12efcc942dca0faabda9399bb5dd850c9f4e"
+        },
+        {
+          "name": "attunements.png",
+          "size": 41186,
+          "sha256": "4584ab048019679d7a7f3faa29da8f5ad1fd5e135032877b3c3bc54aa55f4e91"
+        },
+        {
+          "name": "badge-puck.png",
+          "size": 6361,
+          "sha256": "f984634aa1d532171963e8535f6d2a397dcc044d625b0cd16aece9fe92b53ad2"
+        },
+        {
+          "name": "bar-fill.png",
+          "size": 766,
+          "sha256": "22929e6f0e62a1555d2c889ba053d44853d2f0bc7b09ad4aa12fd0845c6c355c"
+        },
+        {
+          "name": "bar-track.png",
+          "size": 700,
+          "sha256": "4a7c824fc52ce0099ef23ad9c0002135a5cb0eb6b2c4f5c2b9962f0b0df597e6"
+        },
+        {
+          "name": "barrier-arc-bg.png",
+          "size": 941,
+          "sha256": "d60234248cd59fa7a13e63aaf73dadc65fa292b889558c17f26d10bb08619ed2"
+        },
+        {
+          "name": "barrier-arc-fill.png",
+          "size": 1007,
+          "sha256": "380025d0e475f9e18aed706fcc5b673f87856df7b7408453cb108d36551a31c9"
+        },
+        {
+          "name": "baseball-pip-dim.png",
+          "size": 6732,
+          "sha256": "283c54512bec2f9c1c771b255fd437872638e7c3440cfea5143549114c77404b"
+        },
+        {
+          "name": "baseball-pip.png",
+          "size": 9096,
+          "sha256": "5eda6d3c9c9150225f2b42c490cd2c840944867853858718183cf1d5a02ab569"
+        },
+        {
+          "name": "bundle.json",
+          "size": 304,
+          "sha256": "41bd6abfb4041819ccd9f8cec162c0484d15d3b69c73bb20d665715591b3f183"
+        },
+        {
+          "name": "cast-putt.png",
+          "size": 325734,
+          "sha256": "f5f357d12d071dc51ed4d5370332fc50376e3f20975bbd948458e26ace41d4b9"
+        },
+        {
+          "name": "defiance-empty.png",
+          "size": 44995,
+          "sha256": "b9323996d6fd5a3f558fb0f8cbc5b7139988e8acafe5ccb9046a10da61dd4484"
+        },
+        {
+          "name": "defiance-full.png",
+          "size": 57703,
+          "sha256": "530ad1a99051969a10d9da3f7e64a196099d9949b94abf965ccc3dc532348bef"
+        },
+        {
+          "name": "endurance-1-1.png",
+          "size": 131299,
+          "sha256": "ed719abce00ce169f46ac878b2360aad3d82f74346ac8cd5e64d7ef62710b4db"
+        },
+        {
+          "name": "endurance-2-1.png",
+          "size": 188978,
+          "sha256": "5decabbb4c323709872635633834d8f8bf699cffc40d16b2c978f4ac39a9a5dd"
+        },
+        {
+          "name": "endurance-2-2.png",
+          "size": 171783,
+          "sha256": "2cf034934f180da419a1f9dc9ae1debc84f7fcf2f73760cd8124e62905459f2a"
+        },
+        {
+          "name": "endurance-3-1.png",
+          "size": 239721,
+          "sha256": "bdb1f4a6c0063da498a99de8a1c542c975c4b1516f9f14d59fc8d660df72fff9"
+        },
+        {
+          "name": "endurance-3-2.png",
+          "size": 224941,
+          "sha256": "90090f0c02cb3c5a79c11a07631e50c71afdd3d95f1f3259de3c63fd1e8be1b0"
+        },
+        {
+          "name": "endurance-3-3.png",
+          "size": 210223,
+          "sha256": "d6953ce12e8f067f034e3291ce616fec336d2dd4d49b6a740e91141f6299b7c3"
+        },
+        {
+          "name": "frame-pet.png",
+          "size": 5495,
+          "sha256": "c8f12c48caadb1479c208c88ee4aae76152e1a17e694b2fc69c96f436a0a597c"
+        },
+        {
+          "name": "frame-profession.png",
+          "size": 5611,
+          "sha256": "771422f0661aeea79b81c8a0c53879f4bf71999c855fda29c9e8d4899bc722e2"
+        },
+        {
+          "name": "frame-round.png",
+          "size": 13922,
+          "sha256": "db93ec99b15a4abacf61922365b58f7a2ebf2a9cf6b2d641bee90710fcd54e08"
+        },
+        {
+          "name": "frame-specialaction.png",
+          "size": 5418,
+          "sha256": "c0fc21cccfa08089e84d76359deef96f8c9b90af0f516382a3d21ea8c028a805"
+        },
+        {
+          "name": "frame-utility.png",
+          "size": 5575,
+          "sha256": "790cc75c5c1c756236ed941521f72427310294b389e401fc5cae64b2ebbaf9a7"
+        },
+        {
+          "name": "frame-weapon.png",
+          "size": 5542,
+          "sha256": "5d643efa2c64943895017d0af043259735f8815d871eab0a100a7427a3255361"
+        },
+        {
+          "name": "frame-weaponswap.png",
+          "size": 5477,
+          "sha256": "b945a750b74467699af34230f9a80cff08f2b111e6e0df6a04148eb9ffa6150f"
+        },
+        {
+          "name": "goal-sheet.png",
+          "size": 1359279,
+          "sha256": "857e89e6a152ee1f56afccf9e3684405d3fae1dc27c4650885aa33b0183fbf6a"
+        },
+        {
+          "name": "golf-pip-dim.png",
+          "size": 4642,
+          "sha256": "4ca709801cd67dac1aa57ea248f23f2efb25b33f332a9c78935136a8c5804213"
+        },
+        {
+          "name": "golf-pip.png",
+          "size": 7937,
+          "sha256": "a0fd8c0424294dc8dcc6c0cb4b1def5001b77090ffdb4003fd14f8fbe2117971"
+        },
+        {
+          "name": "guide-divider.png",
+          "size": 350,
+          "sha256": "86d666d935fca1828793838880a8d3855e46f15e5af409f422890e87c6e7ef22"
+        },
+        {
+          "name": "hp-deflate.png",
+          "size": 1519169,
+          "sha256": "aa3930c5a12d142c5a06428e36052f2f8a34f16b563453315b3128789900eef7"
+        },
+        {
+          "name": "layout.json",
+          "size": 37358,
+          "sha256": "4ba05fc1f52a6a71a279263882fbf5e39f63a55056ffaff3f2af610938d016e3"
+        },
+        {
+          "name": "mask-round.png",
+          "size": 5535,
+          "sha256": "58459dfd5dabbd0e972e0de974f991340f510a200ad49474175e41f7393a1152"
+        },
+        {
+          "name": "mask-slot.png",
+          "size": 1140,
+          "sha256": "59e3e9b40a166f0639f526772e5cb8c0a5d84e32f246154ca70b2ba2158c99fb"
+        },
+        {
+          "name": "menubar-hover.png",
+          "size": 12201,
+          "sha256": "2200a345fd6a2cd207351a7d0f22bef2c292f59920f514d3f33f3aa9e0751caf"
+        },
+        {
+          "name": "menubar-icons.png",
+          "size": 15514,
+          "sha256": "8d96bd497e779ba5c6529fdd45dde6a7e9b33885f2e91f22d13640aa657e3eb9"
+        },
+        {
+          "name": "messenger-icon.png",
+          "size": 69580,
+          "sha256": "966df30f9a59cd538b4929f876fd053e638e066b570620789c9d3e8598934010"
+        },
+        {
+          "name": "panel-bg-small.png",
+          "size": 549,
+          "sha256": "c81ad14a9e60bfc2b36385c60e7cd4a351ddfa168305b2647a0ddb51b1aa9c3d"
+        },
+        {
+          "name": "panel-bg.png",
+          "size": 3936,
+          "sha256": "a8cd2a3df1769c339bced9e9a3d26eaae8c46ca4abbea552a3f847e16cc66792"
+        },
+        {
+          "name": "panel-frame-small.png",
+          "size": 651,
+          "sha256": "1033c20652eecdd30d4676895b31787e60b5a513cfb285c2d4d0f4fe511c9d90"
+        },
+        {
+          "name": "panel-frame.png",
+          "size": 2000,
+          "sha256": "477ff3bfe7b6082036cf90212e1dfe2b98be7e650bef7713ceacc99251a741a1"
+        },
+        {
+          "name": "panel-mask-small.png",
+          "size": 440,
+          "sha256": "87e54758cac37c5fb2b1e387348d68ac20beeabd374e524ae6059363529fab99"
+        },
+        {
+          "name": "panel-mask.png",
+          "size": 1481,
+          "sha256": "1ae361c8c92ecbf47ef554ba9a07dd753a0237227b984d78aefcb5468240a6be"
+        },
+        {
+          "name": "pet-empty.png",
+          "size": 19306,
+          "sha256": "677f2383064c4e557f4c7cd4d63c4baca96b6dd80c9f63a64cb53d51e657d29a"
+        },
+        {
+          "name": "pet-full.png",
+          "size": 24943,
+          "sha256": "7699cd9f0f7f71ee031d66f7110146bb7ea6fe8aad233c33cc4d6490a3735525"
+        },
+        {
+          "name": "pool-lit.png",
+          "size": 55550,
+          "sha256": "11b5f56c76f46b1198837835450138e9f6bb83b0d558137a1c09769dbd72f47c"
+        },
+        {
+          "name": "pool-unlit.png",
+          "size": 43763,
+          "sha256": "93f86dbb13ddda17ba44b090c1080f2431de6e7b362b20c0187ee8535fdec654"
+        },
+        {
+          "name": "resource-fill.png",
+          "size": 2655,
+          "sha256": "ddb58f56c234bf799ee3e29f7fa5279d00a6f6ea170ab5ac6eab8ef5b4f4c5cb"
+        },
+        {
+          "name": "resource-track.png",
+          "size": 2875,
+          "sha256": "4d45ac48897fe515a0e208ee1f2a2eeb557cf3d7173af533cdd4cb4edb5e6720"
+        },
+        {
+          "name": "rev-arrows.png",
+          "size": 3656,
+          "sha256": "c29ff39bc29c001e69d47f879c0f126ffe030545eaed7fe21b3b541efa71f1b1"
+        },
+        {
+          "name": "scoreboard-seconds.png",
+          "size": 2694,
+          "sha256": "84435cd3c10f99f7b7c90d5c41bd1697b9212493622a6bc8796c71c8ab257541"
+        },
+        {
+          "name": "sent-off.png",
+          "size": 278798,
+          "sha256": "2e75609305ff9f65e00c993eb518f085f738eb23e9bf63e42c25c9cf7eb8c98f"
+        },
+        {
+          "name": "skins.json",
+          "size": 25524,
+          "sha256": "3480e3142c325e8e4668a30b7d7ed831b92a99c82e0cb82c307621bf194a525b"
+        },
+        {
+          "name": "small-map.png",
+          "size": 166,
+          "sha256": "05943e513e7cc1c1a81e4160d350d67aac1aa2409b6a1c1c98ea79c69b7a04b3"
+        },
+        {
+          "name": "stamina-empty.png",
+          "size": 17700,
+          "sha256": "673fe110dafb16ff1336f7931874cc45a8a92826ebc2b92105e5978508439008"
+        },
+        {
+          "name": "stamina-full.png",
+          "size": 25618,
+          "sha256": "2e55b193c31a3c1b53c8c116224798b0436fa3de24bf508d6318e18cb2cebd4d"
+        },
+        {
+          "name": "stitch-ring.png",
+          "size": 93031,
+          "sha256": "de301436b28e498c0a053c3f81c7648c2c73f9f896191a70845ee81f3d694657"
+        },
+        {
+          "name": "strip-bg.png",
+          "size": 525,
+          "sha256": "422a01112e7fecb3c1481b9998f51fe5be5d2c88e4c820b20c7bb0e2d6c56a54"
+        },
+        {
+          "name": "target-deflate.png",
+          "size": 1305978,
+          "sha256": "8f214578bff7fb82ef88ca0cafba92558fa71ef1066757705c41b03fea11eb7f"
+        },
+        {
+          "name": "tee-ball.png",
+          "size": 5455,
+          "sha256": "9b92824f8a8d87305b67ffaa2f135c0fef4493c3a8175ee729800cca11e80538"
+        },
+        {
+          "name": "theme.json",
+          "size": 1207,
+          "sha256": "2dc0aadcd06548f35e914070e07abbb71c476331ed588a3214894685611a9c30"
+        },
+        {
+          "name": "worldmap-frame.png",
+          "size": 1423,
+          "sha256": "ad3a4c0179c9b9dbb8418673eb8f646f41dc5c5cda1ec1315018fc3dc33d3d71"
+        },
+        {
+          "name": "worldmap-mask.png",
+          "size": 631,
+          "sha256": "b8d9d07dab8b6fdcd957e174ab2bcc458d47a29e581d9d3b46c561924f148299"
+        },
+        {
+          "name": "xp-empty.png",
+          "size": 30574,
+          "sha256": "64d7c742ec7ced0beef996605c9a9da3d00ce913fcdd9eaedbb90c1ebdb57760"
+        },
+        {
+          "name": "xp-full.png",
+          "size": 40001,
+          "sha256": "297d066093393fe5710b63c363a12ef95182306493696904479a5cf835ae18e3"
+        }
+      ],
+      "screenshots": [
+        {
+          "name": "1.jpg",
+          "size": 73669,
+          "sha256": "778e3b2df2477492c259b479e8a560172c1663b32b90b71c5e84c1ca1d3bbe4a"
+        }
+      ],
+      "screen": [
+        3440,
+        1440
+      ],
+      "group": "sportsball"
+    },
+    {
+      "slug": "springtime",
+      "name": "Springtime",
+      "author": "PieOrCake.7635",
+      "description": "Vivid watercolour cottage garden: a slim garland round the screen, hotbar slots set in flowers along it, vitals as flowers that lose a petal every 5%, a wreathed minimap and floral class resources.",
+      "version": 1,
+      "requires": "1.2.2.6",
+      "preview": "",
+      "kind": "bundle",
+      "size": 7574091,
+      "updated": "2026-12-20",
+      "zip": {
+        "tag": "springtime-v1",
+        "size": 7583575,
+        "sha256": "34a258a4d28c8374325af63cabf147fc3355d749b1f2222cf25e8e73ae74fffc"
+      },
+      "files": [
+        {
+          "name": "arrow-drain-unlit.png",
+          "size": 2508,
+          "sha256": "bdf25f3523a86c983180c0c60003ba1813aeb8c71b94d28e5996e5003b4c8555"
+        },
+        {
+          "name": "arrow-drain.png",
+          "size": 2674,
+          "sha256": "abb7fe0bec2501829b974a7d9296ee0cab25d6a79a0cf5ed9a63ba76507d2efe"
+        },
+        {
+          "name": "arrow-gain-unlit.png",
+          "size": 1976,
+          "sha256": "96ab6af26df464be907550662856fe1db169393ae5a5a74d7a26956f4a91e202"
+        },
+        {
+          "name": "arrow-gain.png",
+          "size": 2057,
+          "sha256": "32e6263772e7d36434fae45dd17f62323640074c5499e7a1646d41a9d190a03c"
+        },
+        {
+          "name": "attune-air.png",
+          "size": 32455,
+          "sha256": "409543888f8d4814de3762b764489f3d3a1c38cf5a7e9a4ca455fb58a71c2eca"
+        },
+        {
+          "name": "attune-earth.png",
+          "size": 32017,
+          "sha256": "48556160f4f7dc2988eef87e6c293f1e2ef24be8166d605e7ebf763f9bca8109"
+        },
+        {
+          "name": "attune-fire.png",
+          "size": 28903,
+          "sha256": "4e9e7e13fee183e1a1fe9ea4922e510f221ebd4b52c5365bda5076ce83e7e289"
+        },
+        {
+          "name": "attune-water.png",
+          "size": 31110,
+          "sha256": "40522c442e5eff8277cc3bde37b0ce730f6b90db933a0a51140f9164bbc45803"
+        },
+        {
+          "name": "badge.png",
+          "size": 33130,
+          "sha256": "469fca978c0bc832d76a5f28aefd65ee224b3caa89bdc7eb38d12048bd3a96c5"
+        },
+        {
+          "name": "barrier-cells.png",
+          "size": 66495,
+          "sha256": "d964ce5235a89517fa80eab1f3856f02b9ab67f0108b5daecd4e7e4c15b761e8"
+        },
+        {
+          "name": "blossom.png",
+          "size": 26135,
+          "sha256": "8d2a67fc211a25044225fe78054cbc6d3a4efa2628216bd48aab822574b759ef"
+        },
+        {
+          "name": "bud.png",
+          "size": 22162,
+          "sha256": "5fd54fe52c90723f8e023caf3ecf4158bacdc9de60afe434b292716146319913"
+        },
+        {
+          "name": "bundle.json",
+          "size": 330,
+          "sha256": "1788ed92b8bb49ffab347972dbf31a7d188358880d7c4941266d4e75980cf61b"
+        },
+        {
+          "name": "butterfly.png",
+          "size": 118182,
+          "sha256": "a549aa70e111359ec90db487f46da2243120f21acc175eb061d0ab972bdd6987"
+        },
+        {
+          "name": "cast-empty.png",
+          "size": 18138,
+          "sha256": "b235018edcbaebe3ddb4c900a0c2dd3c4cbaf95c50e9ada6720a6f7e1d9b2dcd"
+        },
+        {
+          "name": "cast-full.png",
+          "size": 20441,
+          "sha256": "c6252e2f88e8265f3b055b77ed09983b809192bfdb3b4cee248929afef8ab9e8"
+        },
+        {
+          "name": "clock-cap.png",
+          "size": 10339,
+          "sha256": "be2217ef0b566d83b3b6361d4f0d6a71d4f365d1f1e8c9cc9f72556de03c2364"
+        },
+        {
+          "name": "clock-face.png",
+          "size": 260844,
+          "sha256": "9d648eb535373a87857bbb33e2d2b5ad02e7bde4c7c65ba2ea42740a7b785119"
+        },
+        {
+          "name": "clock-hour.png",
+          "size": 10683,
+          "sha256": "49137190174d909a9ff6aa20e5e8d7cfb0d85532e5cf92d8b4875e3f224a4d12"
+        },
+        {
+          "name": "clock-minute.png",
+          "size": 8917,
+          "sha256": "20ece3d0c4cf7d4ae9b5229464bc4e861d6de528cf7682160aa14e6f76363eb4"
+        },
+        {
+          "name": "defeated-message.png",
+          "size": 907593,
+          "sha256": "bee2c967dd15c613a2fb79da2b2482bd61e4d0fb50d9374383798d80298d74ff"
+        },
+        {
+          "name": "defiance-empty.png",
+          "size": 32382,
+          "sha256": "464098545a4ece1ff914b55dff6a1c58d1b9d7c296c695f9aab35db0c9c02173"
+        },
+        {
+          "name": "defiance-full.png",
+          "size": 34966,
+          "sha256": "529731335552d1aef4172488e570754d28d36c0dfc2a16e6d20cf3aebe7b38c5"
+        },
+        {
+          "name": "endurance-cells.png",
+          "size": 126667,
+          "sha256": "80a6ad4e2bd2d4b98272f081be8b9076e7af95a91e01a2b5e5f235681bf59513"
+        },
+        {
+          "name": "garland.png",
+          "size": 759468,
+          "sha256": "c2b21f25ca7cfa5b3fa0d193ff72d4ea867617cf256eea39277e13d503cb9141"
+        },
+        {
+          "name": "guide-divider.png",
+          "size": 15903,
+          "sha256": "bf873ae5b4d5b1dd693c1c909d0b070ed22b3399aeffb988686a3fa70b461ab6"
+        },
+        {
+          "name": "health-cells.png",
+          "size": 212665,
+          "sha256": "0f4a45c7e2bfc4378622dae818c21ff35de934e3b80627ca0984b565873bf68e"
+        },
+        {
+          "name": "hotbar-flowers.png",
+          "size": 349532,
+          "sha256": "43d624568fd89ca33ef64e5e55ad0050bd2bae13a893219d29d81718d7e09bca"
+        },
+        {
+          "name": "hydrangea-bar-bg.png",
+          "size": 38626,
+          "sha256": "b037626ed1a81aac9dbde48232eb302a584f9b0a1ce637ed78cb0ee8cf4a8cc5"
+        },
+        {
+          "name": "hydrangea-bar-fill.png",
+          "size": 41905,
+          "sha256": "ff1ca0f0f3d754d8a35b9b566126b458a73b50e620b9bb0b8c9b93e0f05f7041"
+        },
+        {
+          "name": "layout.json",
+          "size": 37537,
+          "sha256": "85a4c0f0f2df5868b920bce63a3c18545b42019150fe6df7974e1c4f345d69be"
+        },
+        {
+          "name": "menubar-hover.png",
+          "size": 8701,
+          "sha256": "a881eb7e63df28e3494187c91c759da790205748d55e5c5396f690937c5e7991"
+        },
+        {
+          "name": "menubar-icons.png",
+          "size": 57238,
+          "sha256": "096dac3f6bde32be06836f877b669f9acfe0464b810b6737de5f885c2aa6317f"
+        },
+        {
+          "name": "messenger-icon.png",
+          "size": 28800,
+          "sha256": "20cd93bcae32fb447e00ef97c0026332d3be1ffbed7d60e3fc621bbd356b50e8"
+        },
+        {
+          "name": "minimap-wreath.png",
+          "size": 125809,
+          "sha256": "6ba145da96d6367f560a163ff88111bfead78df7fed9ca2296e77a72eb6943d5"
+        },
+        {
+          "name": "panel-bg-plain.png",
+          "size": 69483,
+          "sha256": "cedef00c76cd57664e28a2b247c7e0f7da69c04372a2e5c19bee2299cc1524c1"
+        },
+        {
+          "name": "panel-bg.png",
+          "size": 122427,
+          "sha256": "aab42ab692ba37fc9bf3d9aaaf5370b7b5b1583133c623e1a88a272e8f99d785"
+        },
+        {
+          "name": "panel-frame-slim.png",
+          "size": 12202,
+          "sha256": "e459b9c980be4ba297164871fd661f18556288951e7a9d906553e62f976738ab"
+        },
+        {
+          "name": "panel-frame.png",
+          "size": 27718,
+          "sha256": "e29480d71448442c3b04bca213fa2731d63c95a5a33ab29ee626c8003d309344"
+        },
+        {
+          "name": "panel-mask-plain.png",
+          "size": 1776,
+          "sha256": "f4229f34fdcc366282a8b45a961dab74ea2bd18991fef7476009b38f99928b06"
+        },
+        {
+          "name": "panel-mask.png",
+          "size": 1982,
+          "sha256": "8e59e231233e85c3a5623d8db7b3949cfdc6bc6b0be2c873b9b1d15511b34276"
+        },
+        {
+          "name": "pet-cells.png",
+          "size": 107715,
+          "sha256": "69402084cfafc1cfef63765a413ce77b7dc9bc7507de535fc4ca2cfd01ab0962"
+        },
+        {
+          "name": "petal-lav.png",
+          "size": 8710,
+          "sha256": "ce2e1af018ecf9e0454aad369c6121100089a24554f19c87686331485582e0e7"
+        },
+        {
+          "name": "petal-spent.png",
+          "size": 6780,
+          "sha256": "717a56f351d1328eaeb20dbe252ec0f32b1a02294224e83d94e6a8a724d47372"
+        },
+        {
+          "name": "petal.png",
+          "size": 8823,
+          "sha256": "f92e24cf1c3050c57cc7b0894770908947357ced4f0c891a5d2f6afc0764471d"
+        },
+        {
+          "name": "pip-bladesworn-bud.png",
+          "size": 22072,
+          "sha256": "0cbf98bda48d7f3a40d8cbd8c46d482832e49ba7aeee6058066507d19bbb9783"
+        },
+        {
+          "name": "pip-bladesworn.png",
+          "size": 25253,
+          "sha256": "5f2e4e3788b0da21d5b0ec6214fb20bda7c0fc0dea24039c3d3590b5dc1b1df5"
+        },
+        {
+          "name": "pip-conduit-bud.png",
+          "size": 13872,
+          "sha256": "7b5e97e6d55e2b4e97ad9b159cdb29ce8ef3b9258d3fd5bd59187f709a19b4dd"
+        },
+        {
+          "name": "pip-conduit.png",
+          "size": 28391,
+          "sha256": "b17d3c9c0f03c96bd6fddcbfbcf334e63ed77351b3c3e4c5ed25c58687817b77"
+        },
+        {
+          "name": "pip-evoker-bell.png",
+          "size": 18925,
+          "sha256": "af831d2a934cb8a6d1841b44dab8827372f3bad81abdf1fe43a978b59502baeb"
+        },
+        {
+          "name": "pip-evoker-bud.png",
+          "size": 13919,
+          "sha256": "3870891a2ceea5af2bcf5782c0813ef06a504d1e8dda3e8ceb4bdf909623e213"
+        },
+        {
+          "name": "pip-evoker.png",
+          "size": 21336,
+          "sha256": "25f3b427649e71d5931ff263ce70568362605e96278bc6647e171aba23544d51"
+        },
+        {
+          "name": "pip-firebrand-bud.png",
+          "size": 15683,
+          "sha256": "e6e797e003213d8896cca9fbc978ee9c2ddecb519896ccafdf20aa4a32944bc3"
+        },
+        {
+          "name": "pip-firebrand.png",
+          "size": 29826,
+          "sha256": "41e4aa62ea963161c0b482d7b7eaa0a95fec2fbca57b3390d5fbe973240d3d3e"
+        },
+        {
+          "name": "pip-galeshot-bud.png",
+          "size": 7715,
+          "sha256": "6fc2806806ff43a1aa5726c1b8359f7ab4a301c53cba69ae437799048d11a01d"
+        },
+        {
+          "name": "pip-galeshot.png",
+          "size": 15266,
+          "sha256": "64e93345aba23c9dab547d5626a86c280d402c3fcfe77af91018b4e25505beb0"
+        },
+        {
+          "name": "pip-mesmer-bud.png",
+          "size": 13426,
+          "sha256": "327df071f26a68c136dafceadcd0bd916a8425ebc86236b9efb2e91039e1c4da"
+        },
+        {
+          "name": "pip-mesmer.png",
+          "size": 23763,
+          "sha256": "0c1ebc9b6fcd2218b7a10aaa7ca6a6990a170b9ba71b8d9eac2f5d519c894244"
+        },
+        {
+          "name": "pip-scourge-bud.png",
+          "size": 9520,
+          "sha256": "9b1efbd63004a0639528f10b0d3ad4340972b0291d42fb8b062acebaeccb0f7b"
+        },
+        {
+          "name": "pip-scourge.png",
+          "size": 20782,
+          "sha256": "4e60b4e0dd059e826cdc426b92de19283609fd269be8bce49b9de54b0ccf44f1"
+        },
+        {
+          "name": "pip-troubadour-bud.png",
+          "size": 11683,
+          "sha256": "7dc1e51101cfdef12d8498f68be566b4675566f7b563b3c2c9ca64a6f54d03bd"
+        },
+        {
+          "name": "pip-troubadour.png",
+          "size": 19155,
+          "sha256": "28460a1be47ef546b901c80fa65c71cdcb1d35f31fcb609853b047d22c8f19ff"
+        },
+        {
+          "name": "pip-virtuoso-bud.png",
+          "size": 8891,
+          "sha256": "236a462fd438c63ace2498f7ef6631f5bf3aca54e3a81681f33a2272dd624e8f"
+        },
+        {
+          "name": "pip-virtuoso.png",
+          "size": 16538,
+          "sha256": "1afa4d3bdfb28e556dc43a9068057442a2299b35206aa5ab732898c9451628e6"
+        },
+        {
+          "name": "poppy-bar-bg.png",
+          "size": 16629,
+          "sha256": "d0ad005a4db127242bc005c3b0cc39415bf41120b6e64ebe3d03b2342989260e"
+        },
+        {
+          "name": "poppy-bar-fill.png",
+          "size": 37232,
+          "sha256": "3432ffafd8f19f4f742a9fb1e0db942bd39bd29ad6a0672ebe66db911324f80f"
+        },
+        {
+          "name": "poppy2-bar-bg.png",
+          "size": 18067,
+          "sha256": "4c552e602680b7104b8ef980ef071c7cf3b8cca767b6dbbe6548d659aa65d809"
+        },
+        {
+          "name": "poppy2-bar-fill.png",
+          "size": 37044,
+          "sha256": "8dac7f357ae1bf25b91d7ff8ad8a67289ee64aa8da014122d6044bf31afacfcf"
+        },
+        {
+          "name": "portrait-wreath.png",
+          "size": 30471,
+          "sha256": "2d40d8f69e3f8e2d3d0080e3d8bee718ebeea8376692b99de4b6c68635f88640"
+        },
+        {
+          "name": "rally-banner.png",
+          "size": 1724566,
+          "sha256": "a8218e595dd92d7c0eaddff852f8402bdb2521e665955cf9aebc6392a85d5149"
+        },
+        {
+          "name": "ring-centre.png",
+          "size": 74528,
+          "sha256": "9ac8c970d8068c6570d8bd1013acbfa7d89781e53c2afa2bd963ce96d08ffb08"
+        },
+        {
+          "name": "round-mask.png",
+          "size": 631,
+          "sha256": "9caab80e2c10d8e06f193f2b00f52e8a6dbfff22b9c710a22cb117456d9659cb"
+        },
+        {
+          "name": "skins.json",
+          "size": 25879,
+          "sha256": "5c22b0881da19b90a39d7696a3042be39a0e1bb5b98c6036a275c2b730512684"
+        },
+        {
+          "name": "slot-frame.png",
+          "size": 17387,
+          "sha256": "6c9e3a0b4d87018cb43055db0cfa7e805c968bd725dc52d479b3b3f66fa30ce3"
+        },
+        {
+          "name": "stamina-cells.png",
+          "size": 126658,
+          "sha256": "2ebbee32b6d4f5335f5f9827725c07cf10fa8756a845b7bcb5265cd655396427"
+        },
+        {
+          "name": "strip-bg.png",
+          "size": 9333,
+          "sha256": "5c56358102427d18e0d36e4b50b3850b93cfb089d2636413fcf752fb71a7915c"
+        },
+        {
+          "name": "target-empty.png",
+          "size": 35077,
+          "sha256": "538f41424b3ac6d325c093764aa3950a467e49b5865a274e34229fd5bc864504"
+        },
+        {
+          "name": "target-full-tint.png",
+          "size": 57815,
+          "sha256": "e508eaa8df16af9ce06c3313f64174e65732479e3000ce874e13ddec6594f2de"
+        },
+        {
+          "name": "theme.json",
+          "size": 1174,
+          "sha256": "93a1718c47d7637b1679f74fb2515dda078d48b3b3fa0802b650243a8a7da4a7"
+        },
+        {
+          "name": "vine-bar-bg.png",
+          "size": 130573,
+          "sha256": "cc35c66e0fa218071af5caebb732d4cd36998d159c9dbcd9fecb2deb2051a6bd"
+        },
+        {
+          "name": "vine-bar-fill-astral.png",
+          "size": 170638,
+          "sha256": "08c61e06c000deba6afdf674085d268a72e02fa8ba590b3afca8080861eaa43c"
+        },
+        {
+          "name": "vine-bar-fill-gold.png",
+          "size": 170392,
+          "sha256": "144fa3a7dea675215a34d2a3fab805649863b9dd3b1cc3fa087c7982ea159c57"
+        },
+        {
+          "name": "vine-bar-fill-heat.png",
+          "size": 170191,
+          "sha256": "61a5da02d836782128fb1f7be22d8e533f1dd6a2a3f3902174e86785a599fdcd"
+        },
+        {
+          "name": "vine-bar-fill-lav.png",
+          "size": 168243,
+          "sha256": "7b6185b10571322afc91fa69a95be412a1f8406d5e3642a40a42672488e2f5d1"
+        },
+        {
+          "name": "vine-bar-fill-mists.png",
+          "size": 170483,
+          "sha256": "451381f08ddac4dc021eb8d60fdb75532350eb8a315fb4d45d5f0e50e8a9ccc6"
+        },
+        {
+          "name": "vine-bar-fill.png",
+          "size": 169324,
+          "sha256": "3254f913b59c5944abe04c82347bd6a649c9f3ea867ec0025174f7bedf6fccf4"
+        },
+        {
+          "name": "vine-divider.png",
+          "size": 836,
+          "sha256": "e772b5ac8d0c2a0a125d93eadfe610787e5103dfdbcd53341a295488e82aecd7"
+        }
+      ],
+      "screenshots": [
+        {
+          "name": "1.jpg",
+          "size": 65217,
+          "sha256": "1397901ccc63043aab7211913e1254dccc7c5ceefab6e0056be50e706443a6cd"
+        },
+        {
+          "name": "2.jpg",
+          "size": 100759,
+          "sha256": "0a85995ddc411fa06125bed5a62c7f07169e8bb81ed2589c113036bb551dbeb6"
+        }
+      ],
+      "screen": [
+        3440,
+        1440
+      ]
+    },
+    {
+      "slug": "springtime-2560x1440",
+      "name": "Springtime",
+      "author": "PieOrCake.7635",
+      "description": "Vivid watercolour cottage garden: a slim garland round the screen, hotbar slots set in flowers along it, vitals as flowers that lose a petal every 5%, a wreathed minimap and floral class resources.",
+      "version": 2,
+      "requires": "1.2.2.6",
+      "preview": "",
+      "kind": "bundle",
+      "size": 7479768,
+      "updated": "2026-12-20",
+      "zip": {
+        "tag": "springtime-2560x1440-v2",
+        "size": 7489252,
+        "sha256": "126e0562d0073d3022c2bd4a69d7c4995f7c1085dae15710e2733c520a3d9f2a"
+      },
+      "files": [
+        {
+          "name": "arrow-drain-unlit.png",
+          "size": 2508,
+          "sha256": "bdf25f3523a86c983180c0c60003ba1813aeb8c71b94d28e5996e5003b4c8555"
+        },
+        {
+          "name": "arrow-drain.png",
+          "size": 2674,
+          "sha256": "abb7fe0bec2501829b974a7d9296ee0cab25d6a79a0cf5ed9a63ba76507d2efe"
+        },
+        {
+          "name": "arrow-gain-unlit.png",
+          "size": 1976,
+          "sha256": "96ab6af26df464be907550662856fe1db169393ae5a5a74d7a26956f4a91e202"
+        },
+        {
+          "name": "arrow-gain.png",
+          "size": 2057,
+          "sha256": "32e6263772e7d36434fae45dd17f62323640074c5499e7a1646d41a9d190a03c"
+        },
+        {
+          "name": "attune-air.png",
+          "size": 32455,
+          "sha256": "409543888f8d4814de3762b764489f3d3a1c38cf5a7e9a4ca455fb58a71c2eca"
+        },
+        {
+          "name": "attune-earth.png",
+          "size": 32017,
+          "sha256": "48556160f4f7dc2988eef87e6c293f1e2ef24be8166d605e7ebf763f9bca8109"
+        },
+        {
+          "name": "attune-fire.png",
+          "size": 28903,
+          "sha256": "4e9e7e13fee183e1a1fe9ea4922e510f221ebd4b52c5365bda5076ce83e7e289"
+        },
+        {
+          "name": "attune-water.png",
+          "size": 31110,
+          "sha256": "40522c442e5eff8277cc3bde37b0ce730f6b90db933a0a51140f9164bbc45803"
+        },
+        {
+          "name": "badge.png",
+          "size": 33130,
+          "sha256": "469fca978c0bc832d76a5f28aefd65ee224b3caa89bdc7eb38d12048bd3a96c5"
+        },
+        {
+          "name": "barrier-cells.png",
+          "size": 66495,
+          "sha256": "d964ce5235a89517fa80eab1f3856f02b9ab67f0108b5daecd4e7e4c15b761e8"
+        },
+        {
+          "name": "blossom.png",
+          "size": 26135,
+          "sha256": "8d2a67fc211a25044225fe78054cbc6d3a4efa2628216bd48aab822574b759ef"
+        },
+        {
+          "name": "bud.png",
+          "size": 22162,
+          "sha256": "5fd54fe52c90723f8e023caf3ecf4158bacdc9de60afe434b292716146319913"
+        },
+        {
+          "name": "bundle.json",
+          "size": 330,
+          "sha256": "5a0635d87c202e66d0a4c5c37c7f43f9676d71bbead806b4b17c5c84eef98d9f"
+        },
+        {
+          "name": "butterfly.png",
+          "size": 118182,
+          "sha256": "a549aa70e111359ec90db487f46da2243120f21acc175eb061d0ab972bdd6987"
+        },
+        {
+          "name": "cast-empty.png",
+          "size": 18138,
+          "sha256": "b235018edcbaebe3ddb4c900a0c2dd3c4cbaf95c50e9ada6720a6f7e1d9b2dcd"
+        },
+        {
+          "name": "cast-full.png",
+          "size": 20441,
+          "sha256": "c6252e2f88e8265f3b055b77ed09983b809192bfdb3b4cee248929afef8ab9e8"
+        },
+        {
+          "name": "clock-cap.png",
+          "size": 10339,
+          "sha256": "be2217ef0b566d83b3b6361d4f0d6a71d4f365d1f1e8c9cc9f72556de03c2364"
+        },
+        {
+          "name": "clock-face.png",
+          "size": 260844,
+          "sha256": "9d648eb535373a87857bbb33e2d2b5ad02e7bde4c7c65ba2ea42740a7b785119"
+        },
+        {
+          "name": "clock-hour.png",
+          "size": 10683,
+          "sha256": "49137190174d909a9ff6aa20e5e8d7cfb0d85532e5cf92d8b4875e3f224a4d12"
+        },
+        {
+          "name": "clock-minute.png",
+          "size": 8917,
+          "sha256": "20ece3d0c4cf7d4ae9b5229464bc4e861d6de528cf7682160aa14e6f76363eb4"
+        },
+        {
+          "name": "defeated-message.png",
+          "size": 907593,
+          "sha256": "bee2c967dd15c613a2fb79da2b2482bd61e4d0fb50d9374383798d80298d74ff"
+        },
+        {
+          "name": "defiance-empty.png",
+          "size": 32382,
+          "sha256": "464098545a4ece1ff914b55dff6a1c58d1b9d7c296c695f9aab35db0c9c02173"
+        },
+        {
+          "name": "defiance-full.png",
+          "size": 34966,
+          "sha256": "529731335552d1aef4172488e570754d28d36c0dfc2a16e6d20cf3aebe7b38c5"
+        },
+        {
+          "name": "endurance-cells.png",
+          "size": 126667,
+          "sha256": "80a6ad4e2bd2d4b98272f081be8b9076e7af95a91e01a2b5e5f235681bf59513"
+        },
+        {
+          "name": "garland.png",
+          "size": 666045,
+          "sha256": "ded8e54c260d4ac7396755afc8d4185d0325075c88b00844bebf2df9efce5dc6"
+        },
+        {
+          "name": "guide-divider.png",
+          "size": 15903,
+          "sha256": "bf873ae5b4d5b1dd693c1c909d0b070ed22b3399aeffb988686a3fa70b461ab6"
+        },
+        {
+          "name": "health-cells.png",
+          "size": 212665,
+          "sha256": "0f4a45c7e2bfc4378622dae818c21ff35de934e3b80627ca0984b565873bf68e"
+        },
+        {
+          "name": "hotbar-flowers.png",
+          "size": 349532,
+          "sha256": "43d624568fd89ca33ef64e5e55ad0050bd2bae13a893219d29d81718d7e09bca"
+        },
+        {
+          "name": "hydrangea-bar-bg.png",
+          "size": 38626,
+          "sha256": "b037626ed1a81aac9dbde48232eb302a584f9b0a1ce637ed78cb0ee8cf4a8cc5"
+        },
+        {
+          "name": "hydrangea-bar-fill.png",
+          "size": 41905,
+          "sha256": "ff1ca0f0f3d754d8a35b9b566126b458a73b50e620b9bb0b8c9b93e0f05f7041"
+        },
+        {
+          "name": "layout.json",
+          "size": 36637,
+          "sha256": "4c83ebcde926c04b654798bf47617345f7cb2a12bbf4559466f6c714ae9717f6"
+        },
+        {
+          "name": "menubar-hover.png",
+          "size": 8701,
+          "sha256": "a881eb7e63df28e3494187c91c759da790205748d55e5c5396f690937c5e7991"
+        },
+        {
+          "name": "menubar-icons.png",
+          "size": 57238,
+          "sha256": "096dac3f6bde32be06836f877b669f9acfe0464b810b6737de5f885c2aa6317f"
+        },
+        {
+          "name": "messenger-icon.png",
+          "size": 28800,
+          "sha256": "20cd93bcae32fb447e00ef97c0026332d3be1ffbed7d60e3fc621bbd356b50e8"
+        },
+        {
+          "name": "minimap-wreath.png",
+          "size": 125809,
+          "sha256": "6ba145da96d6367f560a163ff88111bfead78df7fed9ca2296e77a72eb6943d5"
+        },
+        {
+          "name": "panel-bg-plain.png",
+          "size": 69483,
+          "sha256": "cedef00c76cd57664e28a2b247c7e0f7da69c04372a2e5c19bee2299cc1524c1"
+        },
+        {
+          "name": "panel-bg.png",
+          "size": 122427,
+          "sha256": "aab42ab692ba37fc9bf3d9aaaf5370b7b5b1583133c623e1a88a272e8f99d785"
+        },
+        {
+          "name": "panel-frame-slim.png",
+          "size": 12202,
+          "sha256": "e459b9c980be4ba297164871fd661f18556288951e7a9d906553e62f976738ab"
+        },
+        {
+          "name": "panel-frame.png",
+          "size": 27718,
+          "sha256": "e29480d71448442c3b04bca213fa2731d63c95a5a33ab29ee626c8003d309344"
+        },
+        {
+          "name": "panel-mask-plain.png",
+          "size": 1776,
+          "sha256": "f4229f34fdcc366282a8b45a961dab74ea2bd18991fef7476009b38f99928b06"
+        },
+        {
+          "name": "panel-mask.png",
+          "size": 1982,
+          "sha256": "8e59e231233e85c3a5623d8db7b3949cfdc6bc6b0be2c873b9b1d15511b34276"
+        },
+        {
+          "name": "pet-cells.png",
+          "size": 107715,
+          "sha256": "69402084cfafc1cfef63765a413ce77b7dc9bc7507de535fc4ca2cfd01ab0962"
+        },
+        {
+          "name": "petal-lav.png",
+          "size": 8710,
+          "sha256": "ce2e1af018ecf9e0454aad369c6121100089a24554f19c87686331485582e0e7"
+        },
+        {
+          "name": "petal-spent.png",
+          "size": 6780,
+          "sha256": "717a56f351d1328eaeb20dbe252ec0f32b1a02294224e83d94e6a8a724d47372"
+        },
+        {
+          "name": "petal.png",
+          "size": 8823,
+          "sha256": "f92e24cf1c3050c57cc7b0894770908947357ced4f0c891a5d2f6afc0764471d"
+        },
+        {
+          "name": "pip-bladesworn-bud.png",
+          "size": 22072,
+          "sha256": "0cbf98bda48d7f3a40d8cbd8c46d482832e49ba7aeee6058066507d19bbb9783"
+        },
+        {
+          "name": "pip-bladesworn.png",
+          "size": 25253,
+          "sha256": "5f2e4e3788b0da21d5b0ec6214fb20bda7c0fc0dea24039c3d3590b5dc1b1df5"
+        },
+        {
+          "name": "pip-conduit-bud.png",
+          "size": 13872,
+          "sha256": "7b5e97e6d55e2b4e97ad9b159cdb29ce8ef3b9258d3fd5bd59187f709a19b4dd"
+        },
+        {
+          "name": "pip-conduit.png",
+          "size": 28391,
+          "sha256": "b17d3c9c0f03c96bd6fddcbfbcf334e63ed77351b3c3e4c5ed25c58687817b77"
+        },
+        {
+          "name": "pip-evoker-bell.png",
+          "size": 18925,
+          "sha256": "af831d2a934cb8a6d1841b44dab8827372f3bad81abdf1fe43a978b59502baeb"
+        },
+        {
+          "name": "pip-evoker-bud.png",
+          "size": 13919,
+          "sha256": "3870891a2ceea5af2bcf5782c0813ef06a504d1e8dda3e8ceb4bdf909623e213"
+        },
+        {
+          "name": "pip-evoker.png",
+          "size": 21336,
+          "sha256": "25f3b427649e71d5931ff263ce70568362605e96278bc6647e171aba23544d51"
+        },
+        {
+          "name": "pip-firebrand-bud.png",
+          "size": 15683,
+          "sha256": "e6e797e003213d8896cca9fbc978ee9c2ddecb519896ccafdf20aa4a32944bc3"
+        },
+        {
+          "name": "pip-firebrand.png",
+          "size": 29826,
+          "sha256": "41e4aa62ea963161c0b482d7b7eaa0a95fec2fbca57b3390d5fbe973240d3d3e"
+        },
+        {
+          "name": "pip-galeshot-bud.png",
+          "size": 7715,
+          "sha256": "6fc2806806ff43a1aa5726c1b8359f7ab4a301c53cba69ae437799048d11a01d"
+        },
+        {
+          "name": "pip-galeshot.png",
+          "size": 15266,
+          "sha256": "64e93345aba23c9dab547d5626a86c280d402c3fcfe77af91018b4e25505beb0"
+        },
+        {
+          "name": "pip-mesmer-bud.png",
+          "size": 13426,
+          "sha256": "327df071f26a68c136dafceadcd0bd916a8425ebc86236b9efb2e91039e1c4da"
+        },
+        {
+          "name": "pip-mesmer.png",
+          "size": 23763,
+          "sha256": "0c1ebc9b6fcd2218b7a10aaa7ca6a6990a170b9ba71b8d9eac2f5d519c894244"
+        },
+        {
+          "name": "pip-scourge-bud.png",
+          "size": 9520,
+          "sha256": "9b1efbd63004a0639528f10b0d3ad4340972b0291d42fb8b062acebaeccb0f7b"
+        },
+        {
+          "name": "pip-scourge.png",
+          "size": 20782,
+          "sha256": "4e60b4e0dd059e826cdc426b92de19283609fd269be8bce49b9de54b0ccf44f1"
+        },
+        {
+          "name": "pip-troubadour-bud.png",
+          "size": 11683,
+          "sha256": "7dc1e51101cfdef12d8498f68be566b4675566f7b563b3c2c9ca64a6f54d03bd"
+        },
+        {
+          "name": "pip-troubadour.png",
+          "size": 19155,
+          "sha256": "28460a1be47ef546b901c80fa65c71cdcb1d35f31fcb609853b047d22c8f19ff"
+        },
+        {
+          "name": "pip-virtuoso-bud.png",
+          "size": 8891,
+          "sha256": "236a462fd438c63ace2498f7ef6631f5bf3aca54e3a81681f33a2272dd624e8f"
+        },
+        {
+          "name": "pip-virtuoso.png",
+          "size": 16538,
+          "sha256": "1afa4d3bdfb28e556dc43a9068057442a2299b35206aa5ab732898c9451628e6"
+        },
+        {
+          "name": "poppy-bar-bg.png",
+          "size": 16629,
+          "sha256": "d0ad005a4db127242bc005c3b0cc39415bf41120b6e64ebe3d03b2342989260e"
+        },
+        {
+          "name": "poppy-bar-fill.png",
+          "size": 37232,
+          "sha256": "3432ffafd8f19f4f742a9fb1e0db942bd39bd29ad6a0672ebe66db911324f80f"
+        },
+        {
+          "name": "poppy2-bar-bg.png",
+          "size": 18067,
+          "sha256": "4c552e602680b7104b8ef980ef071c7cf3b8cca767b6dbbe6548d659aa65d809"
+        },
+        {
+          "name": "poppy2-bar-fill.png",
+          "size": 37044,
+          "sha256": "8dac7f357ae1bf25b91d7ff8ad8a67289ee64aa8da014122d6044bf31afacfcf"
+        },
+        {
+          "name": "portrait-wreath.png",
+          "size": 30471,
+          "sha256": "2d40d8f69e3f8e2d3d0080e3d8bee718ebeea8376692b99de4b6c68635f88640"
+        },
+        {
+          "name": "rally-banner.png",
+          "size": 1724566,
+          "sha256": "a8218e595dd92d7c0eaddff852f8402bdb2521e665955cf9aebc6392a85d5149"
+        },
+        {
+          "name": "ring-centre.png",
+          "size": 74528,
+          "sha256": "9ac8c970d8068c6570d8bd1013acbfa7d89781e53c2afa2bd963ce96d08ffb08"
+        },
+        {
+          "name": "round-mask.png",
+          "size": 631,
+          "sha256": "9caab80e2c10d8e06f193f2b00f52e8a6dbfff22b9c710a22cb117456d9659cb"
+        },
+        {
+          "name": "skins.json",
+          "size": 25879,
+          "sha256": "5c22b0881da19b90a39d7696a3042be39a0e1bb5b98c6036a275c2b730512684"
+        },
+        {
+          "name": "slot-frame.png",
+          "size": 17387,
+          "sha256": "6c9e3a0b4d87018cb43055db0cfa7e805c968bd725dc52d479b3b3f66fa30ce3"
+        },
+        {
+          "name": "stamina-cells.png",
+          "size": 126658,
+          "sha256": "2ebbee32b6d4f5335f5f9827725c07cf10fa8756a845b7bcb5265cd655396427"
+        },
+        {
+          "name": "strip-bg.png",
+          "size": 9333,
+          "sha256": "5c56358102427d18e0d36e4b50b3850b93cfb089d2636413fcf752fb71a7915c"
+        },
+        {
+          "name": "target-empty.png",
+          "size": 35077,
+          "sha256": "538f41424b3ac6d325c093764aa3950a467e49b5865a274e34229fd5bc864504"
+        },
+        {
+          "name": "target-full-tint.png",
+          "size": 57815,
+          "sha256": "e508eaa8df16af9ce06c3313f64174e65732479e3000ce874e13ddec6594f2de"
+        },
+        {
+          "name": "theme.json",
+          "size": 1174,
+          "sha256": "93a1718c47d7637b1679f74fb2515dda078d48b3b3fa0802b650243a8a7da4a7"
+        },
+        {
+          "name": "vine-bar-bg.png",
+          "size": 130573,
+          "sha256": "cc35c66e0fa218071af5caebb732d4cd36998d159c9dbcd9fecb2deb2051a6bd"
+        },
+        {
+          "name": "vine-bar-fill-astral.png",
+          "size": 170638,
+          "sha256": "08c61e06c000deba6afdf674085d268a72e02fa8ba590b3afca8080861eaa43c"
+        },
+        {
+          "name": "vine-bar-fill-gold.png",
+          "size": 170392,
+          "sha256": "144fa3a7dea675215a34d2a3fab805649863b9dd3b1cc3fa087c7982ea159c57"
+        },
+        {
+          "name": "vine-bar-fill-heat.png",
+          "size": 170191,
+          "sha256": "61a5da02d836782128fb1f7be22d8e533f1dd6a2a3f3902174e86785a599fdcd"
+        },
+        {
+          "name": "vine-bar-fill-lav.png",
+          "size": 168243,
+          "sha256": "7b6185b10571322afc91fa69a95be412a1f8406d5e3642a40a42672488e2f5d1"
+        },
+        {
+          "name": "vine-bar-fill-mists.png",
+          "size": 170483,
+          "sha256": "451381f08ddac4dc021eb8d60fdb75532350eb8a315fb4d45d5f0e50e8a9ccc6"
+        },
+        {
+          "name": "vine-bar-fill.png",
+          "size": 169324,
+          "sha256": "3254f913b59c5944abe04c82347bd6a649c9f3ea867ec0025174f7bedf6fccf4"
+        },
+        {
+          "name": "vine-divider.png",
+          "size": 836,
+          "sha256": "e772b5ac8d0c2a0a125d93eadfe610787e5103dfdbcd53341a295488e82aecd7"
+        }
+      ],
+      "screenshots": [
+        {
+          "name": "1.jpg",
+          "size": 65217,
+          "sha256": "1397901ccc63043aab7211913e1254dccc7c5ceefab6e0056be50e706443a6cd"
+        },
+        {
+          "name": "2.jpg",
+          "size": 100759,
+          "sha256": "0a85995ddc411fa06125bed5a62c7f07169e8bb81ed2589c113036bb551dbeb6"
+        }
+      ],
+      "screen": [
+        2560,
+        1440
+      ],
+      "group": "springtime"
+    },
+    {
+      "slug": "wintersday",
+      "name": "Wintersday",
+      "author": "PieOrCake.7635",
+      "description": "Hooray! Hooray! It's Wintersday!",
+      "version": 1,
+      "requires": "1.2.2.6",
+      "preview": "",
+      "kind": "bundle",
+      "size": 7181660,
+      "updated": "2026-12-20",
+      "zip": {
+        "tag": "wintersday-v1",
+        "size": 7193352,
+        "sha256": "9e212f17a01d08b4cadead432eb6ae71cd452dc1aed8fb118bef0a21cd249b35"
+      },
+      "files": [
+        {
+          "name": "arrow-drain-off.png",
+          "size": 2744,
+          "sha256": "d6a7437b8986864d5646ac59f0cea9122639f0cfd3b14f7086138ceed1a1ebfd"
+        },
+        {
+          "name": "arrow-drain.png",
+          "size": 2843,
+          "sha256": "8f7aae84c3394e33b601249e6d166a010cfd93e2db75f1cd4788e56cab6ec264"
+        },
+        {
+          "name": "arrow-gain-off.png",
+          "size": 2747,
+          "sha256": "d5f609ae007d235a50d87467d3da8cb29f5a72c8abe5a140663eeea99b257af8"
+        },
+        {
+          "name": "arrow-gain.png",
+          "size": 3012,
+          "sha256": "de0c2401a8bf86703f417931e397fa0b5ab256c787221e2ad41c2eda42d18d20"
+        },
+        {
+          "name": "attune-air.png",
+          "size": 11217,
+          "sha256": "3c7ecbca8d383d7daac846c6e10bb05f12111e462dc3e4083933ce648da78428"
+        },
+        {
+          "name": "attune-earth.png",
+          "size": 10655,
+          "sha256": "7fbd3048af6bd1e8f547d5fc898b18e505691d59b6be20058f7dd895dae5367f"
+        },
+        {
+          "name": "attune-fire.png",
+          "size": 10334,
+          "sha256": "17074914ebed98763100514b6c4989ef9371ec880ed7dbdb3101de1f9411436c"
+        },
+        {
+          "name": "attune-water.png",
+          "size": 10644,
+          "sha256": "11c9524fe18c20c0b201f169211f1cb0a8adef994bb68c1d73f1a5fc24c835bb"
+        },
+        {
+          "name": "badge.png",
+          "size": 20987,
+          "sha256": "97f026f3226ca61f8ae487f64e871e2eddd6a1ddec0a2dc172da2384834f8315"
+        },
+        {
+          "name": "bundle.json",
+          "size": 165,
+          "sha256": "cab0dd00e9638e3291b0b82f3e115b8506fcacf93bc0508205741a64e0bc4947"
+        },
+        {
+          "name": "cactus.png",
+          "size": 47170,
+          "sha256": "b95a993889e157ca088f88f0cac5d7321993ed28172026328e0b9f363ce9da1d"
+        },
+        {
+          "name": "chat-frame.png",
+          "size": 25397,
+          "sha256": "1784103c675b821a309f2340509c069f035e86265460fbe249c7761ce667eeea"
+        },
+        {
+          "name": "chat-snow.png",
+          "size": 391234,
+          "sha256": "89f4a222b194d340acb38e266c4c8ee315ac86600ea1ffb1f6214b23cb78cf88"
+        },
+        {
+          "name": "clock-cap.png",
+          "size": 7619,
+          "sha256": "43d8d1aaa054beb3ca4ae563b3541ef9f43c184d82a263489117442c5e3eaecc"
+        },
+        {
+          "name": "clock-face.png",
+          "size": 162374,
+          "sha256": "e8c9ec34289baa70a3a9b6bb5122815af3d7c6297526d98b77c1ef4475d3c64b"
+        },
+        {
+          "name": "clock-hour.png",
+          "size": 18236,
+          "sha256": "799d7056c1b1be302a4524e94b4aa03ff83520c8836f3057d0f96457dcf6d9ae"
+        },
+        {
+          "name": "clock-minute.png",
+          "size": 20627,
+          "sha256": "e1d315a0444ce94a6313bcc56f68f3f38ec8109d096a8ab7e6069d3ba4e317bd"
+        },
+        {
+          "name": "defeated-message.png",
+          "size": 1183572,
+          "sha256": "790bab53c3c34f1a0c53af97cd3f6b7465dee4eef3ca2d7f51a75ceb43433125"
+        },
+        {
+          "name": "defiance-empty.png",
+          "size": 13169,
+          "sha256": "a5cdd72234f3e22470f780eb4d317c089dda899adf33d3b6ff385c57173ddcdb"
+        },
+        {
+          "name": "defiance.png",
+          "size": 15493,
+          "sha256": "a81d0e75c41a28c3415aae2c8f1745b9ce98f2d964cba1884e3b7bdb4bb35030"
+        },
+        {
+          "name": "divider.png",
+          "size": 3150,
+          "sha256": "87efa74950df90b9ff2af7cd5dd2c9c8f13b02383ccdc7aa3bc43c25e5a41d01"
+        },
+        {
+          "name": "frost.png",
+          "size": 39356,
+          "sha256": "3a4dad7d0b71637503997ae52fee3016f82f9dfce28eb2017a0d25c5119a5f00"
+        },
+        {
+          "name": "gframe-3.png",
+          "size": 42574,
+          "sha256": "214423b1099781d3f851f7cf5f5e0a529aa30cf1361d1725ebba82a4232f15ef"
+        },
+        {
+          "name": "gframe-4.png",
+          "size": 40141,
+          "sha256": "80ed0b6b9d9b7ac3fb86e9e0db989cd8cd38bfdc31be5febfa12f181551810ea"
+        },
+        {
+          "name": "gframe-5.png",
+          "size": 41764,
+          "sha256": "3e12e98f68447f07d0cd9a52506c41825df773c83d7cafc2690ef0d26b6d71f8"
+        },
+        {
+          "name": "gframe-6.png",
+          "size": 39061,
+          "sha256": "72e0291edec6863e60c6c3db9f88101d5b79300c5d081dfa29e7f738cb603231"
+        },
+        {
+          "name": "gframe-8.png",
+          "size": 39837,
+          "sha256": "9567432a0d409371c79f2b58353f3c61bbb957cfed63e603870a7a70b4f2f3e3"
+        },
+        {
+          "name": "gframe-f.png",
+          "size": 36436,
+          "sha256": "9389ea64077a350aaf7ca2d4554d7984c3b535b4d7525aa9d4dff6bbe9d8f059"
+        },
+        {
+          "name": "gift-0.png",
+          "size": 69364,
+          "sha256": "a2f34dda45078f803df96f7b061056e001768c70861756c67985aeceefc08759"
+        },
+        {
+          "name": "gift-1.png",
+          "size": 59906,
+          "sha256": "84f5a7ac24d4104bbee9f56004a1d45f6b263f68141bcc4bcbb0010745170263"
+        },
+        {
+          "name": "gift-2.png",
+          "size": 58193,
+          "sha256": "c0fa955a8ac47301a37b277521d56a7d88bf96257fd4e51ba42185717f13a9ed"
+        },
+        {
+          "name": "gift-3.png",
+          "size": 71595,
+          "sha256": "7fb932425a99a573f3654b75002ec70ed57d05ae121ea78f35891902b66871fa"
+        },
+        {
+          "name": "gift-4.png",
+          "size": 69017,
+          "sha256": "b369b1dd38bbcbc56ff7926613fff791a47447225657b8a753bfc0a7f4a1a33d"
+        },
+        {
+          "name": "gift-5.png",
+          "size": 69147,
+          "sha256": "481b2b9813d464e1eabec1425363289a55a80815eb99b6b69471943b64f49d86"
+        },
+        {
+          "name": "gift-6.png",
+          "size": 65622,
+          "sha256": "a568e4e99720fa58e347baacc1f2706d50522db0c795b1435f4bfbb3df39974c"
+        },
+        {
+          "name": "gift-7.png",
+          "size": 67660,
+          "sha256": "be677b9288e5507bc7cdd1ae9b8ef7d085cdfecdeef5fa93a4b6588b534eb427"
+        },
+        {
+          "name": "gift-8.png",
+          "size": 62429,
+          "sha256": "e072e071dd26ce77dde0a434de342e282efcad5285786583a32aa9ba47a41357"
+        },
+        {
+          "name": "gift-9.png",
+          "size": 56383,
+          "sha256": "651b1e0922b56ba20f015c9ae485b153d51a2a681cd3b558fe993cc476a17569"
+        },
+        {
+          "name": "guide.png",
+          "size": 8216,
+          "sha256": "a277925a278a374705f95eddc4ed5748e718cb7d0d6360add62f709c2a669bb2"
+        },
+        {
+          "name": "health-empty.png",
+          "size": 2005,
+          "sha256": "eb0159cb226e9fd8a9610c8a6853bf740d0583fd3e11c08549f7afb3452a5b22"
+        },
+        {
+          "name": "health.png",
+          "size": 10068,
+          "sha256": "7e8a8b72e8990f2ce0bf3f9d871dfe688772865d7cc7b6491e0da5c9c153dc60"
+        },
+        {
+          "name": "lanterns-2-empty.png",
+          "size": 33735,
+          "sha256": "abf5da55e9ffd3f6e3b5e7619dc6e019d12e8aa47e88f75e0e0d0b1d2d4cfa6e"
+        },
+        {
+          "name": "lanterns-2.png",
+          "size": 41946,
+          "sha256": "8decc834f8cb89840a30032c7073eb60bd2c503faf0a55ad44f253fe90ef49b9"
+        },
+        {
+          "name": "lanterns-3-empty.png",
+          "size": 48739,
+          "sha256": "421ac0aef082d1a7172fcdbea59d1b551446b9d8a8f9940fbcbacc4f7ec75ca3"
+        },
+        {
+          "name": "lanterns-3.png",
+          "size": 60934,
+          "sha256": "8d0fffb74f1818113c373d23862fbab5d4a9a82d166bb2232185ad15d0cc7a50"
+        },
+        {
+          "name": "layout.json",
+          "size": 68505,
+          "sha256": "d541aead2dca3d42e99b639ad1c0ad51061cc85df08e54c015417e45ddb180c3"
+        },
+        {
+          "name": "map-gift.png",
+          "size": 227292,
+          "sha256": "f3a978a0f765e9910e28c38cd4512cbcd07aaacdfcb886f7c27df996e6f7249b"
+        },
+        {
+          "name": "marker-candle-off.png",
+          "size": 8437,
+          "sha256": "e558efc94a1584274711057aa715f8a30952f711aeff2c8fee1bfd6db6494c7d"
+        },
+        {
+          "name": "marker-candle.png",
+          "size": 15449,
+          "sha256": "affc9fc0855e53caeaf3b758460ae2d9bc108d9f2564b03b4101c5c38d6e9f2a"
+        },
+        {
+          "name": "marker-cracker-off.png",
+          "size": 16984,
+          "sha256": "8f35a1d1ffad3ee3123a8ba529f0aef7b7f56f9dc232bbc31421b8b589e2426e"
+        },
+        {
+          "name": "marker-cracker.png",
+          "size": 18131,
+          "sha256": "998290afa3be5ae345268519709cd637c712611ebeeca009fdb6b4b03cde9d0b"
+        },
+        {
+          "name": "marker-star-off.png",
+          "size": 16035,
+          "sha256": "1fe1c85c0559f9ad01ea17287aafb6e6fc411cc83becfc8bac282f20d59ca43b"
+        },
+        {
+          "name": "marker-star.png",
+          "size": 17329,
+          "sha256": "bebabae2dc0175c1a476afdf58107095ccf309fdf1a452dd431e4fec048239e7"
+        },
+        {
+          "name": "menubar-hover.png",
+          "size": 6580,
+          "sha256": "cd0cef65a6f748e7622d9f11c02db2aaa571e7abf07268d96f173f7803642bf2"
+        },
+        {
+          "name": "menubar-icons.png",
+          "size": 58521,
+          "sha256": "66998db3e0171837da150d9a09f8fbb7ccdc08fe22beb96b1661313e73685569"
+        },
+        {
+          "name": "messenger-icon.png",
+          "size": 15253,
+          "sha256": "e2a45b57739b6e473b47c8168ba03be38e48a4aeb9683af067bc6ecee1a91ece"
+        },
+        {
+          "name": "panel-bg.png",
+          "size": 19243,
+          "sha256": "fa1652b5101c5bc21db999e20df1a7015af7afbe781d84dba3324044c335ff55"
+        },
+        {
+          "name": "panel-frame.png",
+          "size": 22020,
+          "sha256": "55b32e4a3d30a5a0aac2dd82be8574ac57ac210ff1526ccab4e1100f315280de"
+        },
+        {
+          "name": "panel-mask.png",
+          "size": 2414,
+          "sha256": "d639fdee6f334c814f9b2da1540e678ac5a80c420c5256f9eb8a06fefb6a3ba7"
+        },
+        {
+          "name": "pet-heart-empty.png",
+          "size": 39921,
+          "sha256": "19131206648585d9e3d398442c7428b7b64b48feb03977af1ea536ca640a3996"
+        },
+        {
+          "name": "pet-heart.png",
+          "size": 41860,
+          "sha256": "cb6bf186610f8c2312183f56b01fb8bb9c79bb6000641a0920b4ff566da8d87e"
+        },
+        {
+          "name": "pet-map.png",
+          "size": 872,
+          "sha256": "a4d7a9f1ba63997cb14cff5560675fd6f55cf73da0e0f9e346a10e47eedb7cd5"
+        },
+        {
+          "name": "pip-bulb-off.png",
+          "size": 7935,
+          "sha256": "48dd9e7361cc49621a400dc07f5ef13403a272459642ab4314fe08b4bc835c8f"
+        },
+        {
+          "name": "pip-bulbs.png",
+          "size": 68866,
+          "sha256": "a65920f4e10db5918a39c300fad73ea8971a44a56aa487176be44ac46243b5b5"
+        },
+        {
+          "name": "pip-evoker-off.png",
+          "size": 9760,
+          "sha256": "ba4d3f1d84853a805dfd2a0031fb6765d1d2f7bdb3bf05d1c458c1732f07ac4c"
+        },
+        {
+          "name": "pip-evoker.png",
+          "size": 13017,
+          "sha256": "9cc81b789c0ddc1f45b4c1a5f617f561197f762cd74333cf7b234c1d7b169769"
+        },
+        {
+          "name": "pip-firebrand-off.png",
+          "size": 11971,
+          "sha256": "c9ec030bca90d29b82ee49d913bab42a1018f4044e5055fa7afe72faf3d50d11"
+        },
+        {
+          "name": "pip-firebrand.png",
+          "size": 15567,
+          "sha256": "2a8164ac6f7f66b04897ce94e402f51d736a78fa60c3fbde5d7676c7e12b2fb0"
+        },
+        {
+          "name": "pip-galeshot-off.png",
+          "size": 7927,
+          "sha256": "6ca913563e73d8bc80a4f271f107af54be027e94629962e249b8c748ea9b7dd3"
+        },
+        {
+          "name": "pip-galeshot.png",
+          "size": 10449,
+          "sha256": "1daa4a63c0af5e7fe5d9414c2550b684c976f2fdf74fc64dac8e8373b40268d1"
+        },
+        {
+          "name": "pip-mesmer-off.png",
+          "size": 12970,
+          "sha256": "4b538f44fb061db6f1c1eeb80de1065fc5b7f41cffddc4d69beee668a7f6a711"
+        },
+        {
+          "name": "pip-mesmer.png",
+          "size": 16667,
+          "sha256": "34fe3e309552f21b134773a71e08424178a22f1b2afdbf5f08e8ce54f3792e96"
+        },
+        {
+          "name": "pip-mint-green.png",
+          "size": 13479,
+          "sha256": "dee4538095bbb24990e36aa0cd003290b107b3818b0c0031d74f3635561d8274"
+        },
+        {
+          "name": "pip-mint-off.png",
+          "size": 9556,
+          "sha256": "737979db57a38d4e7ca64b087763ca7e951f5e3645339c69e5d8563eabfd2d81"
+        },
+        {
+          "name": "pip-mint.png",
+          "size": 13237,
+          "sha256": "52d0ccca4c7933082e8638155e2ab7c2f8e3f503d1080a85d5b6e7b857c9193f"
+        },
+        {
+          "name": "pip-troubadour-off.png",
+          "size": 9754,
+          "sha256": "b808af8eafb90bf8b0437a413983fbdd668828c81a8aa2d6fdd27e535481ef0f"
+        },
+        {
+          "name": "pip-troubadour.png",
+          "size": 12681,
+          "sha256": "d5e60b0e7b285e3d8071d17a1da76fb170503723aa1befa856dc552e461307ff"
+        },
+        {
+          "name": "pip-virtuoso-off.png",
+          "size": 5504,
+          "sha256": "3812467d4e53ca7b9936dacf42c3b75ba8d34c5a62404dd1d59d96ad07e0105c"
+        },
+        {
+          "name": "pip-virtuoso.png",
+          "size": 7493,
+          "sha256": "77211e5b0ef351f6a898a7bc67d681ef8b189e240b839bddc10bbb78b311a934"
+        },
+        {
+          "name": "pipe-empty.png",
+          "size": 1098,
+          "sha256": "ef8b8d844d9516b43ee45fd92890d1aad0e8b5962c4ccf26a1ceebce41564b9b"
+        },
+        {
+          "name": "pipe-end.png",
+          "size": 1099,
+          "sha256": "1435b1faa647290323e00107a9ead2bb33fe77d268e9f5b5c6707919d3e5752e"
+        },
+        {
+          "name": "pipe-sta.png",
+          "size": 1089,
+          "sha256": "d4c17ef89fddadea14f0413d32e7743bd9d5149de279b610455bf1712b5771a5"
+        },
+        {
+          "name": "rally-banner.png",
+          "size": 1236948,
+          "sha256": "a60afafc088abac92113a4a5994f45f80f9dfe046fa2ced924b18ae2b5287221"
+        },
+        {
+          "name": "ring-in.png",
+          "size": 20582,
+          "sha256": "8123a76fc4b71d99a5f39e02929fd376555bc0a542e695c9f0f8269881dde8fe"
+        },
+        {
+          "name": "ring.png",
+          "size": 25340,
+          "sha256": "98ce8994fc77fe6031cca56f45eb3d397c1943b487f71a2b819dd762dfd263c7"
+        },
+        {
+          "name": "round-mask.png",
+          "size": 2182,
+          "sha256": "9ee0563b00a05d96870290d4eca124102392e1cda9b02b3113a926e6ccb72ce5"
+        },
+        {
+          "name": "skins.json",
+          "size": 31056,
+          "sha256": "56d31b5c476e3b5039b5afb63e5b1a44d25d0a2fd069209b9e80bbea7f879ed1"
+        },
+        {
+          "name": "slim-bg.png",
+          "size": 1198,
+          "sha256": "6845354aa4135af8011a7cccd89c0a0e05e61e68a619876e7742973ead052757"
+        },
+        {
+          "name": "slim-frame.png",
+          "size": 6047,
+          "sha256": "120774a43e9335d636709ee28eecf87d0958456d8b239d31f43c09ac28facc2c"
+        },
+        {
+          "name": "slim-mask.png",
+          "size": 958,
+          "sha256": "2543de1dace1e677721c1bd11a96d03acfd5e182d21d65a0d23291eed4816432"
+        },
+        {
+          "name": "sparkle.png",
+          "size": 1840,
+          "sha256": "897d18a3dd9c8b86649ebca37a3a76a0137ca1876b04db30de4cb0aac5891449"
+        },
+        {
+          "name": "steam.png",
+          "size": 366953,
+          "sha256": "e398c39c4a48a2ff499a5884dbe7870c1358441897599b14b4b99baf4cd0999f"
+        },
+        {
+          "name": "strip-bg.png",
+          "size": 1659,
+          "sha256": "55d75164000d87d2280492562b1b5d914db85a63dfa58317b51e5bb2161bcd7c"
+        },
+        {
+          "name": "target-lights-empty.png",
+          "size": 193770,
+          "sha256": "041446d9d55f69cb5d44793d948dd9a1785453c836cc8c75927cea5f79bb3916"
+        },
+        {
+          "name": "target-lights.png",
+          "size": 197638,
+          "sha256": "1522e01cd1affeb40c60663c9c8d5ecee98827bdb0009877e919f238a27d85ef"
+        },
+        {
+          "name": "target-panel.png",
+          "size": 35744,
+          "sha256": "d93869146193a8e8dbb70bf890dce5a5071a91fdb8c2a9910dd7485e5dfbc732"
+        },
+        {
+          "name": "theme.json",
+          "size": 1174,
+          "sha256": "73c78361a3c7bbb2f436623984b69b89ba5382c99faa362cf32d9991d2a89d55"
+        },
+        {
+          "name": "tick.png",
+          "size": 1489,
+          "sha256": "e05752b585e8b2d40a347f0e588267be4856bdd664abf1ae992e3ac2b01e52ce"
+        },
+        {
+          "name": "tinsel-blue.png",
+          "size": 113343,
+          "sha256": "716b88bcd3d898a84b01e95f981e3084f019b765fa6b83bbb984e033fa143ae2"
+        },
+        {
+          "name": "tinsel-gold-empty.png",
+          "size": 97738,
+          "sha256": "a57d481bc2be1f44bd8118e73f0fec60ba5919ff24eae657f8f557206f9f54ba"
+        },
+        {
+          "name": "tinsel-gold.png",
+          "size": 110660,
+          "sha256": "c198787f6bcf53ec78e6c56ec9399703394c9a8d39d449151f4ac839861c8828"
+        },
+        {
+          "name": "tinsel-green.png",
+          "size": 112264,
+          "sha256": "4f3a3a17a9592c42627c8a01d76badfd5fd1e41de9806e683bfd165373a21ec3"
+        },
+        {
+          "name": "tinsel-mists.png",
+          "size": 111889,
+          "sha256": "7933f6712945953ef0bf74ea3cdc42605acbb84a0b4dd861be0c30ef6219323e"
+        },
+        {
+          "name": "tinsel-red.png",
+          "size": 109009,
+          "sha256": "19948888352a49be2e3ea9160393f540f4c2468370668c961c854237e2f439f3"
+        },
+        {
+          "name": "tinsel-violet.png",
+          "size": 113516,
+          "sha256": "a998d0c592e5f491e19e02aa64d24713ddc9b0f0cc6dec3891c90c977aa866d0"
+        },
+        {
+          "name": "train-back.png",
+          "size": 84888,
+          "sha256": "9dd9989b2b2e984c88474a99d7e957ad0fb8f9668c6d7cd07ef5230682b81424"
+        },
+        {
+          "name": "train.png",
+          "size": 132837,
+          "sha256": "757b018559aa2450f48e989eba009c0867dc23dcfd7963971892178dc5111c95"
+        },
+        {
+          "name": "waver.png",
+          "size": 63136,
+          "sha256": "9b4c9ba02ae4569fa330d0734b7d1cb52b2922bf54f72113599b96e864afe30c"
+        },
+        {
+          "name": "wheel-big.png",
+          "size": 30171,
+          "sha256": "000e0e9e757f5d6d5261860af615e002f8d637e9f59da54edb0836b42de86f2e"
+        },
+        {
+          "name": "wheel-small.png",
+          "size": 13551,
+          "sha256": "66bb597231ee0a963b756430f776cd2f0cd34481e2b96cf694a93cd358b16e93"
+        },
+        {
+          "name": "xp-empty.png",
+          "size": 9155,
+          "sha256": "467f1a03fad566c7db7a29a540ba11358041ddcec3eb170c9e54d0e217d55ac3"
+        },
+        {
+          "name": "xp.png",
+          "size": 12443,
+          "sha256": "6992f3e1905269c42e1a90c4e35b0f4a814ed463003716d9bc791a3da7c77bd6"
+        }
+      ],
+      "screenshots": [
+        {
+          "name": "1.jpg",
+          "size": 60786,
+          "sha256": "a5ee98f116b1112499d18db180514beee38a865fe9fbfbe3a26e2cff941546be"
+        },
+        {
+          "name": "2.jpg",
+          "size": 67848,
+          "sha256": "aaed8b77be8a4d88e0815e8e03ff9b24c6f90e0b3451c4c2051ccf3718a7ce20"
+        }
+      ],
+      "screen": [
+        3440,
+        1440
+      ]
+    },
+    {
+      "slug": "wintersday-2560x1440",
+      "name": "Wintersday",
+      "author": "PieOrCake.7635",
+      "description": "Hooray! Hooray! It's Wintersday!",
+      "version": 2,
+      "requires": "1.2.2.6",
+      "preview": "",
+      "kind": "bundle",
+      "size": 7168753,
+      "updated": "2026-12-20",
+      "zip": {
+        "tag": "wintersday-2560x1440-v2",
+        "size": 7180445,
+        "sha256": "9d6d8bf525a5217a2b230d8b856d0aae5192d8db8e34bf259710e624f2f7a727"
+      },
+      "files": [
+        {
+          "name": "arrow-drain-off.png",
+          "size": 2744,
+          "sha256": "d6a7437b8986864d5646ac59f0cea9122639f0cfd3b14f7086138ceed1a1ebfd"
+        },
+        {
+          "name": "arrow-drain.png",
+          "size": 2843,
+          "sha256": "8f7aae84c3394e33b601249e6d166a010cfd93e2db75f1cd4788e56cab6ec264"
+        },
+        {
+          "name": "arrow-gain-off.png",
+          "size": 2747,
+          "sha256": "d5f609ae007d235a50d87467d3da8cb29f5a72c8abe5a140663eeea99b257af8"
+        },
+        {
+          "name": "arrow-gain.png",
+          "size": 3012,
+          "sha256": "de0c2401a8bf86703f417931e397fa0b5ab256c787221e2ad41c2eda42d18d20"
+        },
+        {
+          "name": "attune-air.png",
+          "size": 11217,
+          "sha256": "3c7ecbca8d383d7daac846c6e10bb05f12111e462dc3e4083933ce648da78428"
+        },
+        {
+          "name": "attune-earth.png",
+          "size": 10655,
+          "sha256": "7fbd3048af6bd1e8f547d5fc898b18e505691d59b6be20058f7dd895dae5367f"
+        },
+        {
+          "name": "attune-fire.png",
+          "size": 10334,
+          "sha256": "17074914ebed98763100514b6c4989ef9371ec880ed7dbdb3101de1f9411436c"
+        },
+        {
+          "name": "attune-water.png",
+          "size": 10644,
+          "sha256": "11c9524fe18c20c0b201f169211f1cb0a8adef994bb68c1d73f1a5fc24c835bb"
+        },
+        {
+          "name": "badge.png",
+          "size": 20987,
+          "sha256": "97f026f3226ca61f8ae487f64e871e2eddd6a1ddec0a2dc172da2384834f8315"
+        },
+        {
+          "name": "bundle.json",
+          "size": 165,
+          "sha256": "d592cc9bcfa4e372d3690efe585df0d54cdfa249b50fd13e808d0e3df6eec2e4"
+        },
+        {
+          "name": "cactus.png",
+          "size": 47170,
+          "sha256": "b95a993889e157ca088f88f0cac5d7321993ed28172026328e0b9f363ce9da1d"
+        },
+        {
+          "name": "chat-frame.png",
+          "size": 25397,
+          "sha256": "1784103c675b821a309f2340509c069f035e86265460fbe249c7761ce667eeea"
+        },
+        {
+          "name": "chat-snow.png",
+          "size": 391234,
+          "sha256": "89f4a222b194d340acb38e266c4c8ee315ac86600ea1ffb1f6214b23cb78cf88"
+        },
+        {
+          "name": "clock-cap.png",
+          "size": 7619,
+          "sha256": "43d8d1aaa054beb3ca4ae563b3541ef9f43c184d82a263489117442c5e3eaecc"
+        },
+        {
+          "name": "clock-face.png",
+          "size": 162374,
+          "sha256": "e8c9ec34289baa70a3a9b6bb5122815af3d7c6297526d98b77c1ef4475d3c64b"
+        },
+        {
+          "name": "clock-hour.png",
+          "size": 18236,
+          "sha256": "799d7056c1b1be302a4524e94b4aa03ff83520c8836f3057d0f96457dcf6d9ae"
+        },
+        {
+          "name": "clock-minute.png",
+          "size": 20627,
+          "sha256": "e1d315a0444ce94a6313bcc56f68f3f38ec8109d096a8ab7e6069d3ba4e317bd"
+        },
+        {
+          "name": "defeated-message.png",
+          "size": 1183572,
+          "sha256": "790bab53c3c34f1a0c53af97cd3f6b7465dee4eef3ca2d7f51a75ceb43433125"
+        },
+        {
+          "name": "defiance-empty.png",
+          "size": 13169,
+          "sha256": "a5cdd72234f3e22470f780eb4d317c089dda899adf33d3b6ff385c57173ddcdb"
+        },
+        {
+          "name": "defiance.png",
+          "size": 15493,
+          "sha256": "a81d0e75c41a28c3415aae2c8f1745b9ce98f2d964cba1884e3b7bdb4bb35030"
+        },
+        {
+          "name": "divider.png",
+          "size": 3150,
+          "sha256": "87efa74950df90b9ff2af7cd5dd2c9c8f13b02383ccdc7aa3bc43c25e5a41d01"
+        },
+        {
+          "name": "frost.png",
+          "size": 39356,
+          "sha256": "3a4dad7d0b71637503997ae52fee3016f82f9dfce28eb2017a0d25c5119a5f00"
+        },
+        {
+          "name": "gframe-3.png",
+          "size": 42574,
+          "sha256": "214423b1099781d3f851f7cf5f5e0a529aa30cf1361d1725ebba82a4232f15ef"
+        },
+        {
+          "name": "gframe-4.png",
+          "size": 40141,
+          "sha256": "80ed0b6b9d9b7ac3fb86e9e0db989cd8cd38bfdc31be5febfa12f181551810ea"
+        },
+        {
+          "name": "gframe-5.png",
+          "size": 41764,
+          "sha256": "3e12e98f68447f07d0cd9a52506c41825df773c83d7cafc2690ef0d26b6d71f8"
+        },
+        {
+          "name": "gframe-6.png",
+          "size": 39061,
+          "sha256": "72e0291edec6863e60c6c3db9f88101d5b79300c5d081dfa29e7f738cb603231"
+        },
+        {
+          "name": "gframe-8.png",
+          "size": 39837,
+          "sha256": "9567432a0d409371c79f2b58353f3c61bbb957cfed63e603870a7a70b4f2f3e3"
+        },
+        {
+          "name": "gframe-f.png",
+          "size": 36436,
+          "sha256": "9389ea64077a350aaf7ca2d4554d7984c3b535b4d7525aa9d4dff6bbe9d8f059"
+        },
+        {
+          "name": "gift-0.png",
+          "size": 69364,
+          "sha256": "a2f34dda45078f803df96f7b061056e001768c70861756c67985aeceefc08759"
+        },
+        {
+          "name": "gift-1.png",
+          "size": 59906,
+          "sha256": "84f5a7ac24d4104bbee9f56004a1d45f6b263f68141bcc4bcbb0010745170263"
+        },
+        {
+          "name": "gift-2.png",
+          "size": 58193,
+          "sha256": "c0fa955a8ac47301a37b277521d56a7d88bf96257fd4e51ba42185717f13a9ed"
+        },
+        {
+          "name": "gift-3.png",
+          "size": 71595,
+          "sha256": "7fb932425a99a573f3654b75002ec70ed57d05ae121ea78f35891902b66871fa"
+        },
+        {
+          "name": "gift-4.png",
+          "size": 69017,
+          "sha256": "b369b1dd38bbcbc56ff7926613fff791a47447225657b8a753bfc0a7f4a1a33d"
+        },
+        {
+          "name": "gift-5.png",
+          "size": 69147,
+          "sha256": "481b2b9813d464e1eabec1425363289a55a80815eb99b6b69471943b64f49d86"
+        },
+        {
+          "name": "gift-6.png",
+          "size": 65622,
+          "sha256": "a568e4e99720fa58e347baacc1f2706d50522db0c795b1435f4bfbb3df39974c"
+        },
+        {
+          "name": "gift-7.png",
+          "size": 67660,
+          "sha256": "be677b9288e5507bc7cdd1ae9b8ef7d085cdfecdeef5fa93a4b6588b534eb427"
+        },
+        {
+          "name": "gift-8.png",
+          "size": 62429,
+          "sha256": "e072e071dd26ce77dde0a434de342e282efcad5285786583a32aa9ba47a41357"
+        },
+        {
+          "name": "gift-9.png",
+          "size": 56383,
+          "sha256": "651b1e0922b56ba20f015c9ae485b153d51a2a681cd3b558fe993cc476a17569"
+        },
+        {
+          "name": "guide.png",
+          "size": 8216,
+          "sha256": "a277925a278a374705f95eddc4ed5748e718cb7d0d6360add62f709c2a669bb2"
+        },
+        {
+          "name": "health-empty.png",
+          "size": 2005,
+          "sha256": "eb0159cb226e9fd8a9610c8a6853bf740d0583fd3e11c08549f7afb3452a5b22"
+        },
+        {
+          "name": "health.png",
+          "size": 10068,
+          "sha256": "7e8a8b72e8990f2ce0bf3f9d871dfe688772865d7cc7b6491e0da5c9c153dc60"
+        },
+        {
+          "name": "lanterns-2-empty.png",
+          "size": 33735,
+          "sha256": "abf5da55e9ffd3f6e3b5e7619dc6e019d12e8aa47e88f75e0e0d0b1d2d4cfa6e"
+        },
+        {
+          "name": "lanterns-2.png",
+          "size": 41946,
+          "sha256": "8decc834f8cb89840a30032c7073eb60bd2c503faf0a55ad44f253fe90ef49b9"
+        },
+        {
+          "name": "lanterns-3-empty.png",
+          "size": 48739,
+          "sha256": "421ac0aef082d1a7172fcdbea59d1b551446b9d8a8f9940fbcbacc4f7ec75ca3"
+        },
+        {
+          "name": "lanterns-3.png",
+          "size": 60934,
+          "sha256": "8d0fffb74f1818113c373d23862fbab5d4a9a82d166bb2232185ad15d0cc7a50"
+        },
+        {
+          "name": "layout.json",
+          "size": 55598,
+          "sha256": "12a004a97d401167532ffe29c7365b33696db9fa3178ff9a6a19de55763309c6"
+        },
+        {
+          "name": "map-gift.png",
+          "size": 227292,
+          "sha256": "f3a978a0f765e9910e28c38cd4512cbcd07aaacdfcb886f7c27df996e6f7249b"
+        },
+        {
+          "name": "marker-candle-off.png",
+          "size": 8437,
+          "sha256": "e558efc94a1584274711057aa715f8a30952f711aeff2c8fee1bfd6db6494c7d"
+        },
+        {
+          "name": "marker-candle.png",
+          "size": 15449,
+          "sha256": "affc9fc0855e53caeaf3b758460ae2d9bc108d9f2564b03b4101c5c38d6e9f2a"
+        },
+        {
+          "name": "marker-cracker-off.png",
+          "size": 16984,
+          "sha256": "8f35a1d1ffad3ee3123a8ba529f0aef7b7f56f9dc232bbc31421b8b589e2426e"
+        },
+        {
+          "name": "marker-cracker.png",
+          "size": 18131,
+          "sha256": "998290afa3be5ae345268519709cd637c712611ebeeca009fdb6b4b03cde9d0b"
+        },
+        {
+          "name": "marker-star-off.png",
+          "size": 16035,
+          "sha256": "1fe1c85c0559f9ad01ea17287aafb6e6fc411cc83becfc8bac282f20d59ca43b"
+        },
+        {
+          "name": "marker-star.png",
+          "size": 17329,
+          "sha256": "bebabae2dc0175c1a476afdf58107095ccf309fdf1a452dd431e4fec048239e7"
+        },
+        {
+          "name": "menubar-hover.png",
+          "size": 6580,
+          "sha256": "cd0cef65a6f748e7622d9f11c02db2aaa571e7abf07268d96f173f7803642bf2"
+        },
+        {
+          "name": "menubar-icons.png",
+          "size": 58521,
+          "sha256": "66998db3e0171837da150d9a09f8fbb7ccdc08fe22beb96b1661313e73685569"
+        },
+        {
+          "name": "messenger-icon.png",
+          "size": 15253,
+          "sha256": "e2a45b57739b6e473b47c8168ba03be38e48a4aeb9683af067bc6ecee1a91ece"
+        },
+        {
+          "name": "panel-bg.png",
+          "size": 19243,
+          "sha256": "fa1652b5101c5bc21db999e20df1a7015af7afbe781d84dba3324044c335ff55"
+        },
+        {
+          "name": "panel-frame.png",
+          "size": 22020,
+          "sha256": "55b32e4a3d30a5a0aac2dd82be8574ac57ac210ff1526ccab4e1100f315280de"
+        },
+        {
+          "name": "panel-mask.png",
+          "size": 2414,
+          "sha256": "d639fdee6f334c814f9b2da1540e678ac5a80c420c5256f9eb8a06fefb6a3ba7"
+        },
+        {
+          "name": "pet-heart-empty.png",
+          "size": 39921,
+          "sha256": "19131206648585d9e3d398442c7428b7b64b48feb03977af1ea536ca640a3996"
+        },
+        {
+          "name": "pet-heart.png",
+          "size": 41860,
+          "sha256": "cb6bf186610f8c2312183f56b01fb8bb9c79bb6000641a0920b4ff566da8d87e"
+        },
+        {
+          "name": "pet-map.png",
+          "size": 872,
+          "sha256": "a4d7a9f1ba63997cb14cff5560675fd6f55cf73da0e0f9e346a10e47eedb7cd5"
+        },
+        {
+          "name": "pip-bulb-off.png",
+          "size": 7935,
+          "sha256": "48dd9e7361cc49621a400dc07f5ef13403a272459642ab4314fe08b4bc835c8f"
+        },
+        {
+          "name": "pip-bulbs.png",
+          "size": 68866,
+          "sha256": "a65920f4e10db5918a39c300fad73ea8971a44a56aa487176be44ac46243b5b5"
+        },
+        {
+          "name": "pip-evoker-off.png",
+          "size": 9760,
+          "sha256": "ba4d3f1d84853a805dfd2a0031fb6765d1d2f7bdb3bf05d1c458c1732f07ac4c"
+        },
+        {
+          "name": "pip-evoker.png",
+          "size": 13017,
+          "sha256": "9cc81b789c0ddc1f45b4c1a5f617f561197f762cd74333cf7b234c1d7b169769"
+        },
+        {
+          "name": "pip-firebrand-off.png",
+          "size": 11971,
+          "sha256": "c9ec030bca90d29b82ee49d913bab42a1018f4044e5055fa7afe72faf3d50d11"
+        },
+        {
+          "name": "pip-firebrand.png",
+          "size": 15567,
+          "sha256": "2a8164ac6f7f66b04897ce94e402f51d736a78fa60c3fbde5d7676c7e12b2fb0"
+        },
+        {
+          "name": "pip-galeshot-off.png",
+          "size": 7927,
+          "sha256": "6ca913563e73d8bc80a4f271f107af54be027e94629962e249b8c748ea9b7dd3"
+        },
+        {
+          "name": "pip-galeshot.png",
+          "size": 10449,
+          "sha256": "1daa4a63c0af5e7fe5d9414c2550b684c976f2fdf74fc64dac8e8373b40268d1"
+        },
+        {
+          "name": "pip-mesmer-off.png",
+          "size": 12970,
+          "sha256": "4b538f44fb061db6f1c1eeb80de1065fc5b7f41cffddc4d69beee668a7f6a711"
+        },
+        {
+          "name": "pip-mesmer.png",
+          "size": 16667,
+          "sha256": "34fe3e309552f21b134773a71e08424178a22f1b2afdbf5f08e8ce54f3792e96"
+        },
+        {
+          "name": "pip-mint-green.png",
+          "size": 13479,
+          "sha256": "dee4538095bbb24990e36aa0cd003290b107b3818b0c0031d74f3635561d8274"
+        },
+        {
+          "name": "pip-mint-off.png",
+          "size": 9556,
+          "sha256": "737979db57a38d4e7ca64b087763ca7e951f5e3645339c69e5d8563eabfd2d81"
+        },
+        {
+          "name": "pip-mint.png",
+          "size": 13237,
+          "sha256": "52d0ccca4c7933082e8638155e2ab7c2f8e3f503d1080a85d5b6e7b857c9193f"
+        },
+        {
+          "name": "pip-troubadour-off.png",
+          "size": 9754,
+          "sha256": "b808af8eafb90bf8b0437a413983fbdd668828c81a8aa2d6fdd27e535481ef0f"
+        },
+        {
+          "name": "pip-troubadour.png",
+          "size": 12681,
+          "sha256": "d5e60b0e7b285e3d8071d17a1da76fb170503723aa1befa856dc552e461307ff"
+        },
+        {
+          "name": "pip-virtuoso-off.png",
+          "size": 5504,
+          "sha256": "3812467d4e53ca7b9936dacf42c3b75ba8d34c5a62404dd1d59d96ad07e0105c"
+        },
+        {
+          "name": "pip-virtuoso.png",
+          "size": 7493,
+          "sha256": "77211e5b0ef351f6a898a7bc67d681ef8b189e240b839bddc10bbb78b311a934"
+        },
+        {
+          "name": "pipe-empty.png",
+          "size": 1098,
+          "sha256": "ef8b8d844d9516b43ee45fd92890d1aad0e8b5962c4ccf26a1ceebce41564b9b"
+        },
+        {
+          "name": "pipe-end.png",
+          "size": 1099,
+          "sha256": "1435b1faa647290323e00107a9ead2bb33fe77d268e9f5b5c6707919d3e5752e"
+        },
+        {
+          "name": "pipe-sta.png",
+          "size": 1089,
+          "sha256": "d4c17ef89fddadea14f0413d32e7743bd9d5149de279b610455bf1712b5771a5"
+        },
+        {
+          "name": "rally-banner.png",
+          "size": 1236948,
+          "sha256": "a60afafc088abac92113a4a5994f45f80f9dfe046fa2ced924b18ae2b5287221"
+        },
+        {
+          "name": "ring-in.png",
+          "size": 20582,
+          "sha256": "8123a76fc4b71d99a5f39e02929fd376555bc0a542e695c9f0f8269881dde8fe"
+        },
+        {
+          "name": "ring.png",
+          "size": 25340,
+          "sha256": "98ce8994fc77fe6031cca56f45eb3d397c1943b487f71a2b819dd762dfd263c7"
+        },
+        {
+          "name": "round-mask.png",
+          "size": 2182,
+          "sha256": "9ee0563b00a05d96870290d4eca124102392e1cda9b02b3113a926e6ccb72ce5"
+        },
+        {
+          "name": "skins.json",
+          "size": 31056,
+          "sha256": "56d31b5c476e3b5039b5afb63e5b1a44d25d0a2fd069209b9e80bbea7f879ed1"
+        },
+        {
+          "name": "slim-bg.png",
+          "size": 1198,
+          "sha256": "6845354aa4135af8011a7cccd89c0a0e05e61e68a619876e7742973ead052757"
+        },
+        {
+          "name": "slim-frame.png",
+          "size": 6047,
+          "sha256": "120774a43e9335d636709ee28eecf87d0958456d8b239d31f43c09ac28facc2c"
+        },
+        {
+          "name": "slim-mask.png",
+          "size": 958,
+          "sha256": "2543de1dace1e677721c1bd11a96d03acfd5e182d21d65a0d23291eed4816432"
+        },
+        {
+          "name": "sparkle.png",
+          "size": 1840,
+          "sha256": "897d18a3dd9c8b86649ebca37a3a76a0137ca1876b04db30de4cb0aac5891449"
+        },
+        {
+          "name": "steam.png",
+          "size": 366953,
+          "sha256": "e398c39c4a48a2ff499a5884dbe7870c1358441897599b14b4b99baf4cd0999f"
+        },
+        {
+          "name": "strip-bg.png",
+          "size": 1659,
+          "sha256": "55d75164000d87d2280492562b1b5d914db85a63dfa58317b51e5bb2161bcd7c"
+        },
+        {
+          "name": "target-lights-empty.png",
+          "size": 193770,
+          "sha256": "041446d9d55f69cb5d44793d948dd9a1785453c836cc8c75927cea5f79bb3916"
+        },
+        {
+          "name": "target-lights.png",
+          "size": 197638,
+          "sha256": "1522e01cd1affeb40c60663c9c8d5ecee98827bdb0009877e919f238a27d85ef"
+        },
+        {
+          "name": "target-panel.png",
+          "size": 35744,
+          "sha256": "d93869146193a8e8dbb70bf890dce5a5071a91fdb8c2a9910dd7485e5dfbc732"
+        },
+        {
+          "name": "theme.json",
+          "size": 1174,
+          "sha256": "73c78361a3c7bbb2f436623984b69b89ba5382c99faa362cf32d9991d2a89d55"
+        },
+        {
+          "name": "tick.png",
+          "size": 1489,
+          "sha256": "e05752b585e8b2d40a347f0e588267be4856bdd664abf1ae992e3ac2b01e52ce"
+        },
+        {
+          "name": "tinsel-blue.png",
+          "size": 113343,
+          "sha256": "716b88bcd3d898a84b01e95f981e3084f019b765fa6b83bbb984e033fa143ae2"
+        },
+        {
+          "name": "tinsel-gold-empty.png",
+          "size": 97738,
+          "sha256": "a57d481bc2be1f44bd8118e73f0fec60ba5919ff24eae657f8f557206f9f54ba"
+        },
+        {
+          "name": "tinsel-gold.png",
+          "size": 110660,
+          "sha256": "c198787f6bcf53ec78e6c56ec9399703394c9a8d39d449151f4ac839861c8828"
+        },
+        {
+          "name": "tinsel-green.png",
+          "size": 112264,
+          "sha256": "4f3a3a17a9592c42627c8a01d76badfd5fd1e41de9806e683bfd165373a21ec3"
+        },
+        {
+          "name": "tinsel-mists.png",
+          "size": 111889,
+          "sha256": "7933f6712945953ef0bf74ea3cdc42605acbb84a0b4dd861be0c30ef6219323e"
+        },
+        {
+          "name": "tinsel-red.png",
+          "size": 109009,
+          "sha256": "19948888352a49be2e3ea9160393f540f4c2468370668c961c854237e2f439f3"
+        },
+        {
+          "name": "tinsel-violet.png",
+          "size": 113516,
+          "sha256": "a998d0c592e5f491e19e02aa64d24713ddc9b0f0cc6dec3891c90c977aa866d0"
+        },
+        {
+          "name": "train-back.png",
+          "size": 84888,
+          "sha256": "9dd9989b2b2e984c88474a99d7e957ad0fb8f9668c6d7cd07ef5230682b81424"
+        },
+        {
+          "name": "train.png",
+          "size": 132837,
+          "sha256": "757b018559aa2450f48e989eba009c0867dc23dcfd7963971892178dc5111c95"
+        },
+        {
+          "name": "waver.png",
+          "size": 63136,
+          "sha256": "9b4c9ba02ae4569fa330d0734b7d1cb52b2922bf54f72113599b96e864afe30c"
+        },
+        {
+          "name": "wheel-big.png",
+          "size": 30171,
+          "sha256": "000e0e9e757f5d6d5261860af615e002f8d637e9f59da54edb0836b42de86f2e"
+        },
+        {
+          "name": "wheel-small.png",
+          "size": 13551,
+          "sha256": "66bb597231ee0a963b756430f776cd2f0cd34481e2b96cf694a93cd358b16e93"
+        },
+        {
+          "name": "xp-empty.png",
+          "size": 9155,
+          "sha256": "467f1a03fad566c7db7a29a540ba11358041ddcec3eb170c9e54d0e217d55ac3"
+        },
+        {
+          "name": "xp.png",
+          "size": 12443,
+          "sha256": "6992f3e1905269c42e1a90c4e35b0f4a814ed463003716d9bc791a3da7c77bd6"
+        }
+      ],
+      "screenshots": [
+        {
+          "name": "1.jpg",
+          "size": 60786,
+          "sha256": "a5ee98f116b1112499d18db180514beee38a865fe9fbfbe3a26e2cff941546be"
+        },
+        {
+          "name": "2.jpg",
+          "size": 67848,
+          "sha256": "aaed8b77be8a4d88e0815e8e03ff9b24c6f90e0b3451c4c2051ccf3718a7ce20"
+        }
+      ],
+      "screen": [
+        2560,
+        1440
+      ],
+      "group": "wintersday"
     }
   ]
 }
