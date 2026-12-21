@@ -1,27 +1,55 @@
 {
-  "author": "Neon Grid",
-  "base": {
-    "accent": "#19F0FFFF",
-    "alerts": "#FF3B4FFF",
-    "background": "#0A0F1AFF",
-    "borders": "#19F0FF59",
-    "controls": "#121A2BFF",
-    "text": "#D8FAFFFF"
-  },
-  "name": "Neon Grid 21x9",
-  "overrides": {
-    "separator": "#19F0FF59"
-  },
   "pieUiTheme": 1,
+  "name": "Neon Grid",
+  "author": "PieOrCake.7635",
+  "base": {
+    "background": "#0A0F1AE6",
+    "controls": "#12203AF0",
+    "accent": "#19F0FFFF",
+    "text": "#D8FAFFFF",
+    "borders": "#19F0FF99",
+    "alerts": "#FF2FD0FF"
+  },
+  "overrides": {
+    "windowBg": "#0A0F1AE0",
+    "popupBg": "#0B1222F2",
+    "titleBg": "#101A30F0",
+    "titleBgActive": "#123A52FF",
+    "border": "#19F0FF80",
+    "separator": "#19F0FF40",
+    "modalDim": "#05080FB0",
+    "frameBg": "#0F1A2EF0",
+    "frameBgHovered": "#17304AF0",
+    "button": "#12233CF0",
+    "buttonHovered": "#1B4A66FF",
+    "buttonActive": "#9E1F8CFF",
+    "header": "#19F0FF3D",
+    "headerHovered": "#19F0FF24",
+    "tab": "#101C30F0",
+    "tabActive": "#1A4A66FF",
+    "scrollbarGrab": "#19F0FF66",
+    "sliderGrab": "#19F0FFFF",
+    "checkMark": "#F7FF4AFF",
+    "text": "#D8FAFFFF",
+    "textDisabled": "#6F8FA0FF",
+    "textSelected": "#FF2FD066",
+    "bubbleSelf": "#123248F0",
+    "bubbleOther": "#1C1838F0",
+    "senderSelf": "#19F0FFFF",
+    "senderOther": "#FF6FE0FF",
+    "timestamp": "#6F8FA0FF",
+    "unread": "#F7FF4AFF",
+    "chatBg": "#0A0F1AFF"
+  },
   "sizes": {
-    "bubble": 4.0,
-    "frame": 0.0,
-    "frameBorder": 0.0,
-    "grab": 0.0,
-    "popup": 2.0,
-    "scrollbar": 2.0,
-    "tab": 0.0,
-    "window": 2.0,
-    "windowBorder": 0.0
+    "window": 0,
+    "frame": 2,
+    "popup": 0,
+    "grab": 2,
+    "tab": 0,
+    "scrollbar": 2,
+    "bubble": 4,
+    "windowBorder": 1,
+    "frameBorder": 1
   }
 }

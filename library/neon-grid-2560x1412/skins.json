@@ -36,8 +36,8 @@
     "part": "hotbar.slot.frame",
     "slice": 8.0,
     "tint": [
-      0.09799999743700027,
-      0.9412000179290771,
+      0.098,
+      0.9412,
       1.0,
       1.0
     ]
@@ -63,7 +63,7 @@
   {
     "colour": "picture",
     "empties": "reveal",
-    "extend": 0.07199999690055847,
+    "extend": 0.072,
     "file": "neongrid_minimap_ring.png",
     "fit": "fit",
     "opacity": 1.0,
@@ -89,9 +89,9 @@
     "part": "rewards.chest.frame",
     "slice": 8.0,
     "tint": [
-      0.9685999751091003,
+      0.9686,
       1.0,
-      0.29019999504089355,
+      0.2902,
       1.0
     ]
   },
@@ -136,7 +136,7 @@
     "empties": "reveal",
     "file": "neongrid_scanline_tile.png",
     "fit": "repeat",
-    "opacity": 0.15000000596046448,
+    "opacity": 0.15,
     "part": "worldmap.map.overlay",
     "slice": 8.0
   },
@@ -177,8 +177,8 @@
     "part": "instance.button.frame",
     "slice": 8.0,
     "tint": [
-      0.09799999743700027,
-      0.9412000179290771,
+      0.098,
+      0.9412,
       1.0,
       1.0
     ]
@@ -206,10 +206,10 @@
     "file": "",
     "part": "effects.panel.colour",
     "tint": [
-      0.023499999195337296,
-      0.03530000150203705,
-      0.0706000030040741,
-      0.6000000238418579
+      0.0235,
+      0.0353,
+      0.0706,
+      0.6
     ]
   },
   {
@@ -226,10 +226,10 @@
     "file": "",
     "part": "interact.panel.colour",
     "tint": [
-      0.03139999881386757,
-      0.0471000000834465,
-      0.08630000054836273,
-      0.8500000238418579
+      0.0314,
+      0.0471,
+      0.0863,
+      0.85
     ]
   },
   {
@@ -253,7 +253,7 @@
   {
     "colour": "picture",
     "empties": "reveal",
-    "extend": 0.15000000596046448,
+    "extend": 0.15,
     "file": "neongrid_effects_frame.png",
     "fit": "border",
     "opacity": 1.0,
@@ -373,7 +373,7 @@
     "empties": "reveal",
     "file": "neongrid_health_tex_scan.png",
     "fit": "repeat",
-    "opacity": 0.30000001192092896,
+    "opacity": 0.3,
     "part": "party.row.overlay",
     "slice": 8.0
   },
@@ -418,7 +418,7 @@
     "empties": "reveal",
     "file": "neongrid_health_tex_scan.png",
     "fit": "repeat",
-    "opacity": 0.30000001192092896,
+    "opacity": 0.3,
     "part": "squad.row.overlay",
     "slice": 8.0
   },
@@ -436,9 +436,9 @@
     "file": "",
     "part": "chat.panel.colour",
     "tint": [
-      0.023499999195337296,
-      0.03530000150203705,
-      0.0706000030040741,
+      0.0235,
+      0.0353,
+      0.0706,
       1.0
     ]
   },
@@ -465,9 +465,9 @@
     "file": "",
     "part": "guide.panel.colour",
     "tint": [
-      0.03139999881386757,
-      0.0471000000834465,
-      0.08630000054836273,
+      0.0314,
+      0.0471,
+      0.0863,
       1.0
     ]
   },
@@ -494,9 +494,9 @@
     "file": "",
     "part": "defeated.panel.colour",
     "tint": [
-      0.03920000046491623,
-      0.058800000697374344,
-      0.10199999809265137,
+      0.0392,
+      0.0588,
+      0.102,
       1.0
     ]
   },
@@ -523,9 +523,9 @@
     "file": "",
     "part": "loot.panel.colour",
     "tint": [
-      0.03139999881386757,
-      0.0471000000834465,
-      0.08630000054836273,
+      0.0314,
+      0.0471,
+      0.0863,
       1.0
     ]
   },
@@ -552,9 +552,9 @@
     "file": "",
     "part": "groupfinder.panel.colour",
     "tint": [
-      0.03139999881386757,
-      0.0471000000834465,
-      0.08630000054836273,
+      0.0314,
+      0.0471,
+      0.0863,
       1.0
     ]
   },
@@ -581,9 +581,9 @@
     "file": "",
     "part": "mapclosing.panel.colour",
     "tint": [
-      0.03139999881386757,
-      0.0471000000834465,
-      0.08630000054836273,
+      0.0314,
+      0.0471,
+      0.0863,
       1.0
     ]
   },
@@ -610,9 +610,9 @@
     "file": "",
     "part": "notifications.panel.colour",
     "tint": [
-      0.03139999881386757,
-      0.0471000000834465,
-      0.08630000054836273,
+      0.0314,
+      0.0471,
+      0.0863,
       1.0
     ]
   },
@@ -639,9 +639,9 @@
     "file": "",
     "part": "mapmeta.panel.colour",
     "tint": [
-      0.03139999881386757,
-      0.0471000000834465,
-      0.08630000054836273,
+      0.0314,
+      0.0471,
+      0.0863,
       1.0
     ]
   },
@@ -668,9 +668,9 @@
     "file": "",
     "part": "menubar.panel.colour",
     "tint": [
-      0.03139999881386757,
-      0.0471000000834465,
-      0.08630000054836273,
+      0.0314,
+      0.0471,
+      0.0863,
       1.0
     ]
   },
@@ -697,9 +697,9 @@
     "file": "",
     "part": "consumables.panel.colour",
     "tint": [
-      0.03139999881386757,
-      0.0471000000834465,
-      0.08630000054836273,
+      0.0314,
+      0.0471,
+      0.0863,
       1.0
     ]
   },
@@ -834,10 +834,10 @@
     "file": "",
     "part": "conversation.panel.colour",
     "tint": [
-      0.023499999195337296,
-      0.03530000150203705,
-      0.0706000030040741,
-      0.9399999976158142
+      0.0235,
+      0.0353,
+      0.0706,
+      0.94
     ]
   },
   {
@@ -893,5 +893,651 @@
     "opacity": 1.0,
     "part": "conversation.portrait.frame",
     "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_bar_bg.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.bar.background",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_fill_default.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.bar.fill",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_bar_frame.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.bar.frame",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_fill_necro.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.bar.fill.for_8",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_fill_revenant.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.bar.fill.for_9",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_bar_bg3_warrior.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.bar.background.for_2",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_fill_warrior3.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.bar.fill.for_2",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_bar_bg2_warrior.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.bar.background.for_2_61",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_fill_warrior2.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.bar.fill.for_2_61",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_fill_heat.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.bar.fill.for_3_57",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_fill_astral.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.bar.fill.for_4_5",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_bar_bg3_catalyst.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.bar.background.for_6_67",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_fill_catalyst.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.bar.fill.for_6_67",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_bar_bg.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.second.background.for_5_71",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_fill_shadow.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.second.fill.for_5_71",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_bar_frame.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.second.frame.for_5_71",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_pip_page.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.pip.lit.for_1_62",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_pip_page_unlit.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.pip.unlit.for_1_62",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_pip_arrow.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.pip.lit.for_4_78",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_pip_arrow_unlit.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.pip.unlit.for_4_78",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_pip_initiative.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.pip.lit.for_5",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_pip_initiative_unlit.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.pip.unlit.for_5",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_pip_malice.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.second.pip.lit.for_5_58",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_pip_malice_unlit.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.second.pip.unlit.for_5_58",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_pip_illusion.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.pip.lit.for_7",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_pip_illusion_unlit.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.pip.unlit.for_7",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_pip_blade.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.pip.lit.for_7_66",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_pip_blade_unlit.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.pip.unlit.for_7_66",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_pip_note.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.pip.lit.for_7_73",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_pip_note_unlit.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.pip.unlit.for_7_73",
+    "slice": 8.0
+  },
+  {
+    "colour": "tint",
+    "empties": "reveal",
+    "file": "neongrid_res_pip_charge.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.pip.lit.for_6_80",
+    "slice": 8.0
+  },
+  {
+    "colour": "tint",
+    "empties": "reveal",
+    "file": "neongrid_res_pip_charge_unlit.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.pip.unlit.for_6_80",
+    "slice": 8.0
+  },
+  {
+    "colour": "tint",
+    "empties": "reveal",
+    "file": "neongrid_res_pip_empower.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.second.pip.lit.for_6_80",
+    "slice": 8.0
+  },
+  {
+    "colour": "tint",
+    "empties": "reveal",
+    "file": "neongrid_res_pip_empower_unlit.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.second.pip.unlit.for_6_80",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_mk_cartridge.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.marker.lit.for_2_68",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_mk_cartridge_unlit.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.marker.unlit.for_2_68",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_mk_shade.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.marker.lit.for_8_60",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_mk_shade_unlit.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.marker.unlit.for_8_60",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_mk_affinity.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.marker.lit.for_9_79",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_mk_affinity_unlit.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.marker.unlit.for_9_79",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_badge_paragon.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.badge.for_2_74",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_tall_bg.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.bar.background.for_9_79",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_tall_fill_revenant.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.bar.fill.for_9_79",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_tall_frame.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.bar.frame.for_9_79",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_tall_bg.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.bar.background.for_8_60",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_tall_fill_necro.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.bar.fill.for_8_60",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_tall_frame.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.bar.frame.for_8_60",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_tall_bg.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.bar.background.for_2_68",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_tall_fill_flow.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.bar.fill.for_2_68",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_tall_frame.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.bar.frame.for_2_68",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_tall_bg3_warrior.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.bar.background.for_2_74",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_tall_fill_warrior3.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.bar.fill.for_2_74",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_tall_frame.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.bar.frame.for_2_74",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_arrow_gain.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.arrow.gain.for_9",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_arrow_gain_unlit.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.arrow.gain.unlit.for_9",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_arrow_gain_tip.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.arrow.gain.tip.for_9",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_arrow_drain.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.arrow.drain.for_9",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_arrow_drain_unlit.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.arrow.drain.unlit.for_9",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_arrow_drain_tip.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "profres.arrow.drain.tip.for_9",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_gem_fire.png",
+    "fit": "fit",
+    "opacity": 1.0,
+    "part": "profres.attune.fire",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_gem_water.png",
+    "fit": "fit",
+    "opacity": 1.0,
+    "part": "profres.attune.water",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_gem_air.png",
+    "fit": "fit",
+    "opacity": 1.0,
+    "part": "profres.attune.air",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_gem_earth.png",
+    "fit": "fit",
+    "opacity": 1.0,
+    "part": "profres.attune.earth",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_msg_icon.png",
+    "fit": "fit",
+    "opacity": 1.0,
+    "part": "messenger.icon.picture",
+    "slice": 0.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_menu_icons.png",
+    "fit": "fit",
+    "opacity": 1.0,
+    "part": "menubar.icon.sheet",
+    "sheet": {
+      "cols": 11,
+      "rows": 1
+    },
+    "slice": 0.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "neongrid_res_menu_hover.png",
+    "fit": "fit",
+    "opacity": 1.0,
+    "part": "menubar.icon.hover",
+    "slice": 0.0
+  },
+  {
+    "colour": "picture",
+    "file": "neongrid_res_defeated_unplugged.png",
+    "fit": "fit",
+    "opacity": 1.0,
+    "part": "defeated.message",
+    "sheet": {
+      "cells": "play",
+      "cols": 2,
+      "fps": 12.0,
+      "rows": 8
+    },
+    "slice": 0.0
+  },
+  {
+    "colour": "picture",
+    "file": "neongrid_res_rally_backonline.png",
+    "fit": "fit",
+    "opacity": 1.0,
+    "part": "rally.picture",
+    "sheet": {
+      "cells": "play",
+      "cols": 4,
+      "fps": 10.0,
+      "rows": 6
+    },
+    "slice": 0.0
+  },
+  {
+    "colour": "picture",
+    "file": "neongrid_res_clock_digits.png",
+    "fit": "fit",
+    "opacity": 1.0,
+    "part": "clock.segment.digits",
+    "sheet": {
+      "cols": 4,
+      "rows": 3
+    },
+    "slice": 0.0
+  },
+  {
+    "colour": "picture",
+    "file": "neongrid_res_clock_plate.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "clock.segment.background",
+    "slice": 0.0
   }
 ]
