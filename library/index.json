@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-12-21T00:28:03Z",
+  "generated": "2026-12-24T22:06:07Z",
   "bundles": [
     {
       "slug": "boldly-gone",
@@ -974,29 +974,19 @@
       "slug": "floraui",
       "name": "FloraUI",
       "author": "Floralei Bloodwood",
-      "description": "Virtuoso",
-      "version": 1,
-      "requires": "1.1.0.6",
+      "description": "Diablo-themed (II to IV)",
+      "version": 2,
+      "requires": "1.2.2.6",
       "preview": "",
       "kind": "bundle",
-      "size": 514140,
-      "updated": "2026-11-28",
+      "size": 2370407,
+      "updated": "2026-12-25",
       "zip": {
-        "tag": "floraui-v1",
-        "size": 516026,
-        "sha256": "f20afc0c8d647fe507ef05f4ac1578a8962be5bfea9112971300fa63e29e4641"
+        "tag": "floraui-v2",
+        "size": 2372437,
+        "sha256": "db495d8440838f3badbd13a2352966a0a17c9913f23fe52834853d429047f8e2"
       },
       "files": [
-        {
-          "name": "Conversation box outline.png",
-          "size": 4161,
-          "sha256": "47980aae9082dda8c147266c9154901dd7ad0162f704be2203992afc6235e703"
-        },
-        {
-          "name": "Conversation box.png",
-          "size": 261256,
-          "sha256": "471fb2769b64c519cd6e7243464ccc7ef99a6665fbb9047a3898d1938848b55b"
-        },
         {
           "name": "ExitInstance.png",
           "size": 2765,
@@ -1033,6 +1023,26 @@
           "sha256": "9645014489c15bed21602ae5a6a4941800f23432b2419cb48ecb36460e748742"
         },
         {
+          "name": "NoExitInstance.png",
+          "size": 2129,
+          "sha256": "c2ee568f44fba3887751648eb9fd6f91fe34fc7b4251a5be363b8cc5fc7d9db9"
+        },
+        {
+          "name": "Parchment.png",
+          "size": 1030359,
+          "sha256": "5787338fea0dafd3534f2287d72cd00ac6044a7c639ef6015c4705f2b8236733"
+        },
+        {
+          "name": "Rally.png",
+          "size": 987243,
+          "sha256": "b88d2d5da5c27dd50c48748080d313e9c447fece9844291296a7f611c23cb873"
+        },
+        {
+          "name": "Wasted.png",
+          "size": 6216,
+          "sha256": "afc5190f8ed893cf7e16d6e38be9cffd9f7d951af2ede33f86a6d182f8e9404f"
+        },
+        {
           "name": "WeaponSwap.png",
           "size": 4027,
           "sha256": "d7952a6f2bcee1485738583cfc67c58414e5edf69728f6a29bfa2aa5ec6f91bf"
@@ -1043,24 +1053,24 @@
           "sha256": "f71c653512de571c3b081f70d811efeb9657d808cadcc4a814240747adfd8110"
         },
         {
-          "name": "XP bar ends.png",
-          "size": 7159,
-          "sha256": "3d125b44f2cf67522c4961ef1dcf1470d0839c45cc2774f387af4ae50b61dcad"
-        },
-        {
           "name": "basebar.png",
           "size": 33160,
           "sha256": "b5ad3e146561d245ad3b816c442a001a40628ce2e35cfefe7e446fb53439d273"
         },
         {
           "name": "bundle.json",
-          "size": 162,
-          "sha256": "c25f4a6712af3f4d804546c26baaf87813451d3a16fcf1d4556f6f1680b52c0a"
+          "size": 178,
+          "sha256": "01b3c51a6549a8e10674c03add7f76c221ca69a14ca7322fe71696442077343f"
+        },
+        {
+          "name": "ding2.mp3",
+          "size": 98304,
+          "sha256": "b40bf18982d6c529d3b6b95c64624386115d8515721c1e202a77aa69e5c69fd3"
         },
         {
           "name": "layout.json",
-          "size": 41401,
-          "sha256": "e59dba2263491321379ac1395b8d89ea672e010c022c43174ce1599e2aac9d80"
+          "size": 45217,
+          "sha256": "cea8b1476beb3c722254e54dc6cb5f2cc37b6fa5c5cff8de76fb5fa2e93e71d3"
         },
         {
           "name": "minimap.png",
@@ -1069,30 +1079,30 @@
         },
         {
           "name": "skins.json",
-          "size": 5158,
-          "sha256": "f05dcfde7372c407bf7add04cf8c67b46b09757b7d8fd154d86915eb6d121f1a"
+          "size": 5918,
+          "sha256": "405a9eb3dbb26f8a93651d70326aed39467bed8aac882d015e5a88b4f1c61f5b"
         }
       ],
       "screenshots": [
         {
           "name": "1.jpg",
-          "size": 49644,
-          "sha256": "8d0685c202848b75dfa3b4c653c1c133bec967e31623d306a1e8ebce33f88939"
+          "size": 145983,
+          "sha256": "af50a5b078848878ab5679034716d2420d76a5204baf5ca2d6f3decb4127719b"
         },
         {
           "name": "2.jpg",
-          "size": 51341,
-          "sha256": "3a919628a350da249b595f3e858a7c46609f4899f3fbdcd1298482eda76ae88c"
+          "size": 153207,
+          "sha256": "c638b0e6232461b825e963a53b21224a3fe9ace1a677880f241bd378463b3afe"
         },
         {
           "name": "3.jpg",
-          "size": 65938,
-          "sha256": "9145af0b910d720601f37f334c80c98fbaa2193366e0fc7f56be19820097a809"
+          "size": 114832,
+          "sha256": "aec6787c6579f53b086f2b0946c289b98d23c8b62c44812cb48d4d380bb967e9"
         },
         {
           "name": "4.jpg",
-          "size": 157819,
-          "sha256": "cf8adf6841a08473b9e7437811a61c87c747442405aa08e3dae23146d4f0a930"
+          "size": 151841,
+          "sha256": "0f70890842d3b997dec961334a2f18c72e3c758163a0dc522bdd82e81dab9086"
         }
       ],
       "screen": [

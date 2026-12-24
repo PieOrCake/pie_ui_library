@@ -90,9 +90,9 @@
     "part": "hotbar.slot.frame",
     "slice": 3.0,
     "tint": [
-      0.5490196347236633,
-      0.7019608020782471,
-      0.32156863808631897,
+      0.54901963,
+      0.7019608,
+      0.32156864,
       1.0
     ]
   },
@@ -134,7 +134,7 @@
     "tint": [
       0.0,
       1.0,
-      0.49803921580314636,
+      0.49803922,
       1.0
     ]
   },
@@ -194,7 +194,7 @@
     "empties": "reveal",
     "file": "HealthOrbEdgeHighlight2.png",
     "fit": "stretch",
-    "opacity": 0.5099999904632568,
+    "opacity": 0.51,
     "part": "pet.orb.overlay",
     "slice": 8.0
   },
@@ -211,7 +211,7 @@
     "colour": "picture",
     "empties": "reveal",
     "file": "minimap.png",
-    "fit": "stretch",
+    "fit": "repeat",
     "opacity": 1.0,
     "part": "health.orb.frame",
     "slice": 8.0
@@ -219,39 +219,82 @@
   {
     "colour": "picture",
     "empties": "reveal",
-    "file": "Conversation box.png",
+    "file": "Parchment.png",
     "fit": "stretch",
     "opacity": 1.0,
     "part": "conversation.panel.background",
     "slice": 10.0
   },
   {
-    "colour": "tint",
+    "colour": "custom",
     "empties": "reveal",
     "file": "HealthOrbEdge.png",
     "fit": "stretch",
     "opacity": 1.0,
     "part": "conversation.portrait.frame",
+    "slice": 8.0,
+    "tint": [
+      0.23137255,
+      0.14117648,
+      0.09411765,
+      0.77254903
+    ]
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "WhiteCircle.png",
+    "fit": "stretch",
+    "opacity": 1.0,
+    "part": "instance.button.mask",
+    "slice": 0.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "Rally.png",
+    "fit": "fit",
+    "opacity": 1.0,
+    "part": "rally.picture",
     "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "Wasted.png",
+    "fit": "border",
+    "motion": {
+      "jigHz": 1.33,
+      "pulse": true,
+      "pulseHz": 3.32,
+      "rest": true,
+      "restMax": 3.0,
+      "restMin": 3.0,
+      "runs": 2,
+      "wobDeg": 5.0
+    },
+    "opacity": 1.0,
+    "part": "defeated.message",
+    "slice": 8.0
+  },
+  {
+    "colour": "picture",
+    "empties": "reveal",
+    "file": "game:156291",
+    "fit": "border",
+    "opacity": 1.0,
+    "part": "defeated.panel.mask",
+    "slice": 128.0
   },
   {
     "colour": "custom",
     "file": "",
-    "part": "conversation.panel.colour",
+    "part": "defeated.panel.colour",
     "tint": [
-      0.0,
-      0.0,
-      0.0,
-      1.0
+      0.2901961,
+      0.015686275,
+      0.015686275,
+      0.6745098
     ]
-  },
-  {
-    "colour": "tint",
-    "empties": "reveal",
-    "file": "Conversation box outline.png",
-    "fit": "stretch",
-    "opacity": 1.0,
-    "part": "conversation.panel.frame",
-    "slice": 8.0
   }
 ]

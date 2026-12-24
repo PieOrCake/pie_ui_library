@@ -1,9 +1,9 @@
 {
   "author": "Floralei Bloodwood",
-  "description": "Virtuoso",
+  "description": "Diablo-themed (II to IV)",
   "format": 1,
   "name": "FloraUI",
-  "requires": "1.1.0.6",
+  "requires": "1.2.2.6",
   "theme": "Nexus",
-  "version": 1
+  "version": 2
 }
